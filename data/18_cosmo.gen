@@ -1,0 +1,157 @@
+@BR COSMO | Cosmology
+O o.olbers | Dark night sky (Olbers' paradox) | 1826 | Olbers 1826, Astron. Jahrb. (Bode) 1826, 110 | phen
+O o.nebular_redshifts | Large redshifts of spiral nebulae | 1917 | Slipher 1915, Pop. Astron. 23, 21; Slipher 1917, Proc. Am. Phil. Soc. 56, 403 | phen
+O o.globular_distribution | Globular clusters centred far from the Sun | 1918 | Shapley 1918, ApJ 48, 154 | phen
+O o.cepheids_m31 | Cepheids in spiral nebulae place them far outside the Milky Way | 1925 | Hubble 1925, Observatory 48, 139; Hubble 1929, ApJ 69, 103 | phen
+O o.hubble_law | Redshift-distance relation of galaxies | 1929 | Hubble 1929, PNAS 15, 168 | reg
+O o.coma_dispersion | Coma cluster velocity dispersion implies unseen mass | 1933 | Zwicky 1933, Helv. Phys. Acta 6, 110 | phen
+O o.cmb | Cosmic microwave background (~3 K, isotropic) | 1965 | Penzias and Wilson 1965, ApJ 142, 419; Dicke, Peebles, Roll and Wilkinson 1965, ApJ 142, 414 | phen
+O o.he_d_abundances | Primordial helium (~25% by mass) and deuterium abundances | 1964 | Hoyle and Tayler 1964, Nature 203, 1108; Rogerson and York 1973, ApJ 186, L95 | phen
+O o.flat_rotation | Flat rotation curves of spiral galaxies | 1970 | Rubin and Ford 1970, ApJ 159, 379; Rubin, Ford and Thonnard 1980, ApJ 238, 471 | phen
+O o.baryon_asymmetry | Matter-antimatter asymmetry of the universe (no antimatter domains) | 1976 | Steigman 1976, ARA&A 14, 339 | phen
+O o.btfr | Baryonic Tully-Fisher relation | 2000 | McGaugh et al. 2000, ApJ 533, L99; Tully and Fisher 1977, A&A 54, 661 | reg
+O o.apm_large_scale_power | Excess large-scale galaxy clustering relative to standard CDM (APM survey) | 1990 | Maddox, Efstathiou, Sutherland and Loveday 1990, MNRAS 242, 43P; Efstathiou, Sutherland and Maddox 1990, Nature 348, 705 | phen
+O o.lithium7_problem | Primordial lithium-7 a factor ~3 below big-bang nucleosynthesis predictions | 1982 | Spite and Spite 1982, A&A 115, 357 | phen
+O o.cosmic_web | Large-scale structure: filaments and voids (CfA survey) | 1986 | de Lapparent, Geller and Huchra 1986, ApJ 302, L1 | phen
+O o.cmb_blackbody | CMB spectrum is a near-perfect blackbody (COBE FIRAS) | 1990 | Mather et al. 1990, ApJ 354, L37; Mather et al. 1994, ApJ 420, 439 | phen
+O o.cmb_anisotropy | CMB anisotropies Delta T / T ~ 10^-5 (COBE DMR) | 1992 | Smoot et al. 1992, ApJ 396, L1 | phen
+O o.sn_acceleration | Accelerating expansion from Type Ia supernovae | 1998 | Riess et al. 1998, AJ 116, 1009; Perlmutter et al. 1999, ApJ 517, 565 | phen
+O o.cmb_peaks | Acoustic peaks of the CMB power spectrum; spatial flatness | 2000 | de Bernardis et al. 2000, Nature 404, 955; Spergel et al. 2003, ApJS 148, 175; Planck Collaboration 2020, A&A 641, A6 | phen
+O o.cmb_e_modes | CMB E-mode polarization | 2002 | Kovac et al. 2002, Nature 420, 772 | phen
+O o.bao | Baryon acoustic peak in galaxy clustering | 2005 | Eisenstein et al. 2005, ApJ 633, 560; Cole et al. 2005, MNRAS 362, 505 | phen
+O o.bullet_cluster | Bullet Cluster: lensing mass offset from X-ray gas | 2006 | Clowe et al. 2006, ApJ 648, L109 | phen
+O o.ns_less_than_one | Scalar spectral index n_s ~ 0.965 (below 1) | 2013 | Planck Collaboration 2014, A&A 571, A22; Planck Collaboration 2020, A&A 641, A10 ? | const
+O o.b_modes | No primordial B-modes yet (r < 0.036); 2014 claim withdrawn | 2021 | BICEP2 Collaboration 2014, PRL 112, 241101; BICEP2/Keck and Planck 2015, PRL 114, 101301; BICEP/Keck 2021, PRL 127, 151301 | null
+O o.hubble_tension | H0 tension: local distance ladder (~73) versus CMB-inferred LCDM (~67) km/s/Mpc | 2016 | Riess et al. 2016, ApJ 826, 56; Riess et al. 2022, ApJL 934, L7; Planck Collaboration 2020, A&A 641, A6 | phen
+O o.desi_dark_energy | DESI BAO preference for evolving dark energy (w0 > -1, wa < 0; 3.1 sigma with CMB, 2.8-4.2 sigma adding supernovae) | 2024 | DESI Collaboration 2024, arXiv:2404.03002; DESI Collaboration 2025, arXiv:2503.14738 | phen
+M m.static_universe | Static, infinite, eternal Newtonian universe | 1692 | Newton 1692 (letters to Bentley) | model
+M m.shapley_galaxy | 'Big Galaxy' hypothesis (spiral nebulae inside the Milky Way) | 1918 | Shapley 1918, ApJ 48, 154 | model
+M m.island_universes | Island universes (spiral nebulae are external galaxies) | 1755 | Kant 1755, Allgemeine Naturgeschichte und Theorie des Himmels; Curtis 1920 | model
+M m.einstein_static | Einstein's static universe with a cosmological constant | 1917 | Einstein 1917, Sitzungsber. Preuss. Akad. Wiss. 1917, 142 | model
+M m.de_sitter | de Sitter vacuum universe with a cosmological constant | 1917 | de Sitter 1917, MNRAS 78, 3 | model
+M m.flrw | Expanding FLRW cosmology (Friedmann; Lemaitre; Robertson-Walker) | 1922 | Friedmann 1922, Z. Phys. 10, 377; Lemaitre 1927, Ann. Soc. Sci. Brux. A 47, 49; Robertson 1935, ApJ 82, 284 | theory
+M m.eds | Matter-dominated flat universe without Lambda (Einstein-de Sitter) | 1932 | Einstein and de Sitter 1932, PNAS 18, 213 | model
+M m.visible_matter_dynamics | Gravitational dynamics of luminous matter only | 1933 | Zwicky 1933 (as the reference expectation) | model
+M m.hot_big_bang | Hot big bang with nucleosynthesis (Gamow, Alpher, Herman) | 1948 | Alpher, Bethe and Gamow 1948, Phys. Rev. 73, 803; Alpher and Herman 1948, Nature 162, 774 | theory
+M m.steady_state | Steady-state cosmology (Bondi-Gold; Hoyle) | 1948 | Bondi and Gold 1948, MNRAS 108, 252; Hoyle 1948, MNRAS 108, 372 | theory
+M m.sakharov | Sakharov conditions for baryogenesis | 1967 | Sakharov 1967, JETP Lett. 5, 24 | principle
+M m.inflation | Cosmic inflation (Starobinsky; Guth; Linde; Albrecht-Steinhardt; Mukhanov-Chibisov) | 1981 | Starobinsky 1980, Phys. Lett. B 91, 99; Guth 1981, PRD 23, 347; Linde 1982, Phys. Lett. B 108, 389; Albrecht and Steinhardt 1982, PRL 48, 1220; Mukhanov and Chibisov 1981, JETP Lett. 33, 532 | theory
+M m.cdm | Cold dark matter structure formation | 1982 | Peebles 1982, ApJ 263, L1; Blumenthal, Faber, Primack and Rees 1984, Nature 311, 517 | theory
+M m.mond | Modified Newtonian dynamics | 1983 | Milgrom 1983, ApJ 270, 365 | model
+M m.leptogenesis | Baryogenesis via leptogenesis | 1986 | Fukugita and Yanagida 1986, Phys. Lett. B 174, 45 | model
+M m.dynamical_de | Dynamical dark energy (quintessence; w0-wa parametrization) | 1988 | Ratra and Peebles 1988, PRD 37, 3406; Chevallier and Polarski 2001, Int. J. Mod. Phys. D 10, 213; Linder 2003, PRL 90, 091301 | model
+M m.lcdm | Lambda-CDM concordance cosmology | 1995 | Ostriker and Steinhardt 1995, Nature 377, 600 | theory
+S s.static_cosmos | Static infinite space filled with stars | 1692 | Newton 1692 | space
+S s.big_galaxy | Single large Milky Way containing the nebulae | 1918 | Shapley 1918 | space
+S s.galaxy_universe | Universe of many separate galaxies | 1755 | Kant 1755 | space
+S s.einstein_static_space | Static closed universe (S3 x time) with Lambda | 1917 | Einstein 1917 | space
+S s.de_sitter_space | Empty exponentially expanding de Sitter spacetime | 1917 | de Sitter 1917 | space
+S s.flrw_state | Homogeneous isotropic universe: scale factor a(t), curvature k, densities | 1922 | Friedmann 1922 | space
+S s.hot_early_universe | Hot early-universe plasma and radiation with a nuclear-abundance history | 1948 | Alpher, Bethe and Gamow 1948 | space
+S s.steady_cosmos | Eternal exponentially expanding universe with continuous creation | 1948 | Bondi and Gold 1948 | space
+S s.inflaton | Inflaton field with quantum fluctuations (Gaussian adiabatic perturbations) | 1981 | Guth 1981 | space
+S s.cdm_perturbations | Density perturbations of cold dark matter, baryons and photons | 1982 | Peebles 1982 | space
+S s.mond_galaxies | Baryonic mass distributions under the MOND acceleration law | 1983 | Milgrom 1983 | space
+S s.lcdm_state | LCDM parameter state (Omega_b, Omega_c, Omega_Lambda, H0, n_s, A_s, tau) | 1995 | Ostriker and Steinhardt 1995 | space
+def m.static_universe > s.static_cosmos NEW
+bld s.newton_qv > m.static_universe
+def m.island_universes > s.galaxy_universe NEW
+def m.shapley_galaxy > s.big_galaxy NEW
+def m.einstein_static > s.einstein_static_space NEW
+bld s.curved_spacetime > m.einstein_static
+def m.de_sitter > s.de_sitter_space NEW
+bld s.curved_spacetime > m.de_sitter
+def m.flrw > s.flrw_state REPLACE
+bld s.einstein_static_space,s.curved_spacetime > m.flrw
+bld s.flrw_state > m.eds
+bld s.grav_potential > m.visible_matter_dynamics
+def m.hot_big_bang > s.hot_early_universe EXTEND
+bld s.flrw_state,s.reaction_network > m.hot_big_bang
+def m.steady_state > s.steady_cosmos REPLACE
+bld s.de_sitter_space > m.steady_state
+bld s.hot_early_universe > m.sakharov
+def m.inflation > s.inflaton EXTEND
+bld s.hot_early_universe,s.fock_space > m.inflation
+def m.cdm > s.cdm_perturbations EXTEND
+bld s.hot_early_universe > m.cdm
+def m.mond > s.mond_galaxies NEW
+bld s.grav_potential > m.mond
+bld s.hot_early_universe > m.leptogenesis
+bld s.flrw_state > m.dynamical_de
+def m.lcdm > s.lcdm_state MERGE
+bld s.hot_early_universe,s.cdm_perturbations,s.inflaton > m.lcdm
+mot o.olbers > m.flrw :anomaly
+mot o.nebular_redshifts > m.de_sitter :data
+mot o.nebular_redshifts > m.flrw :unsolved
+mot o.globular_distribution > m.shapley_galaxy :data
+mot o.hubble_law > m.steady_state :data
+mot o.hubble_law > m.hot_big_bang :data
+mot o.flat_rotation,o.coma_dispersion > m.cdm :anomaly
+mot o.flat_rotation > m.mond :anomaly
+mot o.baryon_asymmetry > m.leptogenesis :unsolved
+mot o.apm_large_scale_power > m.lcdm :anomaly
+acc m.static_universe > o.olbers x
+acc m.island_universes > o.cepheids_m31 +
+acc m.shapley_galaxy > o.globular_distribution +
+acc m.shapley_galaxy > o.cepheids_m31 x
+acc m.einstein_static > o.hubble_law x
+acc m.de_sitter > o.nebular_redshifts ~
+acc m.flrw > o.hubble_law + ! @1927 | Lemaitre 1927 derived and estimated the relation
+acc m.flrw > o.olbers +
+acc m.flrw > o.nebular_redshifts +
+acc m.eds > o.sn_acceleration x
+acc m.visible_matter_dynamics > o.coma_dispersion x
+acc m.visible_matter_dynamics > o.flat_rotation x
+acc m.visible_matter_dynamics > o.bullet_cluster x
+acc m.hot_big_bang > o.cmb + ! @1948
+acc m.hot_big_bang > o.he_d_abundances + ! @1948
+acc m.hot_big_bang > o.cmb_blackbody + ! @1948
+acc m.hot_big_bang > o.lithium7_problem x
+acc m.hot_big_bang > o.hubble_law +
+acc m.steady_state > o.hubble_law +
+acc m.steady_state > o.cmb x
+acc m.standard_model > o.baryon_asymmetry x | insufficient CP violation; no strong first-order electroweak transition
+acc m.sakharov > o.baryon_asymmetry ~
+acc m.leptogenesis > o.baryon_asymmetry ~
+acc m.inflation > o.cmb_anisotropy + ! @1981
+acc m.inflation > o.cmb_peaks + ! @1982
+acc m.inflation > o.ns_less_than_one + ! @1981
+acc m.inflation > o.b_modes ~ ! @1981 | tensor amplitude model-dependent; not yet detected
+acc m.cdm > o.flat_rotation +
+acc m.cdm > o.coma_dispersion +
+acc m.cdm > o.cosmic_web + ! @1985 | Davis, Efstathiou, Frenk and White 1985, ApJ 292, 371
+acc m.cdm > o.bullet_cluster + !
+acc m.mond > o.flat_rotation +
+acc m.mond > o.btfr + ! @1983
+acc m.mond > o.bullet_cluster x
+acc m.mond > o.cmb_peaks x
+acc m.cdm > o.btfr ~
+acc m.cdm > o.apm_large_scale_power x @1990 | Omega_m = 1 CDM underpredicts large-scale power (Efstathiou, Sutherland and Maddox 1990)
+acc m.lcdm > o.sn_acceleration + ! @1995 | Lambda-dominated flat model implies q0 < 0 (Ostriker and Steinhardt 1995; Krauss and Turner 1995, Gen. Rel. Grav. 27, 1137)
+acc m.lcdm > o.apm_large_scale_power +
+acc m.lcdm > o.cmb_peaks + ! @1995
+acc m.lcdm > o.cmb_e_modes + ! @1995
+acc m.lcdm > o.bao + ! @1998 | Eisenstein and Hu 1998, ApJ 496, 605
+acc m.lcdm > o.cmb_anisotropy +
+acc m.lcdm > o.bullet_cluster +
+acc m.lcdm > o.cosmic_web +
+acc m.lcdm > o.he_d_abundances +
+acc m.lcdm > o.lithium7_problem x
+acc m.lcdm > o.hubble_tension x
+acc m.lcdm > o.desi_dark_energy ~
+acc m.dynamical_de > o.desi_dark_energy ~
+acc m.dynamical_de > o.hubble_tension x @2025 | the DESI w0-wa signal is reported to be in conflict with resolving the tension (arXiv:2504.04417); local ladder 73.2 +- 0.9 (SH0ES 2025) versus TRGB 70.4 +- 1.9 (CCHP 2025)
+conf m.hot_big_bang ~ m.hot_big_bang @1979 | resolved=m.inflation@1981 | horizon and flatness problems (fine-tuned initial conditions; Dicke and Peebles 1979)
+conf m.gr ~ m.standard_model @1989 | cosmological constant problem: vacuum energy versus observed Lambda (Weinberg 1989, Rev. Mod. Phys. 61, 1)
+sup m.island_universes > m.shapley_galaxy @1925 | restrict | correct on the Sun's position, wrong on the nebulae
+sup m.flrw > m.einstein_static @1930 | retire | expansion; instability (Eddington 1930, MNRAS 90, 668)
+sup m.flrw > m.static_universe @1929 | retire | dark night sky and expansion
+sup m.hot_big_bang > m.steady_state @1965 | retire | relic microwave background
+red m.flrw > m.de_sitter @1922 | matter -> 0 with Lambda > 0
+red m.flrw > m.eds @1932 | flat, Lambda = 0
+ext m.hot_big_bang > m.flrw @1948
+ext m.inflation > m.hot_big_bang @1981
+uni m.lcdm > m.hot_big_bang,m.cdm,m.inflation,m.de_sitter @1998
+sup m.lcdm > m.eds @1998 | restrict | accelerated expansion
+ext m.dynamical_de > m.lcdm @2001
+ext m.leptogenesis > m.sakharov @1986

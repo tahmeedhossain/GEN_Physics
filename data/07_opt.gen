@@ -1,0 +1,174 @@
+@BR OPT | Optics: geometric, wave, spectroscopic, laser and quantum optics
+O o.rectilinear_reflection | Rectilinear propagation and the law of reflection | -300~ | Euclid c.300 BCE, Optica and Catoptrica | reg
+O o.camera_obscura_vision | Images formed by light entering an aperture or the eye | 1021~ | Ibn al-Haytham c.1011-1021, Kitab al-Manazir | phen
+O o.refraction_law | Sine law of refraction | 1637 | Ibn Sahl 984, On Burning Mirrors and Lenses; Snell 1621 (unpublished); Descartes 1637, La Dioptrique | reg
+O o.diffraction_grimaldi | Diffraction fringes at the edges of shadows | 1665 | Grimaldi 1665, Physico-mathesis de lumine | phen
+O o.newton_rings | Thin-film rings (Newton's rings) | 1665 | Hooke 1665, Micrographia; Newton 1704, Opticks | phen
+O o.double_refraction | Double refraction in Iceland spar | 1669 | Bartholin 1669, Experimenta crystalli islandici disdiaclastici | phen
+O o.prism_spectrum | White light is a mixture; spectral colours are not further divisible | 1672 | Newton 1672, Phil. Trans. 6, 3075 | phen
+O o.finite_c | Finite speed of light from timing of Io's eclipses | 1676 | Romer 1676, Journal des scavans 1676, 233; Phil. Trans. 12, 893 | const
+O o.young_interference | Two-slit interference of light | 1802 | Young 1802, Phil. Trans. 92, 12; Young 1804, Phil. Trans. 94, 1 | phen
+O o.malus_polarization | Polarization by reflection; Malus's law | 1809 | Malus 1809, Mem. Phys. Chim. Soc. Arcueil 2, 143 | phen
+O o.fraunhofer_lines | Dark lines in the solar spectrum | 1814 | Fraunhofer 1817, Denkschr. K. Akad. Wiss. Munchen 5, 193 | phen
+O o.arago_spot | Bright spot at the centre of a circular shadow | 1819 | Arago 1819 (report on Fresnel's prize memoir, Academie des Sciences) | phen
+O o.fresnel_arago_laws | Orthogonally polarized beams do not interfere | 1819 | Fresnel and Arago 1819, Ann. Chim. Phys. 10, 288 | reg
+O o.fizeau_c | Terrestrial measurement of the speed of light (toothed wheel) | 1849 | Fizeau 1849, C. R. Acad. Sci. 29, 90 | const
+O o.foucault_water | Light travels slower in water than in air | 1850 | Foucault 1850, C. R. Acad. Sci. 30, 551 | phen
+O o.fizeau_drag | Partial dragging of light by moving water (Fresnel coefficient) | 1851 | Fizeau 1851, C. R. Acad. Sci. 33, 349 | phen
+O o.spectral_fingerprints | Element-specific emission and absorption lines (spectrum analysis) | 1860 | Kirchhoff and Bunsen 1860, Ann. Phys. 186, 161 | reg
+O o.raman_scattering | Raman scattering (frequency-shifted scattered light) | 1928 | Raman and Krishnan 1928, Nature 121, 501 | phen
+O o.cherenkov | Cherenkov radiation from fast charged particles | 1934 | Cherenkov 1934, Dokl. Akad. Nauk SSSR 2, 451 | phen
+O o.maser | Maser oscillation (ammonia) | 1954 | Gordon, Zeiger and Townes 1954, Phys. Rev. 95, 282 | phen
+O o.hbt | Intensity correlations (bunching) of thermal light | 1956 | Hanbury Brown and Twiss 1956, Nature 177, 27; Nature 178, 1046 | phen
+O o.laser | Optical laser oscillation (ruby) | 1960 | Maiman 1960, Nature 187, 493 | phen
+O o.shg | Optical second-harmonic generation | 1961 | Franken, Hill, Peters and Weinreich 1961, PRL 7, 118 | phen
+O o.antibunching | Photon antibunching in resonance fluorescence | 1977 | Kimble, Dagenais and Mandel 1977, PRL 39, 691 | phen
+O o.sub_poissonian | Sub-Poissonian photon statistics | 1983 | Short and Mandel 1983, PRL 51, 384 | phen
+O o.squeezed_light | Squeezed light (quadrature noise below vacuum level) | 1985 | Slusher et al. 1985, PRL 55, 2409 | phen
+O o.single_photon_gra | Single-photon anticorrelation at a beam splitter | 1986 | Grangier, Roger and Aspect 1986, Europhys. Lett. 1, 173 | phen
+O o.hom_dip | Hong-Ou-Mandel two-photon interference dip | 1987 | Hong, Ou and Mandel 1987, PRL 59, 2044 | phen
+O o.photonic_bandgap | Photonic band gap in a periodic dielectric (microwave) | 1991 | Yablonovitch, Gmitter and Leung 1991, PRL 67, 2295 | phen
+O o.eit | Electromagnetically induced transparency | 1991 | Boller, Imamoglu and Harris 1991, PRL 66, 2593 | phen
+O o.negative_refraction | Negative refraction in a metamaterial | 2001 | Shelby, Smith and Schultz 2001, Science 292, 77 | phen
+M m.euclid_rays | Geometric ray optics (rectilinear rays, reflection) | -300~ | Euclid c.300 BCE | theory
+M m.extramission | Extramission theory of vision (visual rays from the eye) | -300~ | Euclid c.300 BCE; Ptolemy c.150, Optics | model
+M m.alhazen_intromission | Ibn al-Haytham's intromission optics | 1021~ | Ibn al-Haytham c.1011-1021 | theory
+M m.descartes_refraction | Descartes' mechanical model of refraction (light faster in denser media) | 1637 | Descartes 1637 | model
+M m.fermat_least_time | Fermat's principle of least time | 1662 | Fermat 1662 (letter to Cureau de la Chambre, 1 Jan 1662) | principle
+M m.huygens_wave | Huygens' wave theory (wavefront construction) | 1690 | Huygens 1690, Traite de la lumiere | theory
+M m.corpuscular | Newton's corpuscular theory of light | 1704 | Newton 1704, Opticks | theory
+M m.fresnel_wave | Fresnel wave optics (Huygens-Fresnel principle; transverse waves in an aether) | 1818 | Fresnel 1818 (diffraction memoir; prize 1819); Fresnel 1821 (transverse waves) | theory
+M m.spectrum_analysis | Kirchhoff-Bunsen spectrum analysis (lines identify elements; emission matches absorption) | 1860 | Kirchhoff and Bunsen 1860 | model
+M m.einstein_radiation | Einstein's radiation theory (spontaneous and stimulated emission, A/B coefficients) | 1917 | Einstein 1917, Phys. Z. 18, 121 | theory
+M m.kramers_heisenberg | Quantum dispersion theory (Smekal; Kramers-Heisenberg) | 1923 | Smekal 1923, Naturwissenschaften 11, 873; Kramers and Heisenberg 1925, Z. Phys. 31, 681 | theory
+M m.frank_tamm | Frank-Tamm theory of Cherenkov radiation | 1937 | Frank and Tamm 1937, Dokl. Akad. Nauk SSSR 14, 109 | model
+M m.laser_theory | Schawlow-Townes theory of the optical maser | 1958 | Schawlow and Townes 1958, Phys. Rev. 112, 1940 | model
+M m.nonlinear_optics | Nonlinear optical susceptibility theory | 1962 | Armstrong, Bloembergen, Ducuing and Pershan 1962, Phys. Rev. 127, 1918 | theory
+M m.glauber_qo | Quantum theory of optical coherence (Glauber; Sudarshan P-representation) | 1963 | Glauber 1963, Phys. Rev. 130, 2529; Glauber 1963, Phys. Rev. 131, 2766; Sudarshan 1963, PRL 10, 277 | theory
+M m.semiclassical_radiation | Semiclassical radiation theory (quantized matter, classical stochastic field) | 1964 | Lamb 1964, Phys. Rev. 134, A1429; Lamb and Scully 1969 (Polarisation, Matiere et Rayonnement) | model
+M m.veselago | Media with negative permittivity and permeability | 1968 | Veselago 1968, Sov. Phys. Usp. 10, 509 | model
+M m.photonic_crystal | Photonic band-structure theory | 1987 | Yablonovitch 1987, PRL 58, 2059; John 1987, PRL 58, 2486 | theory
+M m.eit_theory | Electromagnetically induced transparency theory | 1990 | Harris, Field and Imamoglu 1990, PRL 64, 1107 | model
+S s.rays | Light rays (directions and paths) | -300~ | Euclid c.300 BCE | space
+S s.visual_rays | Visual rays emitted from the eye | -300~ | Euclid c.300 BCE | space
+S s.intromission_rays | Rays from each object point entering the eye | 1021~ | Ibn al-Haytham c.1021 | space
+S s.corpuscles | Light corpuscles with speed and periodic 'fits' | 1704 | Newton 1704 | space
+S s.wavefronts | Wavefronts built from secondary wavelets | 1690 | Huygens 1690 | space
+S s.aether_waves | Transverse periodic waves (amplitude, phase, polarization) in an aether | 1818 | Fresnel 1818 | space
+S s.level_populations | Atomic level populations coupled to radiation density (rate equations) | 1917 | Einstein 1917 | space
+S s.photon_modes | Quantized field-mode states (Fock, coherent, squeezed; density operators) | 1963 | Glauber 1963 | space
+S s.classical_field_ensemble | Stochastic classical field ensembles (positive P-function) | 1964 | Lamb 1964 | space
+S s.photonic_bands | Bloch modes of periodic dielectrics | 1987 | Yablonovitch 1987 | space
+def m.euclid_rays > s.rays NEW
+def m.extramission > s.visual_rays NEW
+def m.alhazen_intromission > s.intromission_rays REPLACE
+bld s.visual_rays,s.rays > m.alhazen_intromission
+bld s.rays > m.descartes_refraction
+bld s.rays > m.fermat_least_time
+def m.huygens_wave > s.wavefronts NEW
+bld s.rays > m.huygens_wave
+def m.corpuscular > s.corpuscles NEW
+bld s.rays,s.newton_qv > m.corpuscular
+def m.fresnel_wave > s.aether_waves EXTEND
+bld s.wavefronts > m.fresnel_wave
+bld s.aether_waves > m.spectrum_analysis
+def m.einstein_radiation > s.level_populations NEW
+bld s.bohr_stationary,s.cavity_radiation > m.einstein_radiation
+bld s.level_populations > m.kramers_heisenberg
+bld s.em_field > m.frank_tamm
+bld s.level_populations > m.laser_theory
+bld s.em_field > m.nonlinear_optics
+def m.glauber_qo > s.photon_modes EXTEND
+bld s.fock_space > m.glauber_qo
+def m.semiclassical_radiation > s.classical_field_ensemble NEW
+bld s.em_field,s.hilbert_space > m.semiclassical_radiation
+bld s.em_field > m.veselago
+def m.photonic_crystal > s.photonic_bands NEW
+bld s.em_field > m.photonic_crystal
+bld s.level_populations > m.eit_theory
+mot o.rectilinear_reflection > m.euclid_rays :data
+mot o.rectilinear_reflection > m.extramission :data
+mot o.camera_obscura_vision > m.alhazen_intromission :unsolved
+mot o.refraction_law > m.descartes_refraction :unsolved
+mot o.refraction_law > m.fermat_least_time :unsolved
+mot o.double_refraction,o.refraction_law > m.huygens_wave :unsolved
+mot o.prism_spectrum > m.corpuscular :unsolved
+mot o.young_interference,o.diffraction_grimaldi,o.malus_polarization > m.fresnel_wave :anomaly
+mot o.fraunhofer_lines > m.spectrum_analysis :unsolved
+mot o.cherenkov > m.frank_tamm :unsolved
+mot o.shg > m.nonlinear_optics :unsolved
+mot o.hbt > m.glauber_qo :unsolved
+acc m.euclid_rays > o.rectilinear_reflection +
+acc m.extramission > o.rectilinear_reflection +
+acc m.extramission > o.camera_obscura_vision x
+acc m.alhazen_intromission > o.camera_obscura_vision +
+acc m.alhazen_intromission > o.rectilinear_reflection +
+acc m.descartes_refraction > o.refraction_law +
+acc m.descartes_refraction > o.foucault_water x
+acc m.fermat_least_time > o.refraction_law +
+acc m.fermat_least_time > o.foucault_water + ! @1662
+acc m.huygens_wave > o.refraction_law +
+acc m.huygens_wave > o.double_refraction +
+acc m.huygens_wave > o.diffraction_grimaldi ~
+acc m.huygens_wave > o.foucault_water + ! @1690
+acc m.corpuscular > o.prism_spectrum +
+acc m.corpuscular > o.rectilinear_reflection +
+acc m.corpuscular > o.refraction_law +
+acc m.corpuscular > o.newton_rings ~
+acc m.corpuscular > o.stellar_aberration + @1729
+acc m.corpuscular > o.young_interference x @1804
+acc m.corpuscular > o.arago_spot x
+acc m.corpuscular > o.foucault_water x
+acc m.fresnel_wave > o.young_interference +
+acc m.fresnel_wave > o.diffraction_grimaldi +
+acc m.fresnel_wave > o.newton_rings +
+acc m.fresnel_wave > o.double_refraction + @1821
+acc m.fresnel_wave > o.malus_polarization + @1821
+acc m.fresnel_wave > o.fresnel_arago_laws + @1821
+acc m.fresnel_wave > o.arago_spot + ! @1818
+acc m.fresnel_wave > o.foucault_water + ! @1818
+acc m.fresnel_wave > o.fizeau_drag + ! @1818 | Fresnel 1818, Ann. Chim. Phys. 9, 57
+acc m.fresnel_wave > o.stellar_aberration ~ @1818
+acc m.fresnel_wave > o.refraction_law +
+acc m.maxwell_em > o.finite_c + @1865
+acc m.maxwell_em > o.fizeau_c + @1865
+acc m.maxwell_em > o.malus_polarization + @1865
+acc m.spectrum_analysis > o.fraunhofer_lines +
+acc m.spectrum_analysis > o.spectral_fingerprints +
+acc m.einstein_radiation > o.maser + ! @1917
+acc m.einstein_radiation > o.laser + ! @1917
+acc m.kramers_heisenberg > o.raman_scattering + ! @1923
+acc m.frank_tamm > o.cherenkov +
+acc m.laser_theory > o.laser + ! @1958
+acc m.nonlinear_optics > o.shg +
+acc m.glauber_qo > o.hbt +
+acc m.glauber_qo > o.antibunching + ! @1976 | Carmichael and Walls 1976, J. Phys. B 9, L43
+acc m.glauber_qo > o.sub_poissonian +
+acc m.glauber_qo > o.squeezed_light + ! @1976 | Yuen 1976, PRA 13, 2226
+acc m.glauber_qo > o.single_photon_gra +
+acc m.glauber_qo > o.hom_dip +
+acc m.glauber_qo > o.laser +
+acc m.semiclassical_radiation > o.laser +
+acc m.semiclassical_radiation > o.hbt +
+acc m.semiclassical_radiation > o.antibunching x
+acc m.semiclassical_radiation > o.sub_poissonian x
+acc m.semiclassical_radiation > o.squeezed_light x
+acc m.semiclassical_radiation > o.single_photon_gra x
+acc m.semiclassical_radiation > o.hom_dip x
+acc m.veselago > o.negative_refraction + ! @1968
+acc m.photonic_crystal > o.photonic_bandgap + ! @1987
+acc m.eit_theory > o.eit + ! @1990
+sup m.alhazen_intromission > m.extramission @1021 | retire | images require light entering the eye
+sup m.fresnel_wave > m.corpuscular @1850 | retire | light is slower in water; interference and diffraction
+sup m.fermat_least_time > m.descartes_refraction @1850 | retire | light is slower in denser media
+ext m.fresnel_wave > m.huygens_wave @1818
+red m.fresnel_wave > m.euclid_rays @1818 | wavelength -> 0 (geometric limit)
+red m.maxwell_em > m.fresnel_wave @1865 | transverse wave solutions in dielectrics
+red m.huygens_wave > m.euclid_rays @1690 | wavelength -> 0
+eqv m.fermat_least_time = m.huygens_wave @1690 | stationary optical path from wavefront construction
+red m.glauber_qo > m.maxwell_em @1963 | coherent states with large photon numbers
+red m.glauber_qo > m.semiclassical_radiation @1964 | fields with positive P-function
+eft m.nonlinear_optics > m.maxwell_lorentz @1962 | material response expanded in field strength
+eft m.photonic_crystal > m.maxwell_em @1987 | periodic dielectric media
+# accounts added 2026-12-06
+acc m.fresnel_wave > o.prism_spectrum + @1818 | colours as wavelengths; dispersion as a wavelength-dependent index (Young 1802; Cauchy 1836)

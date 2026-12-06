@@ -1,0 +1,277 @@
+{
+ "I1_states_without_def": [],
+ "I1_tier0_O_S_edges": [],
+ "I2_layer_discipline_violations": [],
+ "I3_filtration_violations": [],
+ "I4_wellformedness_gaps": {
+  "w.ppt": [
+   "member observable"
+  ],
+  "e.macrorealism_violation": [
+   "members>=2"
+  ],
+  "e.generalized_contextuality": [
+   "members>=2"
+  ],
+  "e.psi_ontic_evidence": [
+   "members>=2"
+  ],
+  "e.causal_nonseparability": [
+   "members>=2"
+  ],
+  "e.lf_violation": [
+   "members>=2"
+  ],
+  "e.complex_amplitudes": [
+   "members>=2"
+  ],
+  "k.angular_momentum_conservation": [
+   "members>=2"
+  ],
+  "k.baryon_conservation": [
+   "members>=2"
+  ],
+  "k.xy3d_exponents": [
+   "members>=2"
+  ],
+  "k.bkt_universal_jump": [
+   "members>=2"
+  ],
+  "k.polymer_exponent": [
+   "members>=2"
+  ],
+  "k.jointly_measurable": [
+   "members>=2"
+  ],
+  "k.incompatible": [
+   "members>=2"
+  ],
+  "c.purity_free": [
+   "members>=2"
+  ],
+  "c.imaginary": [
+   "members>=2"
+  ],
+  "c.local_behaviours": [
+   "members>=2"
+  ],
+  "c.nonlocal_behaviours": [
+   "members>=2"
+  ],
+  "c.nc_models": [
+   "members>=2"
+  ],
+  "c.unsteerable_assemblages": [
+   "members>=2"
+  ],
+  "c.steerable_assemblages": [
+   "members>=2"
+  ],
+  "c.momentum_eigenstates": [
+   "members>=2"
+  ],
+  "c.xy3d_critical": [
+   "members>=2"
+  ],
+  "c.bkt_phase": [
+   "members>=2"
+  ],
+  "c.polymer_saw": [
+   "members>=2"
+  ],
+  "f.bkt_models": [
+   "members>=2"
+  ]
+ },
+ "I5_golden_rule": [
+  [
+   "t.rt_entanglement",
+   "p.locc",
+   "c.separable",
+   true
+  ],
+  [
+   "t.rt_coherence",
+   "p.incoherent_ops",
+   "c.incoherent",
+   true
+  ],
+  [
+   "t.rt_athermality",
+   "p.thermal_ops",
+   "c.gibbs",
+   true
+  ],
+  [
+   "t.rt_purity",
+   "p.unital",
+   "c.purity_free",
+   true
+  ],
+  [
+   "t.rt_asymmetry",
+   "p.covariant",
+   "c.symmetric",
+   true
+  ],
+  [
+   "t.rt_magic",
+   "p.stabilizer_ops",
+   "c.stabilizer",
+   true
+  ],
+  [
+   "t.rt_imaginarity",
+   "p.real_ops",
+   "c.real_states",
+   true
+  ],
+  [
+   "t.rt_wigner_negativity",
+   "p.gaussian_ops",
+   "c.wigner_positive",
+   true
+  ],
+  [
+   "t.rt_cv_nonclassicality",
+   "p.passive_linear_optics",
+   "c.p_classical",
+   true
+  ],
+  [
+   "t.rt_nonlocality",
+   "p.losr",
+   "c.local_behaviours",
+   true
+  ],
+  [
+   "t.rt_steering",
+   "p.one_way_locc",
+   "c.unsteerable_assemblages",
+   true
+  ],
+  [
+   "t.rt_contextuality",
+   "p.nc_wirings",
+   "c.nc_models",
+   true
+  ],
+  [
+   "t.rt_incompatibility",
+   "p.classical_simulation",
+   "k.jointly_measurable",
+   true
+  ]
+ ],
+ "I6_restrict_without_correspondence": [
+  "09_gr.gen:103",
+  "16_plasma.gen:74",
+  "17_astro.gen:130",
+  "18_cosmo.gen:146"
+ ],
+ "I7_models_without_recorded_motivation": [
+  "m.aristotle_dyn",
+  "m.horror_vacui",
+  "m.newton_sound",
+  "m.rankine_hugoniot",
+  "m.linear_stability",
+  "m.landau_turbulence",
+  "m.turing_rd",
+  "m.fpu_chain",
+  "m.ruelle_takens",
+  "m.logistic_map",
+  "m.soc",
+  "m.maxwell_demon",
+  "m.bose_einstein",
+  "m.ising",
+  "m.fermi_dirac",
+  "m.szilard",
+  "m.mean_field",
+  "m.kramers_wannier",
+  "m.bkt",
+  "m.eth",
+  "m.mbl",
+  "m.conformal_bootstrap",
+  "m.wilczek_tc",
+  "m.floquet_dtc",
+  "m.einstein_radiation",
+  "m.kramers_heisenberg",
+  "m.laser_theory",
+  "m.semiclassical_radiation",
+  "m.veselago",
+  "m.eit_theory",
+  "m.abraham_electron",
+  "m.einstein_1911",
+  "m.nordstrom",
+  "m.wien_law",
+  "m.rayleigh_jeans",
+  "m.thomson_atom",
+  "m.bks",
+  "m.heisenberg_microscope",
+  "m.copenhagen",
+  "m.aharonov_bohm",
+  "m.misra_sudarshan",
+  "m.leggett_mqc",
+  "m.berry",
+  "m.diosi_penrose",
+  "m.ozawa",
+  "m.heitler_london",
+  "m.doppler_cooling",
+  "m.bcs_bec_crossover",
+  "m.casimir",
+  "m.yukawa",
+  "m.majorana_nu",
+  "m.qft_early",
+  "m.yang_mills",
+  "m.p_conserving_weak",
+  "m.cabibbo",
+  "m.higgs_mechanism",
+  "m.cp_conserving",
+  "m.susy",
+  "m.wimp",
+  "m.nu_oscillation",
+  "m.crystal_lattice",
+  "m.lattice_dynamics",
+  "m.neel",
+  "m.bogoliubov",
+  "m.semiconductor_devices",
+  "m.onsager_feynman_vortices",
+  "m.frohlich",
+  "m.anderson_localization",
+  "m.kitaev_chain",
+  "m.weyl_theory",
+  "m.langmuir_plasma",
+  "m.dynamo_theory",
+  "m.bohm_diffusion",
+  "m.lawson",
+  "m.reconnection_theory",
+  "m.tokamak_equilibrium",
+  "m.magnetic_mirror",
+  "m.kelvin_helmholtz",
+  "m.neutron_stars",
+  "m.bh_collapse",
+  "m.hoyle_resonance",
+  "m.gzk",
+  "m.core_collapse",
+  "m.in_situ_planets",
+  "m.planet_migration",
+  "m.kilonova_model",
+  "m.static_universe",
+  "m.island_universes",
+  "m.einstein_static",
+  "m.eds",
+  "m.visible_matter_dynamics",
+  "m.dynamical_de",
+  "m.fixed_continents",
+  "m.carbon_cycle",
+  "m.perturbative_qg",
+  "m.bh_thermo",
+  "m.lorentz_violating_qg",
+  "m.classical_probability",
+  "m.spekkens_toy",
+  "m.deutsch_qc",
+  "m.qec",
+  "m.weyl_1918",
+  "m.weyl_1929"
+ ]
+}

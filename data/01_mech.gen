@@ -1,0 +1,175 @@
+@BR MECH | Classical mechanics & gravitation
+# ---------------- observables
+O o.planet_motions | Planetary positions incl. retrograde loops (naked-eye records) | -300~ | Babylonian and Greek records; Ptolemy c.150, Almagest | phen
+O o.precession_equinox | Precession of the equinoxes | -130~ | Hipparchus c.130 BCE (reported in Ptolemy, Almagest) | phen
+O o.lunar_apse | Advance of the lunar apogee (apsidal motion) | -150~ | Hipparchus and Ptolemy records; Clairaut 1752, Theorie de la Lune | phen
+O o.lever_law | Law of the lever | -250~ | Archimedes c.250 BCE, On the Equilibrium of Planes | reg
+O o.tycho_data | Planetary positions to ~1 arcmin (Tycho Brahe) | 1590~ | Tycho Brahe observations 1576-1601 (used by Kepler 1609) | phen
+O o.kepler_12 | Kepler's 1st and 2nd laws (ellipses; equal areas) | 1609 | Kepler 1609, Astronomia Nova | reg
+O o.kepler_3 | Kepler's 3rd law (T^2 proportional to a^3) | 1619 | Kepler 1619, Harmonices Mundi | reg
+O o.jupiter_moons | Moons orbiting Jupiter | 1610 | Galileo 1610, Sidereus Nuncius | phen
+O o.venus_phases | Full cycle of phases of Venus | 1610 | Galileo 1613, Istoria e dimostrazioni intorno alle macchie solari (observations of 1610) | phen
+O o.free_fall_t2 | Free fall: distance proportional to t^2 (inclined plane) | 1638 | Galileo 1638, Discorsi e dimostrazioni matematiche | reg
+O o.projectile_parabola | Projectile paths are parabolas | 1638 | Galileo 1638, Discorsi | reg
+O o.pendulum_isochronism | Small pendulum period independent of amplitude, proportional to sqrt(L) | 1638 | Galileo 1638, Discorsi; Huygens 1673, Horologium Oscillatorium | reg
+O o.momentum_collisions | Conservation of quantity of motion in collisions | 1668 | Wallis 1668, Phil. Trans. 3, 864; Wren 1668, Phil. Trans. 3, 867; Huygens 1669, Phil. Trans. 4, 925 ? | reg
+O o.pendulum_latitude | Seconds pendulum runs slow near the equator | 1672 | Richer 1679, Observations astronomiques et physiques faites en l'isle de Caienne | phen
+O o.vis_viva | Conservation of vis viva (m v^2) in elastic collisions | 1686 | Leibniz 1686, Acta Eruditorum (Brevis demonstratio) | reg
+O o.moon_test | Lunar centripetal acceleration equals g/3600 (inverse-square check) | 1687 | Newton 1687, Principia, Book III Prop. 4 | reg
+O o.jupiter_saturn | Great inequality of Jupiter and Saturn | 1695~ | Halley (late 17th century, secular acceleration of Jupiter); Laplace 1785, Theorie de Jupiter et de Saturne ? | phen
+O o.stellar_aberration | Annual aberration of starlight | 1729 | Bradley 1729, Phil. Trans. 35, 637 | phen
+O o.earth_oblate | Earth is oblate (meridian-arc measurements in Lapland) | 1738 | Maupertuis 1738, La Figure de la Terre | phen
+O o.nutation | Nutation of Earth's axis | 1748 | Bradley 1748, Phil. Trans. 45, 1 | phen
+O o.halley_return | Return of Halley's comet in 1758-59 | 1758 | Palitzsch observation, 25 Dec 1758; Clairaut 1759, Journal des scavans | phen
+O o.cavendish | Attraction between laboratory masses; mean density of Earth | 1798 | Cavendish 1798, Phil. Trans. 88, 469 | const
+O o.uranus_residuals | Residuals in the orbit of Uranus | 1821 | Bouvard 1821, Tables astronomiques | phen
+O o.stellar_parallax | Annual stellar parallax (61 Cygni) | 1838 | Bessel 1838, Astron. Nachr. 16, 65 | phen
+O o.neptune | Neptune found at the predicted position | 1846 | Galle 1846, MNRAS 7, 153; Le Verrier 1846, C. R. Acad. Sci. 23, 428 | phen
+O o.foucault_pendulum | Rotation of a pendulum's plane of swing (Earth's rotation) | 1851 | Foucault 1851, C. R. Acad. Sci. 32, 135 | phen
+O o.trojans | Trojan asteroids at Jupiter's L4/L5 points | 1906 | Wolf 1906 (discovery of 588 Achilles) | phen
+# ---------------- models
+M m.aristotle_dyn | Aristotelian dynamics (natural places; force sustains motion) | -350~ | Aristotle c.350 BCE, Physics; De Caelo | theory
+M m.archimedes_statics | Archimedean statics (lever, centre of gravity) | -250~ | Archimedes c.250 BCE, On the Equilibrium of Planes | theory
+M m.ptolemy | Ptolemaic geocentric model (deferents, epicycles, equant) | 150~ | Ptolemy c.150, Almagest | model
+M m.copernicus | Copernican heliocentric model (circles and epicycles) | 1543 | Copernicus 1543, De revolutionibus orbium coelestium | model
+M m.tycho_model | Tychonic geo-heliocentric model | 1588 | Tycho Brahe 1588, De mundi aetherei recentioribus phaenomenis | model
+M m.kepler_model | Kepler's elliptical heliocentric model | 1609 | Kepler 1609, Astronomia Nova | model
+M m.galileo_kin | Galilean kinematics (uniform acceleration, inertia, relativity of motion) | 1638 | Galileo 1638, Discorsi; Galileo 1632, Dialogo | theory
+M m.descartes_vortex | Cartesian vortex theory of planetary motion | 1644 | Descartes 1644, Principia Philosophiae | model
+M m.newton_laws | Newtonian mechanics (laws of motion; absolute space and time) | 1687 | Newton 1687, Philosophiae Naturalis Principia Mathematica | theory
+M m.newton_gravity | Universal gravitation (inverse-square law) | 1687 | Newton 1687, Principia, Book III | theory
+M m.least_action | Principle of least action (Maupertuis, Euler) | 1744 | Maupertuis 1744, Mem. Acad. R. Sci. Paris 1744, 417; Euler 1744, Methodus inveniendi lineas curvas | principle
+M m.euler_rigid | Euler's rigid-body dynamics | 1765 | Euler 1765, Theoria motus corporum solidorum seu rigidorum | theory
+M m.celestial_perturbation | Celestial perturbation theory and the restricted three-body problem (Lagrange, Laplace) | 1772 | Lagrange 1772, Essai sur le probleme des trois corps; Laplace 1799-1825, Traite de mecanique celeste | theory
+M m.lagrange_mech | Lagrangian mechanics (generalized coordinates, constraints) | 1788 | Lagrange 1788, Mecanique analytique | theory
+M m.potential_theory | Potential theory of gravitation (Laplace-Poisson equation) | 1813 | Laplace 1785; Poisson 1813, Bull. Soc. Philomath. 3, 388 ? | theory
+M m.hamilton_mech | Hamiltonian mechanics (canonical equations; Hamilton's principle) | 1834 | Hamilton 1834, Phil. Trans. 124, 247; Hamilton 1835, Phil. Trans. 125, 95 | theory
+M m.hamilton_jacobi | Hamilton-Jacobi theory | 1837 | Jacobi 1837, J. Reine Angew. Math. 17, 97 ? | theory
+# ---------------- state spaces
+S s.aristotle_place | Qualitative state: natural place and natural/violent motion | -350~ | Aristotle c.350 BCE, Physics | space
+S s.statics_cfg | Weights, lever arms, displaced volumes (static equilibrium) | -250~ | Archimedes c.250 BCE | space
+S s.geo_cfg | Geocentric configuration: angles on deferents and epicycles | 150~ | Ptolemy c.150, Almagest | space
+S s.helio_circles | Heliocentric circular orbits with epicycles | 1543 | Copernicus 1543 | space
+S s.tycho_cfg | Sun orbiting a static Earth; planets orbiting the Sun | 1588 | Tycho Brahe 1588 | space
+S s.kepler_elements | Keplerian orbital elements (ellipses, areal rate) | 1609 | Kepler 1609 | space
+S s.galileo_kin | Position, velocity and uniform acceleration of a body | 1638 | Galileo 1638 | space
+S s.vortex_plenum | Plenum of circulating vortices | 1644 | Descartes 1644 | space
+S s.newton_qv | Positions and velocities of point masses in absolute space and time | 1687 | Newton 1687 | space
+S s.rigid_cfg | Rigid body: position, orientation in SO(3), angular velocity | 1765 | Euler 1765 | space
+S s.config_TQ | Generalized coordinates and velocities (tangent bundle TQ) | 1788 | Lagrange 1788 | space
+S s.grav_potential | Gravitational potential field Phi(x) | 1813 | Poisson 1813 | space
+S s.phase_space | Phase space T*Q (canonical coordinates; symplectic structure) | 1834 | Hamilton 1834 | space
+S s.hj_action | Action function S(q,t) and its characteristics | 1837 | Jacobi 1837 | space
+# ---------------- state-space definitions and lineage
+def m.aristotle_dyn > s.aristotle_place NEW
+def m.archimedes_statics > s.statics_cfg NEW
+def m.ptolemy > s.geo_cfg NEW
+def m.copernicus > s.helio_circles REPLACE
+bld s.geo_cfg > m.copernicus
+def m.tycho_model > s.tycho_cfg MERGE
+bld s.geo_cfg,s.helio_circles > m.tycho_model
+def m.kepler_model > s.kepler_elements REFINE
+bld s.helio_circles > m.kepler_model
+def m.galileo_kin > s.galileo_kin REPLACE
+bld s.aristotle_place > m.galileo_kin
+def m.descartes_vortex > s.vortex_plenum NEW
+bld s.helio_circles > m.descartes_vortex
+def m.newton_laws > s.newton_qv MERGE
+bld s.galileo_kin,s.kepler_elements > m.newton_laws
+bld s.newton_qv > m.newton_gravity
+bld s.newton_qv > m.least_action
+def m.euler_rigid > s.rigid_cfg EXTEND
+bld s.newton_qv > m.euler_rigid
+bld s.newton_qv > m.celestial_perturbation
+def m.lagrange_mech > s.config_TQ EXTEND
+bld s.newton_qv,s.rigid_cfg > m.lagrange_mech
+def m.potential_theory > s.grav_potential EXTEND
+bld s.newton_qv > m.potential_theory
+def m.hamilton_mech > s.phase_space RELABEL
+bld s.config_TQ > m.hamilton_mech
+def m.hamilton_jacobi > s.hj_action RELABEL
+bld s.phase_space > m.hamilton_jacobi
+# ---------------- motivation
+mot o.planet_motions > m.ptolemy :data
+mot o.planet_motions > m.copernicus :data
+mot o.planet_motions > m.tycho_model :data
+mot o.tycho_data > m.kepler_model :anomaly
+mot o.free_fall_t2,o.projectile_parabola,o.pendulum_isochronism > m.galileo_kin :unsolved
+mot o.planet_motions > m.descartes_vortex :data
+mot o.kepler_12,o.kepler_3,o.free_fall_t2 > m.newton_gravity :unify
+mot o.momentum_collisions,o.free_fall_t2,o.pendulum_isochronism > m.newton_laws :unify
+mot o.nutation,o.precession_equinox > m.euler_rigid :unsolved
+mot o.jupiter_saturn,o.lunar_apse > m.celestial_perturbation :anomaly
+mot o.lever_law > m.archimedes_statics :data
+# ---------------- accounts
+acc m.aristotle_dyn > o.free_fall_t2 x
+acc m.aristotle_dyn > o.projectile_parabola x
+acc m.archimedes_statics > o.lever_law +
+acc m.ptolemy > o.planet_motions ~
+acc m.ptolemy > o.precession_equinox ~
+acc m.ptolemy > o.lunar_apse ~
+acc m.ptolemy > o.venus_phases x
+acc m.copernicus > o.planet_motions ~
+acc m.copernicus > o.venus_phases +
+acc m.copernicus > o.jupiter_moons ~
+acc m.copernicus > o.tycho_data x @1609
+acc m.copernicus > o.stellar_parallax + ! @1543
+acc m.tycho_model > o.planet_motions ~
+acc m.tycho_model > o.venus_phases +
+acc m.tycho_model > o.stellar_aberration x
+acc m.tycho_model > o.stellar_parallax x
+acc m.kepler_model > o.tycho_data +
+acc m.kepler_model > o.kepler_12 +
+acc m.kepler_model > o.kepler_3 +
+acc m.kepler_model > o.venus_phases +
+acc m.galileo_kin > o.free_fall_t2 +
+acc m.galileo_kin > o.projectile_parabola +
+acc m.galileo_kin > o.pendulum_isochronism ~
+acc m.descartes_vortex > o.planet_motions ~
+acc m.descartes_vortex > o.kepler_3 x @1687
+acc m.descartes_vortex > o.earth_oblate x @1738
+acc m.newton_laws > o.momentum_collisions +
+acc m.newton_laws > o.vis_viva +
+acc m.newton_laws > o.pendulum_isochronism +
+acc m.newton_laws > o.foucault_pendulum +
+acc m.newton_gravity [s.newton_qv] > o.kepler_12 +
+acc m.newton_gravity [s.newton_qv] > o.kepler_3 +
+acc m.newton_gravity [s.newton_qv] > o.moon_test +
+acc m.newton_gravity [s.newton_qv] > o.free_fall_t2 +
+acc m.newton_gravity [s.newton_qv] > o.pendulum_latitude +
+acc m.newton_gravity [s.newton_qv] > o.earth_oblate + ! @1687
+acc m.newton_gravity [s.newton_qv] > o.stellar_parallax + ! @1687
+acc m.newton_gravity [s.newton_qv] > o.precession_equinox ~ @1687
+acc m.newton_gravity [s.newton_qv,s.rigid_cfg] > o.precession_equinox + @1765 | d'Alembert 1749; Euler 1765
+acc m.newton_gravity [s.newton_qv] > o.lunar_apse ~ @1687
+acc m.newton_gravity [s.newton_qv] > o.lunar_apse + @1752 | Clairaut 1752, Theorie de la Lune
+acc m.newton_gravity [s.newton_qv] > o.halley_return + ! @1705 | Halley 1705, Synopsis Astronomiae Cometicae
+acc m.newton_gravity [s.newton_qv] > o.cavendish +
+acc m.euler_rigid [s.rigid_cfg] > o.nutation ~
+acc m.celestial_perturbation > o.trojans + ! @1772
+acc m.celestial_perturbation > o.jupiter_saturn + @1785
+acc m.celestial_perturbation > o.lunar_apse + @1772
+acc m.celestial_perturbation > o.uranus_residuals x @1821
+acc m.celestial_perturbation > o.neptune + ! @1846
+acc m.celestial_perturbation > o.uranus_residuals + @1846
+# ---------------- intertheory relations
+sup m.galileo_kin > m.aristotle_dyn @1638 | retire | free-fall and projectile regularities
+sup m.copernicus > m.ptolemy @1610 | retire | phases of Venus
+sup m.kepler_model > m.copernicus @1609 | retire | Mars residuals of ~8 arcmin with circular orbits
+ret m.tycho_model @1729 | stellar aberration demonstrates Earth's orbital motion
+sup m.newton_gravity > m.descartes_vortex @1738 | retire | vortices fail Kepler's third law and Earth's oblateness
+uni m.newton_gravity > m.kepler_model,m.galileo_kin @1687
+red m.newton_gravity > m.kepler_model @1687 | two-body problem, planetary mass << solar mass, perturbations neglected
+red m.newton_gravity > m.galileo_kin @1687 | heights << Earth radius (uniform g)
+red m.newton_laws > m.archimedes_statics @1687 | static equilibrium
+eqv m.least_action = m.newton_laws @1744 | conservative systems
+ext m.lagrange_mech > m.newton_laws @1788
+ext m.celestial_perturbation > m.newton_gravity @1772
+eqv m.potential_theory = m.newton_gravity @1813 | field formulation
+eqv m.hamilton_mech = m.lagrange_mech @1834 | Legendre transform (regular Lagrangians)
+uni m.hamilton_mech > m.fermat_least_time,m.lagrange_mech @1834
+eqv m.hamilton_jacobi = m.hamilton_mech @1837
+# accounts added 2026-12-06 (census of unexplained observables)
+acc m.kepler_model > o.planet_motions + @1609 | elliptical orbits (Kepler 1609, Astronomia nova)
+acc m.newton_gravity > o.planet_motions + @1687
+acc m.newton_gravity > o.jupiter_moons + @1687 | Principia Book III, Phenomenon 1: Kepler third law for the satellites of Jupiter

@@ -1,0 +1,138 @@
+@BR AMO | Atomic, molecular and optical physics; chemical physics; cold atoms
+O o.periodic_table | Periodic law of the elements | 1869 | Mendeleev 1869, Z. Chem. 12, 405 | reg
+O o.valence | Directed chemical valence (tetrahedral carbon, optical isomers) | 1874 | van 't Hoff 1874, Arch. Neerl. Sci. Exactes Nat. 9, 445; Le Bel 1874, Bull. Soc. Chim. Paris 22, 337 | reg
+O o.balmer | Balmer formula for the visible hydrogen lines | 1885 | Balmer 1885, Ann. Phys. 261, 80 | reg
+O o.fine_structure | Fine-structure doublets of hydrogen-like spectra | 1887 | Michelson and Morley 1887 (H-alpha doublet) ?; Paschen 1916, Ann. Phys. 355, 901 | phen
+O o.rydberg_ritz | Rydberg formula and Ritz combination principle | 1890 | Rydberg 1890, Phil. Mag. 29, 331; Ritz 1908, ApJ 28, 237 | reg
+O o.helium_spectrum | Helium shows two non-combining line systems (para- and orthohelium) | 1896 | Runge and Paschen 1896, ApJ 3, 4 ? | phen
+O o.pickering_series | Pickering lines in zeta Puppis (He+ spectrum) | 1896 | Pickering 1896, ApJ 4, 369 ?; Evans 1913, Nature 92, 5 | phen
+O o.zeeman_anomalous | Anomalous Zeeman patterns (Preston's and Runge's rules) | 1898 | Preston 1898, Phil. Mag. 45, 325 ?; Runge 1907, Phys. Z. 8, 232 ? | phen
+O o.hydrogen_series | Lyman (UV) and Paschen (IR) series of hydrogen | 1906 | Lyman 1906, ApJ 23, 181; Paschen 1908, Ann. Phys. 332, 537 | phen
+O o.stark | Stark splitting of spectral lines in an electric field | 1913 | Stark 1913, Sitzungsber. Preuss. Akad. Wiss. 1913, 932 | phen
+O o.moseley | Moseley's law: X-ray frequencies proportional to (Z - 1)^2 | 1913 | Moseley 1913, Phil. Mag. 26, 1024 | reg
+O o.molecular_bands | Rotation-vibration band structure of molecular spectra (HCl infrared) | 1919 | Imes 1919, ApJ 50, 251 | phen
+O o.lande_g | Lande's g-formula for anomalous Zeeman splittings | 1923 | Lande 1923, Z. Phys. 15, 189 | reg
+O o.rabi_resonance | Molecular-beam magnetic resonance | 1938 | Rabi, Zacharias, Millman and Kusch 1938, Phys. Rev. 53, 318 | phen
+O o.nmr | Nuclear magnetic resonance in bulk matter | 1946 | Bloch, Hansen and Packard 1946, Phys. Rev. 69, 127; Purcell, Torrey and Pound 1946, Phys. Rev. 69, 37 | phen
+O o.lamb_shift | Lamb shift of hydrogen 2S1/2 - 2P1/2 (~1058 MHz) | 1947 | Lamb and Retherford 1947, Phys. Rev. 72, 241 | phen
+O o.spin_echo | Spin echoes | 1950 | Hahn 1950, Phys. Rev. 80, 580 | phen
+O o.optical_molasses | Laser cooling of atoms in optical molasses | 1985 | Chu et al. 1985, PRL 55, 48 | phen
+O o.quantum_jumps | Quantum jumps of a single trapped ion | 1986 | Nagourney, Sandberg and Dehmelt 1986, PRL 56, 2797; Sauter et al. 1986, PRL 57, 1696; Bergquist et al. 1986, PRL 57, 1699 | phen
+O o.jc_revivals | Collapse and revival of Rabi oscillations (micromaser) | 1987 | Rempe, Walther and Klein 1987, PRL 58, 353 | phen
+O o.sub_doppler | Laser cooling below the Doppler limit | 1988 | Lett et al. 1988, PRL 61, 169 | phen
+O o.atom_interferometry | Atom-interferometric measurement of gravity | 1991 | Kasevich and Chu 1991, PRL 67, 181 | phen
+O o.bec_gas | Bose-Einstein condensation of dilute alkali gases | 1995 | Anderson et al. 1995, Science 269, 198; Davis et al. 1995, PRL 75, 3969 | phen
+O o.casimir_force | Casimir force between conductors measured | 1997 | Lamoreaux 1997, PRL 78, 5 | phen
+O o.superfluid_mott | Superfluid to Mott-insulator transition in an optical lattice | 2002 | Greiner et al. 2002, Nature 415, 39 | phen
+O o.fermi_condensate | Condensation of fermionic atom pairs (BCS-BEC crossover) | 2004 | Regal, Greiner and Jin 2004, PRL 92, 040403; Zwierlein et al. 2004, PRL 92, 120403 | phen
+M m.lewis_pair | Lewis electron-pair bond | 1916 | Lewis 1916, J. Am. Chem. Soc. 38, 762 | model
+M m.spin_hypothesis | Electron spin hypothesis (Uhlenbeck-Goudsmit) with Thomas factor | 1925 | Uhlenbeck and Goudsmit 1925, Naturwissenschaften 13, 953; Thomas 1926, Nature 117, 514 | model
+M m.pauli_exclusion | Pauli exclusion principle | 1925 | Pauli 1925, Z. Phys. 31, 765 | principle
+M m.heitler_london | Heitler-London quantum theory of the covalent bond | 1927 | Heitler and London 1927, Z. Phys. 44, 455 | model
+M m.born_oppenheimer | Born-Oppenheimer separation of nuclear and electronic motion | 1927 | Born and Oppenheimer 1927, Ann. Phys. 389, 457 | model
+M m.mo_theory | Molecular-orbital theory (Hund, Mulliken, Huckel) | 1927 | Hund 1927, Z. Phys. 40, 742; Mulliken 1932, Phys. Rev. 40, 55; Huckel 1931, Z. Phys. 70, 204 | theory
+M m.hartree_fock | Hartree-Fock self-consistent field | 1928 | Hartree 1928, Proc. Camb. Phil. Soc. 24, 89; Fock 1930, Z. Phys. 61, 126 | model
+M m.bloch_equations | Bloch equations for nuclear magnetization (T1, T2) | 1946 | Bloch 1946, Phys. Rev. 70, 460 | model
+M m.gross_pitaevskii | Gross-Pitaevskii mean-field theory of condensates | 1961 | Gross 1961, Nuovo Cimento 20, 454; Pitaevskii 1961, Sov. Phys. JETP 13, 451 | model
+M m.jaynes_cummings | Jaynes-Cummings model (two-level atom and a quantized mode) | 1963 | Jaynes and Cummings 1963, Proc. IEEE 51, 89 | model
+M m.doppler_cooling | Doppler laser-cooling theory (limit hbar Gamma / 2) | 1975 | Hansch and Schawlow 1975, Opt. Commun. 13, 68; Wineland and Dehmelt 1975, Bull. Am. Phys. Soc. 20, 637 | model
+M m.sisyphus_cooling | Polarization-gradient (Sisyphus) cooling | 1989 | Dalibard and Cohen-Tannoudji 1989, J. Opt. Soc. Am. B 6, 2023 | model
+M m.bose_hubbard | Bose-Hubbard model of lattice bosons | 1989 | Fisher, Weichman, Grinstein and Fisher 1989, PRB 40, 546; Jaksch et al. 1998, PRL 81, 3108 | model
+M m.bcs_bec_crossover | BCS-BEC crossover theory | 1969 | Eagles 1969, Phys. Rev. 186, 456; Nozieres and Schmitt-Rink 1985, J. Low Temp. Phys. 59, 195 | theory
+M m.casimir | Casimir effect (zero-point energy between conductors) | 1948 | Casimir 1948, Proc. K. Ned. Akad. Wet. 51, 793 | model
+S s.lewis_pairs | Shared electron pairs between atoms | 1916 | Lewis 1916 | space
+S s.spin_orbit_states | Orbit plus two-valued spin (four quantum numbers) | 1925 | Uhlenbeck and Goudsmit 1925 | space
+S s.shell_configurations | Atomic shell configurations (n, l, m_l, m_s), one electron per state | 1925 | Pauli 1925 | space
+S s.valence_bond | Valence-bond (Heitler-London) two-electron states | 1927 | Heitler and London 1927 | space
+S s.bo_surfaces | Nuclear configurations on electronic potential-energy surfaces | 1927 | Born and Oppenheimer 1927 | space
+S s.mo_states | Delocalized molecular orbitals | 1927 | Hund 1927 | space
+S s.hf_determinants | Antisymmetrized single Slater determinants (self-consistent orbitals) | 1928 | Hartree 1928; Fock 1930 | space
+S s.magnetization | Ensemble magnetization vector with relaxation | 1946 | Bloch 1946 | space
+S s.condensate_wf | Macroscopic condensate wave function psi(r) | 1961 | Gross 1961 | space
+S s.dressed_states | Atom-field dressed states (Jaynes-Cummings ladder) | 1963 | Jaynes and Cummings 1963 | space
+S s.atom_light_velocity | Atomic velocity distribution in light fields (with internal sublevels) | 1975 | Hansch and Schawlow 1975 | space
+S s.lattice_bosons | Boson occupations on lattice sites (Mott or superfluid) | 1989 | Fisher et al. 1989 | space
+S s.crossover_pairs | Paired fermion states from BCS pairs to bound molecules | 1969 | Eagles 1969 | space
+def m.lewis_pair > s.lewis_pairs NEW
+def m.spin_hypothesis > s.spin_orbit_states COMPOSE
+bld s.bs_orbits > m.spin_hypothesis
+def m.pauli_exclusion > s.shell_configurations RESTRICT
+bld s.bs_orbits > m.pauli_exclusion
+def m.heitler_london > s.valence_bond NEW
+bld s.wavefunction,s.lewis_pairs > m.heitler_london
+def m.born_oppenheimer > s.bo_surfaces SPLIT
+bld s.wavefunction > m.born_oppenheimer
+def m.mo_theory > s.mo_states NEW
+bld s.wavefunction > m.mo_theory
+def m.hartree_fock > s.hf_determinants RESTRICT
+bld s.wavefunction,s.shell_configurations > m.hartree_fock
+def m.bloch_equations > s.magnetization NEW
+bld s.spinors > m.bloch_equations
+def m.gross_pitaevskii > s.condensate_wf RESTRICT
+bld s.occupation_numbers,s.hilbert_space > m.gross_pitaevskii
+def m.jaynes_cummings > s.dressed_states COMPOSE
+bld s.hilbert_space,s.fock_space > m.jaynes_cummings
+def m.doppler_cooling > s.atom_light_velocity NEW
+bld s.level_populations > m.doppler_cooling
+bld s.atom_light_velocity > m.sisyphus_cooling
+def m.bose_hubbard > s.lattice_bosons NEW
+bld s.occupation_numbers > m.bose_hubbard
+def m.bcs_bec_crossover > s.crossover_pairs NEW
+bld s.bcs_ground,s.occupation_numbers > m.bcs_bec_crossover
+bld s.fock_space > m.casimir
+mot o.valence > m.lewis_pair :unsolved
+mot o.zeeman_anomalous,o.fine_structure > m.spin_hypothesis :anomaly
+mot o.periodic_table > m.pauli_exclusion :unsolved
+mot o.valence > m.heitler_london :unsolved
+mot o.molecular_bands > m.born_oppenheimer :unsolved
+mot o.valence > m.mo_theory :unsolved
+mot o.periodic_table > m.hartree_fock :data
+mot o.nmr > m.bloch_equations :unsolved
+mot o.optical_molasses > m.sisyphus_cooling :data
+mot o.sub_doppler > m.sisyphus_cooling :anomaly
+acc m.lewis_pair > o.valence ~
+acc m.spin_hypothesis > o.zeeman_anomalous ~
+acc m.spin_hypothesis > o.lande_g ~
+acc m.spin_hypothesis > o.fine_structure + @1926
+acc m.spin_hypothesis > o.thomas_half + @1926
+acc m.pauli_exclusion > o.periodic_table +
+acc m.pauli_exclusion > o.helium_spectrum ~
+acc m.heitler_london > o.valence ~
+acc m.mo_theory > o.valence +
+acc m.born_oppenheimer > o.molecular_bands +
+acc m.hartree_fock > o.periodic_table +
+acc m.qm > o.periodic_table + @1932
+acc m.qm > o.lande_g + @1932
+acc m.qm > o.rabi_resonance +
+acc m.bloch_equations > o.nmr +
+acc m.bloch_equations > o.spin_echo + @1950
+acc m.qm > o.quantum_jumps + ! @1985 | Cook and Kimble 1985, PRL 54, 1023
+acc m.jaynes_cummings > o.jc_revivals + ! @1980 | Eberly, Narozhny and Sanchez-Mondragon 1980, PRL 44, 1323
+acc m.doppler_cooling > o.optical_molasses + ! @1975
+acc m.doppler_cooling > o.sub_doppler x
+acc m.sisyphus_cooling > o.sub_doppler +
+acc m.qm > o.atom_interferometry +
+acc m.bose_einstein > o.bec_gas + ! @1925
+acc m.gross_pitaevskii > o.bec_gas +
+acc m.bose_hubbard > o.superfluid_mott + ! @1998
+acc m.bcs_bec_crossover > o.fermi_condensate + ! @1985
+acc m.casimir > o.casimir_force + ! @1948
+acc m.bohr_model > o.periodic_table ~
+acc m.bohr_model > o.rydberg_ritz +
+acc m.bohr_sommerfeld > o.periodic_table ~
+acc m.maxwell_lorentz > o.zeeman_anomalous x
+acc m.qm > o.rydberg_ritz +
+acc m.qm > o.hydrogen_series +
+acc m.qm > o.moseley +
+acc m.qm > o.pickering_series +
+red m.qm > m.spin_hypothesis @1927 | Pauli spin as the non-relativistic limit
+ext m.hartree_fock > m.pauli_exclusion @1930
+eft m.hartree_fock > m.qm @1932 | mean-field (single determinant) approximation
+eft m.born_oppenheimer > m.qm @1927 | electron/nuclear mass ratio -> 0
+eqv m.mo_theory = m.heitler_london @1935 | two approximation schemes converge with configuration interaction
+eft m.bloch_equations > m.qm @1946 | spin ensembles with phenomenological relaxation
+eft m.gross_pitaevskii > m.qm @1961 | dilute Bose gas, T -> 0 mean field
+eft m.bose_hubbard > m.qm @1998 | lowest band, tight binding in optical lattices
+sup m.sisyphus_cooling > m.doppler_cooling @1989 | restrict | Doppler limit applies to two-level atoms
+red m.sisyphus_cooling > m.doppler_cooling @1989 | single ground sublevel (no polarization gradient)
+ext m.jaynes_cummings > m.qm @1963

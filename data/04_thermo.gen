@@ -1,0 +1,100 @@
+@BR THERMO | Thermodynamics
+O o.boyle_law | Boyle's law pV = const at fixed temperature | 1662 | Boyle 1662, A Defence of the Doctrine Touching the Spring and Weight of the Air | reg
+O o.newton_cooling | Cooling rate proportional to temperature excess | 1701 | Newton 1701, Phil. Trans. 22, 824 | reg
+O o.latent_heat | Latent heat and specific heats | 1761~ | Black c.1761 (Lectures on the Elements of Chemistry, 1803) | phen
+O o.cannon_boring | Heat generated without limit by friction (cannon boring) | 1798 | Rumford 1798, Phil. Trans. 88, 80 | phen
+O o.charles_law | Gas volume proportional to temperature at fixed pressure | 1802 | Gay-Lussac 1802, Ann. Chim. 43, 137 | reg
+O o.combining_volumes | Gases combine in simple volume ratios | 1809 | Gay-Lussac 1809, Mem. Phys. Chim. Soc. Arcueil 2, 207 | reg
+O o.engine_efficiency | Engine output requires a temperature difference; efficiency well below unity | 1824 | Carnot 1824, Reflexions sur la puissance motrice du feu | reg
+O o.joule_equivalent | Mechanical equivalent of heat (~4.15 J/cal) | 1845 | Joule 1845, Phil. Mag. 27, 205; Joule 1850, Phil. Trans. 140, 61 | const
+O o.gas_deviations | Deviations from the ideal-gas law at high pressure | 1847 | Regnault 1847, Mem. Acad. Sci. Inst. France 21, 1 | phen
+O o.heat_flow_direction | Heat flows spontaneously only from hot to cold | 1850 | Clausius 1850, Ann. Phys. 155, 368 | reg
+O o.joule_thomson | Cooling of gases on throttled expansion | 1853 | Joule and Thomson 1853, Phil. Trans. 143, 357 | phen
+O o.kirchhoff_radiation | Emission/absorption ratio is a universal function of frequency and temperature | 1860 | Kirchhoff 1860, Ann. Phys. 185, 275 | reg
+O o.andrews_critical | Critical point of CO2; continuity of liquid and gas | 1869 | Andrews 1869, Phil. Trans. 159, 575 | phen
+O o.stefan_t4 | Total radiated power proportional to T^4 | 1879 | Stefan 1879, Sitzungsber. Akad. Wiss. Wien 79, 391 | reg
+O o.wien_displacement | Wien displacement law lambda_max T = const | 1893 | Wien 1893, Sitzungsber. Preuss. Akad. Wiss. 1893, 55 | reg
+O o.third_law_data | Reaction entropies vanish as T -> 0 | 1906 | Nernst 1906, Nachr. Ges. Wiss. Gottingen 1906, 1 | reg
+M m.caloric | Caloric theory of heat (conserved subtle fluid) | 1783 | Lavoisier and Laplace 1783, Memoire sur la chaleur; Lavoisier 1789, Traite elementaire de chimie | theory
+M m.avogadro | Avogadro's hypothesis (equal volumes, equal numbers of molecules) | 1811 | Avogadro 1811, J. Phys. Chim. Hist. Nat. 73, 58 | model
+M m.fourier_heat | Fourier heat conduction (heat equation) | 1822 | Fourier 1822, Theorie analytique de la chaleur | theory
+M m.carnot_cycle | Carnot's reversible-engine theory | 1824 | Carnot 1824 | theory
+M m.ideal_gas | Ideal-gas law pV = nRT | 1834 | Clapeyron 1834, J. Ec. Polytech. 14, 153 | model
+M m.energy_conservation | Mechanical theory of heat; conservation of energy (Mayer, Joule, Helmholtz) | 1842 | Mayer 1842, Ann. Chem. Pharm. 42, 233; Helmholtz 1847, Uber die Erhaltung der Kraft | principle
+M m.classical_thermo | Classical thermodynamics (first and second laws; entropy) | 1850 | Clausius 1850, Ann. Phys. 155, 368; Thomson 1851, Trans. R. Soc. Edinb. 20, 261; Clausius 1865, Ann. Phys. 201, 353 | theory
+M m.van_der_waals | van der Waals equation of state | 1873 | van der Waals 1873, Over de Continuiteit van den Gas- en Vloeistoftoestand (thesis, Leiden) | model
+M m.gibbs_thermo | Gibbs' chemical thermodynamics (potentials, phase rule) | 1876 | Gibbs 1876, Trans. Conn. Acad. 3, 108; Gibbs 1878, Trans. Conn. Acad. 3, 343 | theory
+M m.radiation_thermo | Thermodynamics of cavity radiation (Kirchhoff, Boltzmann, Wien) | 1884 | Boltzmann 1884, Ann. Phys. 258, 291; Wien 1893 | theory
+M m.nernst_third | Third law (Nernst heat theorem) | 1906 | Nernst 1906 | principle
+S s.caloric_content | Caloric content of bodies (conserved) | 1783 | Lavoisier and Laplace 1783 | space
+S s.molecule_counts | Numbers of molecules in gas volumes | 1811 | Avogadro 1811 | space
+S s.temperature_field | Temperature field T(x,t) | 1822 | Fourier 1822 | space
+S s.engine_cycle | Working substance on a reversible cycle between two reservoirs | 1824 | Carnot 1824 | space
+S s.gas_pvt | Gas state (p, V, T, n) | 1834 | Clapeyron 1834 | space
+S s.thermo_state | Thermodynamic equilibrium state with state functions (U, S) | 1850 | Clausius 1850 | space
+S s.vdw_state | Real-fluid states with liquid-gas coexistence | 1873 | van der Waals 1873 | space
+S s.multiphase_state | Multicomponent multiphase equilibrium (chemical potentials) | 1876 | Gibbs 1876 | space
+S s.cavity_radiation | Equilibrium radiation in a cavity (spectral energy density u(nu,T)) | 1884 | Boltzmann 1884 | space
+def m.caloric > s.caloric_content NEW
+def m.avogadro > s.molecule_counts NEW
+def m.fourier_heat > s.temperature_field NEW
+bld s.caloric_content > m.fourier_heat
+def m.carnot_cycle > s.engine_cycle NEW
+bld s.caloric_content > m.carnot_cycle
+def m.ideal_gas > s.gas_pvt NEW
+bld s.molecule_counts > m.ideal_gas
+bld s.newton_qv > m.energy_conservation
+def m.classical_thermo > s.thermo_state REPLACE
+bld s.engine_cycle,s.gas_pvt,s.caloric_content > m.classical_thermo
+def m.van_der_waals > s.vdw_state EXTEND
+bld s.gas_pvt > m.van_der_waals
+def m.gibbs_thermo > s.multiphase_state EXTEND
+bld s.thermo_state > m.gibbs_thermo
+def m.radiation_thermo > s.cavity_radiation NEW
+bld s.thermo_state,s.em_field > m.radiation_thermo
+bld s.thermo_state > m.nernst_third
+mot o.latent_heat > m.caloric :data
+mot o.combining_volumes > m.avogadro :unsolved
+mot o.newton_cooling > m.fourier_heat :data
+mot o.engine_efficiency > m.carnot_cycle :unsolved
+mot o.boyle_law,o.charles_law > m.ideal_gas :data
+mot o.cannon_boring > m.energy_conservation :anomaly
+mot o.joule_equivalent,o.engine_efficiency,o.cannon_boring > m.classical_thermo :unify
+mot o.gas_deviations,o.andrews_critical > m.van_der_waals :anomaly
+mot o.stefan_t4,o.kirchhoff_radiation > m.radiation_thermo :unsolved
+mot o.third_law_data > m.nernst_third :unsolved
+acc m.caloric > o.latent_heat +
+acc m.caloric > o.newton_cooling ~
+acc m.caloric > o.cannon_boring x
+acc m.caloric > o.joule_equivalent x
+acc m.avogadro > o.combining_volumes +
+acc m.fourier_heat > o.newton_cooling +
+acc m.carnot_cycle > o.engine_efficiency +
+acc m.ideal_gas > o.boyle_law +
+acc m.ideal_gas > o.charles_law +
+acc m.ideal_gas > o.gas_deviations x
+acc m.energy_conservation > o.cannon_boring +
+acc m.energy_conservation > o.joule_equivalent + ! @1842
+acc m.classical_thermo > o.heat_flow_direction +
+acc m.classical_thermo > o.engine_efficiency +
+acc m.classical_thermo > o.joule_equivalent +
+acc m.classical_thermo > o.joule_thomson ~
+acc m.classical_thermo > o.kirchhoff_radiation +
+acc m.van_der_waals > o.gas_deviations +
+acc m.van_der_waals > o.andrews_critical ~
+acc m.van_der_waals > o.joule_thomson ~
+acc m.gibbs_thermo > o.andrews_critical ~
+acc m.radiation_thermo > o.stefan_t4 +
+acc m.radiation_thermo > o.wien_displacement +
+acc m.radiation_thermo > o.kirchhoff_radiation +
+acc m.nernst_third > o.third_law_data +
+sup m.energy_conservation > m.caloric @1850 | retire | heat produced by work (Rumford, Joule)
+uni m.classical_thermo > m.carnot_cycle,m.energy_conservation @1850
+red m.classical_thermo > m.carnot_cycle @1850 | Carnot's bound re-derived without caloric
+red m.van_der_waals > m.ideal_gas @1873 | low density
+ext m.gibbs_thermo > m.classical_thermo @1876
+ext m.radiation_thermo > m.classical_thermo @1884
+ext m.nernst_third > m.classical_thermo @1906
+# accounts added 2026-12-06
+acc m.classical_thermo > o.latent_heat + @1850 | Clausius-Clapeyron relation (Clausius 1850, Ann. Phys. 155, 368)
+acc m.gibbs_thermo > o.voltaic_current + @1882 | cell EMF equals the reaction free energy per transferred charge (Gibbs 1876-78; Helmholtz 1882)

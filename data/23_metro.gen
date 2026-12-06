@@ -1,0 +1,29 @@
+@BR METRO | Metrology and fundamental constants
+O o.josephson_universality | Josephson voltage-frequency ratio 2e/h identical across materials | 1983 | Tsai, Jain and Lukens 1983, PRL 51, 316 ? | reg
+O o.qhe_universality | Quantized Hall resistance h/e^2 identical across devices and materials | 2001 | Jeckelmann and Jeanneret 2001, Rep. Prog. Phys. 64, 1603 | reg
+O o.optical_clocks | Optical lattice clocks at 10^-18 fractional uncertainty | 2015 | Nicholson et al. 2015, Nat. Commun. 6, 6896 | const
+O o.h_consistency | Kibble-balance and silicon-sphere determinations of h agree (basis of the 2019 SI) | 2018 | Newell et al. 2018, Metrologia 55, L13 | const
+O o.alpha_tension | Fine-structure constant from Cs (2018) and Rb (2020) atom recoil differ by more than 5 sigma | 2020 | Parker et al. 2018, Science 360, 191; Morel et al. 2020, Nature 588, 61 | phen
+O o.big_g_scatter | Measurements of G disagree beyond their stated uncertainties | 2018 | Li et al. 2018, Nature 560, 582; Rothleitner and Schlamminger 2017, Rev. Sci. Instrum. 88, 111101 | phen
+acc m.josephson_theory > o.josephson_universality + ! @1962
+acc m.laughlin_gauge > o.qhe_universality + ! @1981
+acc m.tknn > o.qhe_universality + ! @1982
+acc m.qm > o.optical_clocks +
+acc m.josephson_theory > o.h_consistency ~
+acc m.tknn > o.h_consistency ~
+acc m.qed > o.alpha_tension ~ | discrepancy between measurements, not attributed to theory
+acc m.newton_gravity > o.big_g_scatter ~ | discrepancy between measurements, not attributed to theory
+cal o.cavendish > m.newton_gravity
+cal o.millikan_charge > m.maxwell_lorentz
+cal o.millikan_photoelectric > m.light_quanta
+cal o.perrin_avogadro > m.kinetic_theory
+cal o.finite_c > m.corpuscular
+cal o.fizeau_c > m.maxwell_em
+cal o.weber_kohlrausch > m.maxwell_em
+cal o.joule_equivalent > m.classical_thermo
+cal o.theta13 > m.nu_oscillation
+cal o.electron_g2 > m.qed
+cal o.h_consistency > m.qm
+cal o.cathode_rays > m.maxwell_lorentz
+cal o.ns_less_than_one > m.inflation
+cal o.cmb_peaks > m.lcdm

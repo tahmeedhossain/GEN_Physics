@@ -1,0 +1,213 @@
+@BR QM | Quantum mechanics: old quantum theory, formalism, foundations
+O o.blackbody_spectrum | Blackbody spectrum incl. long-wavelength deviations from Wien's law | 1900 | Lummer and Pringsheim 1899, Verh. Dtsch. Phys. Ges. 1, 23; Lummer and Pringsheim 1900, Verh. Dtsch. Phys. Ges. 2, 163; Rubens and Kurlbaum 1900, Sitzungsber. Preuss. Akad. Wiss. 1900, 929 | phen
+O o.photoelectric_lenard | Photoelectron energy depends on frequency, not intensity; threshold | 1902 | Lenard 1902, Ann. Phys. 313, 149 | phen
+O o.atom_stability | Atoms are stable and have a fixed size | 1911 | Rutherford 1911, Phil. Mag. 21, 669 (problem posed by the nuclear atom) | phen
+O o.franck_hertz | Discrete energy losses of electrons in mercury vapour | 1914 | Franck and Hertz 1914, Verh. Dtsch. Phys. Ges. 16, 457 | phen
+O o.millikan_photoelectric | Linear photoelectric law with slope h | 1916 | Millikan 1916, Phys. Rev. 7, 355 | phen
+O o.stern_gerlach | Spatial splitting of a silver beam in two | 1922 | Gerlach and Stern 1922, Z. Phys. 9, 349 | phen
+O o.compton | Compton scattering: wavelength shift of scattered X-rays | 1923 | Compton 1923, Phys. Rev. 21, 483 | phen
+O o.bothe_geiger | Coincidences of recoil electrons and scattered photons (conservation in single events) | 1925 | Bothe and Geiger 1925, Z. Phys. 32, 639; Compton and Simon 1925, Phys. Rev. 26, 289 | phen
+O o.davisson_germer | Electron diffraction from a nickel crystal | 1927 | Davisson and Germer 1927, Phys. Rev. 30, 705; Thomson and Reid 1927, Nature 119, 890 | phen
+O o.field_emission | Cold field emission of electrons (Fowler-Nordheim) | 1928 | Fowler and Nordheim 1928, Proc. R. Soc. A 119, 173 | phen
+O o.ab_effect | Aharonov-Bohm phase from an enclosed flux | 1960 | Chambers 1960, PRL 5, 3; Tonomura et al. 1986, PRL 56, 792 | phen
+O o.electron_double_slit | Electron double-slit interference; single-electron build-up | 1961 | Jonsson 1961, Z. Phys. 161, 454; Tonomura et al. 1989, Am. J. Phys. 57, 117 | phen
+O o.shull_slit | Single-slit diffraction of neutrons (momentum spread) | 1969 | Shull 1969, Phys. Rev. 179, 752 | phen
+O o.neutron_interferometry | Neutron interferometry; gravity-induced phase (COW) | 1975 | Rauch, Treimer and Bonse 1974, Phys. Lett. A 47, 369; Colella, Overhauser and Werner 1975, PRL 34, 1472 | phen
+O o.berry_phase_exp | Geometric phase of photons in a helical fibre | 1986 | Tomita and Chiao 1986, PRL 57, 937 | phen
+O o.zeno_exp | Quantum Zeno effect with trapped ions | 1990 | Itano, Heinzen, Bollinger and Wineland 1990, PRA 41, 2295 | phen
+O o.decoherence_exp | Progressive decoherence of a mesoscopic superposition (cavity QED) | 1996 | Brune et al. 1996, PRL 77, 4887 | phen
+O o.c60_interference | Matter-wave interference of C60 molecules | 1999 | Arndt et al. 1999, Nature 401, 680 | phen
+O o.squid_superposition | Superposition of macroscopic persistent-current states (SQUID) | 2000 | Friedman et al. 2000, Nature 406, 43; van der Wal et al. 2000, Science 290, 773 | phen
+O o.error_disturbance_exp | Violation of Heisenberg's error-disturbance relation; Ozawa relation holds | 2012 | Erhart et al. 2012, Nat. Phys. 8, 185 | phen
+O o.collapse_xray_bound | No spontaneous X-ray emission from germanium at the Diosi-Penrose level | 2021 | Donadi et al. 2021, Nat. Phys. 17, 74 | null
+M m.wien_law | Wien's radiation law (exponential) | 1896 | Wien 1896, Ann. Phys. 294, 662 | model
+M m.planck | Planck's quantum hypothesis (energy elements h nu) | 1900 | Planck 1900, Verh. Dtsch. Phys. Ges. 2, 237; Planck 1901, Ann. Phys. 309, 553 | theory
+M m.rayleigh_jeans | Rayleigh-Jeans law (equipartition over field modes) | 1900 | Rayleigh 1900, Phil. Mag. 49, 539; Jeans 1905, Phil. Mag. 10, 91 | model
+M m.thomson_atom | Thomson's atom (electrons in a sphere of positive charge) | 1904 | Thomson 1904, Phil. Mag. 7, 237 | model
+M m.light_quanta | Einstein's light-quantum hypothesis | 1905 | Einstein 1905, Ann. Phys. 322, 132 | theory
+M m.rutherford_atom | Rutherford's nuclear atom | 1911 | Rutherford 1911, Phil. Mag. 21, 669 | model
+M m.bohr_model | Bohr model (stationary states, quantum jumps) | 1913 | Bohr 1913, Phil. Mag. 26, 1 | model
+M m.bohr_sommerfeld | Bohr-Sommerfeld quantization (elliptic orbits, relativistic fine structure, space quantization) | 1916 | Sommerfeld 1916, Ann. Phys. 356, 1 | model
+M m.correspondence | Correspondence principle | 1920 | Bohr 1920, Z. Phys. 2, 423 | principle
+M m.bks | Bohr-Kramers-Slater theory (statistical energy conservation) | 1924 | Bohr, Kramers and Slater 1924, Phil. Mag. 47, 785 | model
+M m.de_broglie | de Broglie matter waves | 1924 | de Broglie 1925, Ann. Phys. (Paris) 3, 22 | theory
+M m.matrix_mechanics | Matrix mechanics (Heisenberg; Born-Jordan; Born-Heisenberg-Jordan) | 1925 | Heisenberg 1925, Z. Phys. 33, 879; Born and Jordan 1925, Z. Phys. 34, 858; Born, Heisenberg and Jordan 1926, Z. Phys. 35, 557 | theory
+M m.wave_mechanics | Schrodinger wave mechanics | 1926 | Schrodinger 1926, Ann. Phys. 384, 361; Schrodinger 1926, Ann. Phys. 384, 734 | theory
+M m.born_rule | Born's statistical interpretation (probabilities from squared amplitudes) | 1926 | Born 1926, Z. Phys. 37, 863 | principle
+M m.heisenberg_microscope | Heisenberg's error-disturbance heuristic (gamma-ray microscope) | 1927 | Heisenberg 1927, Z. Phys. 43, 172 | model
+M m.copenhagen | Copenhagen interpretation (complementarity; measurement postulate) | 1927 | Bohr 1928, Nature 121, 580 | model
+M m.gamow_tunneling | Quantum tunnelling through potential barriers (Gamow; Gurney-Condon) | 1928 | Gamow 1928, Z. Phys. 51, 204; Gurney and Condon 1928, Nature 122, 439 | model
+M m.pauli_spin | Pauli two-component spin theory | 1927 | Pauli 1927, Z. Phys. 43, 601 | theory
+M m.qm | Hilbert-space quantum mechanics (states, observables, Born rule, unitary dynamics) | 1927 | Dirac 1927, Proc. R. Soc. A 113, 621; Jordan 1927, Z. Phys. 40, 809; von Neumann 1927, Nachr. Ges. Wiss. Gottingen 1927, 1; Dirac 1930, The Principles of Quantum Mechanics; von Neumann 1932, Mathematische Grundlagen der Quantenmechanik | theory
+M m.bohmian | Bohmian (pilot-wave) mechanics | 1952 | Bohm 1952, Phys. Rev. 85, 166; Bohm 1952, Phys. Rev. 85, 180 | model
+M m.everett | Relative-state (many-worlds) formulation | 1957 | Everett 1957, Rev. Mod. Phys. 29, 454 | model
+M m.aharonov_bohm | Aharonov-Bohm theory (potentials act on quantum phases) | 1959 | Aharonov and Bohm 1959, Phys. Rev. 115, 485 | model
+M m.decoherence | Decoherence and environment-induced superselection | 1970 | Zeh 1970, Found. Phys. 1, 69; Zurek 1981, PRD 24, 1516; Zurek 1982, PRD 26, 1862 | theory
+M m.misra_sudarshan | Quantum Zeno effect theory | 1977 | Misra and Sudarshan 1977, J. Math. Phys. 18, 756 | model
+M m.leggett_mqc | Macroscopic quantum coherence proposal | 1980 | Leggett 1980, Prog. Theor. Phys. Suppl. 69, 80 | model
+M m.berry | Geometric (Berry) phase | 1984 | Berry 1984, Proc. R. Soc. A 392, 45; Pancharatnam 1956, Proc. Indian Acad. Sci. A 44, 247 | theory
+M m.grw | Spontaneous-localization collapse model (GRW) | 1986 | Ghirardi, Rimini and Weber 1986, PRD 34, 470 | model
+M m.diosi_penrose | Gravity-related collapse model (Diosi-Penrose) | 1987 | Diosi 1987, Phys. Lett. A 120, 377; Penrose 1996, Gen. Relativ. Gravit. 28, 581 | model
+M m.ozawa | Ozawa's universally valid error-disturbance relation | 2003 | Ozawa 2003, PRA 67, 042105 | theory
+S s.planck_resonators | Material oscillators with quantized energy elements | 1900 | Planck 1900 | space
+S s.light_quanta | Radiation as a gas of light quanta (energy h nu, momentum h nu / c) | 1905 | Einstein 1905 | space
+S s.thomson_atom | Electrons embedded in a uniform positive sphere | 1904 | Thomson 1904 | space
+S s.rutherford_atom | Point nucleus with electrons (classical orbits) | 1911 | Rutherford 1911 | space
+S s.bohr_stationary | Discrete stationary states E_n | 1913 | Bohr 1913 | space
+S s.bs_orbits | Quantized elliptic orbits (n, k, m) | 1916 | Sommerfeld 1916 | space
+S s.bks_virtual | Atoms with virtual oscillators and statistical radiation field | 1924 | Bohr, Kramers and Slater 1924 | space
+S s.matter_wave | Matter wave of frequency E/h and wavelength h/p | 1924 | de Broglie 1924 | space
+S s.matrix_states | Transition-amplitude arrays (matrices of observables) | 1925 | Heisenberg 1925 | space
+S s.wavefunction | Wave function psi(x,t) on configuration space | 1926 | Schrodinger 1926 | space
+S s.spinors | Pauli spinors in L^2(R^3) tensor C^2 | 1927 | Pauli 1927 | space
+S s.hilbert_space | Rays in Hilbert space; density operators | 1927 | von Neumann 1927, Nachr. Ges. Wiss. Gottingen 1927, 1; Landau 1927, Z. Phys. 45, 430; von Neumann 1927, Nachr. Ges. Wiss. Gottingen 1927, 245; von Neumann 1932 | space
+S s.bohm_cfg | Wave function plus actual particle configuration | 1952 | Bohm 1952 | space
+S s.everett_branches | Universal wave function with decohering branches | 1957 | Everett 1957 | space
+S s.pointer_states | System-apparatus-environment states with einselected pointer basis | 1981 | Zurek 1981 | space
+S s.grw_states | Wave function with stochastic spontaneous localizations | 1986 | Ghirardi, Rimini and Weber 1986 | space
+bld s.cavity_radiation > m.wien_law
+def m.planck > s.planck_resonators NEW
+bld s.cavity_radiation,s.macrostate_W > m.planck
+bld s.cavity_radiation > m.rayleigh_jeans
+bld s.em_field > m.rayleigh_jeans
+def m.thomson_atom > s.thomson_atom NEW
+bld s.fields_charges > m.thomson_atom
+def m.light_quanta > s.light_quanta REPLACE
+bld s.em_field,s.planck_resonators > m.light_quanta
+def m.rutherford_atom > s.rutherford_atom REPLACE
+bld s.thomson_atom > m.rutherford_atom
+def m.bohr_model > s.bohr_stationary RESTRICT
+bld s.rutherford_atom > m.bohr_model
+def m.bohr_sommerfeld > s.bs_orbits REFINE
+bld s.bohr_stationary > m.bohr_sommerfeld
+bld s.bs_orbits > m.correspondence
+def m.bks > s.bks_virtual NEW
+bld s.bs_orbits > m.bks
+def m.de_broglie > s.matter_wave NEW
+bld s.bs_orbits,s.light_quanta > m.de_broglie
+def m.matrix_mechanics > s.matrix_states REPLACE
+bld s.bs_orbits > m.matrix_mechanics
+def m.wave_mechanics > s.wavefunction REPLACE
+bld s.matter_wave,s.config_TQ > m.wave_mechanics
+bld s.wavefunction > m.born_rule
+bld s.wavefunction > m.heisenberg_microscope
+bld s.wavefunction > m.copenhagen
+bld s.wavefunction > m.gamow_tunneling
+def m.pauli_spin > s.spinors COMPOSE
+bld s.wavefunction > m.pauli_spin
+def m.qm > s.hilbert_space MERGE
+bld s.matrix_states,s.wavefunction,s.spinors > m.qm
+def m.bohmian > s.bohm_cfg COMPOSE
+bld s.wavefunction > m.bohmian
+def m.everett > s.everett_branches EXTEND
+bld s.hilbert_space > m.everett
+bld s.hilbert_space > m.aharonov_bohm
+def m.decoherence > s.pointer_states COMPOSE
+bld s.hilbert_space > m.decoherence
+bld s.hilbert_space > m.misra_sudarshan
+bld s.hilbert_space > m.leggett_mqc
+bld s.hilbert_space > m.berry
+def m.grw > s.grw_states EXTEND
+bld s.hilbert_space > m.grw
+bld s.grw_states > m.diosi_penrose
+bld s.hilbert_space > m.ozawa
+mot o.blackbody_spectrum > m.planck :anomaly
+mot o.photoelectric_lenard,o.blackbody_spectrum > m.light_quanta :anomaly
+mot o.cathode_rays > m.thomson_atom :unsolved
+mot o.geiger_marsden > m.rutherford_atom :anomaly
+mot o.atom_stability,o.balmer > m.bohr_model :anomaly
+mot o.fine_structure,o.stark > m.bohr_sommerfeld :unsolved
+mot o.compton > m.bks :anomaly
+mot o.compton > m.de_broglie :data
+mot o.helium_spectrum,o.zeeman_anomalous > m.matrix_mechanics :anomaly
+mot o.zeeman_anomalous,o.stern_gerlach > m.pauli_spin :anomaly
+mot o.geiger_nuttall > m.gamow_tunneling :unsolved
+acc m.wien_law > o.blackbody_spectrum ~
+acc m.wien_law > o.wien_displacement +
+acc m.rayleigh_jeans > o.blackbody_spectrum x
+acc m.planck > o.blackbody_spectrum +
+acc m.planck > o.stefan_t4 +
+acc m.planck > o.wien_displacement +
+acc m.maxwell_lorentz > o.photoelectric_lenard x
+acc m.light_quanta > o.photoelectric_lenard +
+acc m.light_quanta > o.millikan_photoelectric + ! @1905
+acc m.light_quanta > o.compton + @1923 | Compton 1923; Debye 1923, Phys. Z. 24, 161
+acc m.thomson_atom > o.geiger_marsden x
+acc m.thomson_atom > o.atom_stability ~
+acc m.rutherford_atom > o.geiger_marsden + @1911
+acc m.rutherford_atom > o.rutherford_scattering_law + ! @1911
+acc m.rutherford_atom > o.atom_stability x
+acc m.maxwell_lorentz > o.atom_stability x
+acc m.bohr_model > o.atom_stability +
+acc m.bohr_model > o.balmer +
+acc m.bohr_model > o.hydrogen_series +
+acc m.bohr_model > o.franck_hertz + @1915
+acc m.bohr_model > o.pickering_series + @1913 | lines reassigned to He+ (laboratory confirmation Evans 1913, Nature 92, 5)
+acc m.bohr_model > o.moseley ~
+acc m.bohr_model > o.helium_spectrum x
+acc m.bohr_model > o.zeeman_anomalous x
+acc m.bohr_sommerfeld > o.fine_structure +
+acc m.bohr_sommerfeld > o.stark +
+acc m.bohr_sommerfeld > o.stern_gerlach ~
+acc m.bohr_sommerfeld > o.zeeman_anomalous x
+acc m.bohr_sommerfeld > o.helium_spectrum x
+acc m.bks > o.bothe_geiger x ! @1924
+acc m.light_quanta > o.bothe_geiger + @1925
+acc m.de_broglie > o.davisson_germer + ! @1924
+acc m.matrix_mechanics > o.balmer + @1926 | Pauli 1926, Z. Phys. 36, 336
+acc m.wave_mechanics > o.balmer +
+acc m.wave_mechanics > o.stark + @1926
+acc m.wave_mechanics > o.franck_hertz +
+acc m.wave_mechanics > o.davisson_germer + @1927
+acc m.pauli_spin > o.stern_gerlach + @1927
+acc m.pauli_spin > o.zeeman_anomalous + @1927
+acc m.gamow_tunneling > o.geiger_nuttall +
+acc m.gamow_tunneling > o.field_emission +
+acc m.heisenberg_microscope > o.error_disturbance_exp x
+acc m.ozawa > o.error_disturbance_exp + !
+acc m.qm > o.balmer +
+acc m.qm > o.helium_spectrum + @1932
+acc m.qm > o.davisson_germer +
+acc m.qm > o.electron_double_slit +
+acc m.qm > o.shull_slit + ! @1932
+acc m.qm > o.neutron_interferometry +
+acc m.qm > o.c60_interference + !
+acc m.qm > o.photoelectric_lenard +
+acc m.qm > o.atom_stability +
+acc m.qm > o.error_disturbance_exp +
+acc m.qm > o.collapse_xray_bound +
+acc m.aharonov_bohm > o.ab_effect + ! @1959
+acc m.berry > o.berry_phase_exp + ! @1984
+acc m.misra_sudarshan > o.zeno_exp + ! @1977
+acc m.decoherence > o.decoherence_exp + ! @1982
+acc m.leggett_mqc > o.squid_superposition + ! @1980
+acc m.diosi_penrose > o.collapse_xray_bound x
+acc m.grw > o.collapse_xray_bound ~
+acc m.newton_laws > o.electron_double_slit x
+acc m.newton_laws > o.c60_interference x
+acc m.newton_laws > o.davisson_germer x
+acc m.newton_laws > o.field_emission x
+acc m.newton_laws > o.geiger_nuttall x
+conf m.wave_mechanics ~ m.sr @1926 | resolved=m.dirac_eq@1928 | non-relativistic wave equation; Klein-Gordon negative probabilities
+conf m.qm ~ m.qm @1932 | measurement problem: unitary evolution versus definite outcomes (still debated)
+conf m.qm ~ m.lhv @1935 | resolved=m.qm@2015 | EPR completeness argument versus local realism (settled empirically by Bell tests)
+red m.planck > m.rayleigh_jeans @1900 | h nu << kT
+red m.planck > m.wien_law @1900 | h nu >> kT
+sup m.rutherford_atom > m.thomson_atom @1911 | retire | large-angle alpha scattering
+sup m.light_quanta > m.bks @1925 | retire | energy-momentum conservation in single scattering events
+eqv m.matrix_mechanics = m.wave_mechanics @1926 | Schrodinger 1926, Ann. Phys. 384, 734; Eckart 1926, Phys. Rev. 28, 711
+uni m.qm > m.matrix_mechanics,m.wave_mechanics,m.born_rule @1932
+red m.wave_mechanics > m.bohr_sommerfeld @1926 | WKB / large quantum numbers (Wentzel, Kramers, Brillouin 1926)
+red m.qm > m.hamilton_mech @1927 | hbar -> 0 (Ehrenfest 1927, Z. Phys. 45, 455)
+red m.wave_mechanics > m.bohr_model @1926 | hydrogen energy levels (Schrodinger 1926; in matrix mechanics Pauli 1926, Z. Phys. 36, 336)
+ext m.pauli_spin > m.wave_mechanics @1927
+eqv m.bohmian = m.qm @1952 | empirical
+eqv m.everett = m.qm @1957 | empirical
+eqv m.copenhagen = m.qm @1932 | empirical
+ext m.decoherence > m.qm @1981
+ext m.grw > m.qm @1986
+ret m.diosi_penrose @2021 | parameter-free version excluded by X-ray emission bounds
+sup m.ozawa > m.heisenberg_microscope @2012 | retire | measured error-disturbance below Heisenberg's product
+red m.wave_mechanics > m.de_broglie @1926 | free particles
+# relation added 2026-12-06
+ext m.qm > m.pauli_exclusion @1927 | antisymmetric many-fermion states (Heisenberg 1926, Z. Phys. 38, 411; Dirac 1926, Proc. R. Soc. A 112, 661)

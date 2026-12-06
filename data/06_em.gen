@@ -1,0 +1,111 @@
+@BR EM | Electromagnetism
+O o.no_monopoles | Every magnet has two poles; breaking a magnet gives two magnets | 1269 | Peregrinus 1269, Epistola de magnete | reg
+O o.earth_magnet | Earth acts as a magnet (terrella experiments) | 1600 | Gilbert 1600, De Magnete | phen
+O o.static_electricity | Electrostatic attraction and repulsion; two kinds of electricity | 1733 | du Fay 1733, Mem. Acad. R. Sci. 1733 | phen
+O o.charge_conservation | Conservation of electric charge (Franklin; Faraday's ice-pail) | 1747 | Franklin 1751, Experiments and Observations on Electricity; Faraday 1843, Phil. Mag. 22, 200 ? | reg
+O o.coulomb_law | Inverse-square law of electrostatic force (torsion balance) | 1785 | Coulomb 1785, Mem. Acad. R. Sci. 1785, 569 | reg
+O o.voltaic_current | Steady current from dissimilar metals (voltaic pile) | 1800 | Volta 1800, Phil. Trans. 90, 403 | phen
+O o.oersted | Electric current deflects a compass needle | 1820 | Oersted 1820, Experimenta circa effectum conflictus electrici in acum magneticam; Ann. Philos. 16, 273 | phen
+O o.ampere_force | Force between current-carrying wires | 1820 | Ampere 1820, Ann. Chim. Phys. 15, 59 | phen
+O o.biot_savart | Magnetic field of a current falls as 1/r (Biot-Savart) | 1820 | Biot and Savart 1820, Ann. Chim. Phys. 15, 222 | reg
+O o.ohm_law | Ohm's law V = IR | 1827 | Ohm 1827, Die galvanische Kette, mathematisch bearbeitet | reg
+O o.faraday_induction | Electromagnetic induction by changing flux | 1831 | Faraday 1832, Phil. Trans. 122, 125 | phen
+O o.electrolysis_laws | Faraday's laws of electrolysis (fixed charge per equivalent) | 1834 | Faraday 1834, Phil. Trans. 124, 77 | reg
+O o.faraday_rotation | Magneto-optical rotation of polarization | 1845 | Faraday 1846, Phil. Trans. 136, 1 | phen
+O o.weber_kohlrausch | Ratio of electromagnetic to electrostatic units equals the speed of light | 1856 | Weber and Kohlrausch 1856, Ann. Phys. 175, 10 | const
+O o.hall_effect | Transverse Hall voltage in a magnetic field | 1879 | Hall 1879, Am. J. Math. 2, 287 | phen
+O o.hertz_waves | Generation and detection of electromagnetic waves | 1888 | Hertz 1888, Ann. Phys. 270, 551 | phen
+O o.zeeman_normal | Normal Zeeman splitting of spectral lines | 1896 | Zeeman 1897, Phil. Mag. 43, 226 | phen
+O o.cathode_rays | Cathode rays deflected by electric and magnetic fields; e/m of the electron | 1897 | Thomson 1897, Phil. Mag. 44, 293 | phen
+O o.radiation_pressure | Radiation pressure of light measured | 1901 | Lebedev 1901, Ann. Phys. 311, 433; Nichols and Hull 1901, Phys. Rev. 13, 307 | phen
+O o.millikan_charge | Quantized electric charge (oil drops) | 1913 | Millikan 1913, Phys. Rev. 2, 109 | const
+O o.synchrotron_radiation | Synchrotron radiation from relativistic electrons | 1947 | Elder et al. 1947, Phys. Rev. 71, 829 | phen
+O o.coulomb_precision | Coulomb's law exact to 1 part in 10^16 (photon-mass bound) | 1971 | Williams, Faller and Hill 1971, PRL 26, 721 | reg
+M m.gilbert_magnetism | Gilbert's magnetic philosophy (Earth as a great magnet) | 1600 | Gilbert 1600 | model
+M m.fluid_electricity | Franklin's one-fluid theory of electricity | 1747 | Franklin 1751 | model
+M m.coulomb_electrostatics | Electrostatics with inverse-square forces (Coulomb, Poisson) | 1785 | Coulomb 1785; Poisson 1813 | theory
+M m.ampere_electrodynamics | Ampere's electrodynamics of current elements | 1826 | Ampere 1826, Theorie mathematique des phenomenes electro-dynamiques | theory
+M m.circuit_theory | Lumped circuit theory (Ohm, Kirchhoff) | 1845 | Ohm 1827; Kirchhoff 1845, Ann. Phys. 140, 497 | theory
+M m.faraday_fields | Faraday's lines of force (field concept) | 1831 | Faraday 1832; Faraday 1852, Phil. Trans. 142, 25 ? | model
+M m.weber_electrodynamics | Weber's velocity-dependent action-at-a-distance electrodynamics | 1846 | Weber 1846, Abh. K. Sachs. Ges. Wiss. 1846, 209 | theory
+M m.maxwell_em | Maxwell's field theory (displacement current; light as electromagnetic wave) | 1865 | Maxwell 1861, Phil. Mag. 21, 161; Maxwell 1865, Phil. Trans. 155, 459; Maxwell 1873, A Treatise on Electricity and Magnetism | theory
+M m.maxwell_lorentz | Maxwell-Lorentz classical electrodynamics of fields and point charges (Lorentz force, Larmor radiation) | 1895 | Lorentz 1892, Arch. Neerl. 25, 363; Lorentz 1895, Versuch einer Theorie der electrischen und optischen Erscheinungen in bewegten Korpern; Larmor 1897, Phil. Mag. 44, 503 | theory
+S s.fluid_electric | Quantity of electric fluid (surplus or deficit) | 1747 | Franklin 1751 | space
+S s.magnet_poles | Magnetic poles and orientations | 1600 | Gilbert 1600 | space
+S s.charge_distribution | Static charge distribution and potential (action at a distance) | 1785 | Coulomb 1785 | space
+S s.current_elements | Current elements and their relative positions | 1826 | Ampere 1826 | space
+S s.field_lines | Configurations of lines of force | 1831 | Faraday 1832 | space
+S s.circuit_state | Node potentials and branch currents | 1845 | Kirchhoff 1845 | space
+S s.weber_particles | Electric particles with relative positions and velocities | 1846 | Weber 1846 | space
+S s.em_field | Electromagnetic field (E, B) with sources (rho, j) in space | 1865 | Maxwell 1865 | space
+S s.fields_charges | Electromagnetic field plus point charges with trajectories (Lienard-Wiechert) | 1895 | Lorentz 1895 | space
+def m.gilbert_magnetism > s.magnet_poles NEW
+def m.fluid_electricity > s.fluid_electric NEW
+def m.coulomb_electrostatics > s.charge_distribution NEW
+bld s.fluid_electric > m.coulomb_electrostatics
+def m.ampere_electrodynamics > s.current_elements NEW
+bld s.charge_distribution > m.ampere_electrodynamics
+def m.faraday_fields > s.field_lines NEW
+bld s.magnet_poles > m.faraday_fields
+def m.circuit_theory > s.circuit_state NEW
+bld s.current_elements > m.circuit_theory
+def m.weber_electrodynamics > s.weber_particles NEW
+bld s.charge_distribution,s.current_elements > m.weber_electrodynamics
+def m.maxwell_em > s.em_field MERGE
+bld s.field_lines,s.charge_distribution,s.current_elements > m.maxwell_em
+def m.maxwell_lorentz > s.fields_charges COMPOSE
+bld s.em_field,s.newton_qv > m.maxwell_lorentz
+mot o.earth_magnet,o.no_monopoles > m.gilbert_magnetism :data
+mot o.static_electricity > m.fluid_electricity :unsolved
+mot o.coulomb_law,o.static_electricity > m.coulomb_electrostatics :data
+mot o.oersted,o.ampere_force,o.biot_savart > m.ampere_electrodynamics :unsolved
+mot o.faraday_induction > m.faraday_fields :unsolved
+mot o.ohm_law > m.circuit_theory :data
+mot o.faraday_induction,o.ampere_force > m.weber_electrodynamics :unify
+mot o.faraday_induction,o.faraday_rotation,o.weber_kohlrausch > m.maxwell_em :unify
+mot o.fizeau_drag > m.maxwell_lorentz :unify
+acc m.gilbert_magnetism > o.earth_magnet +
+acc m.gilbert_magnetism > o.no_monopoles +
+acc m.fluid_electricity > o.static_electricity ~
+acc m.fluid_electricity > o.charge_conservation +
+acc m.coulomb_electrostatics > o.coulomb_law +
+acc m.coulomb_electrostatics > o.static_electricity +
+acc m.ampere_electrodynamics > o.ampere_force +
+acc m.ampere_electrodynamics > o.biot_savart +
+acc m.ampere_electrodynamics > o.oersted +
+acc m.faraday_fields > o.faraday_induction ~
+acc m.faraday_fields > o.faraday_rotation ~
+acc m.circuit_theory > o.ohm_law +
+acc m.weber_electrodynamics > o.faraday_induction +
+acc m.weber_electrodynamics > o.ampere_force +
+acc m.weber_electrodynamics > o.weber_kohlrausch ~
+acc m.weber_electrodynamics > o.hertz_waves x
+acc m.maxwell_em > o.coulomb_law +
+acc m.maxwell_em > o.ampere_force +
+acc m.maxwell_em > o.biot_savart +
+acc m.maxwell_em > o.oersted +
+acc m.maxwell_em > o.faraday_induction +
+acc m.maxwell_em > o.weber_kohlrausch +
+acc m.maxwell_em > o.no_monopoles +
+acc m.maxwell_em > o.charge_conservation +
+acc m.maxwell_em > o.faraday_rotation ~
+acc m.maxwell_em > o.hertz_waves + ! @1865
+acc m.maxwell_em > o.radiation_pressure + ! @1873
+acc m.maxwell_em > o.coulomb_precision +
+acc m.maxwell_lorentz > o.zeeman_normal + @1897
+acc m.maxwell_lorentz > o.fizeau_drag + @1895 | Fresnel coefficient derived to first order in v/c (Lorentz 1892; 1895)
+acc m.maxwell_lorentz > o.cathode_rays +
+acc m.maxwell_lorentz > o.hall_effect ~
+acc m.maxwell_lorentz > o.faraday_rotation +
+acc m.maxwell_lorentz > o.synchrotron_radiation + ! @1944 | Ivanenko and Pomeranchuk 1944, Phys. Rev. 65, 343; Schwinger 1949, Phys. Rev. 75, 1912
+acc m.maxwell_lorentz > o.millikan_charge ~
+uni m.maxwell_em > m.coulomb_electrostatics,m.ampere_electrodynamics,m.faraday_fields,m.fresnel_wave @1865
+red m.maxwell_em > m.coulomb_electrostatics @1865 | static limit
+red m.maxwell_em > m.ampere_electrodynamics @1865 | steady currents, magnetostatics
+eft m.circuit_theory > m.maxwell_em @1865 | quasi-static limit (size << wavelength)
+sup m.maxwell_em > m.weber_electrodynamics @1888 | retire | no finite-speed field waves
+sup m.maxwell_em > m.faraday_fields @1865 | restrict | qualitative field picture made quantitative
+ret m.fluid_electricity @1897 | charge carried by electrons
+ext m.maxwell_lorentz > m.maxwell_em @1895
+# accounts added 2026-12-06
+acc m.maxwell_lorentz > o.electrolysis_laws + @1895 | ions carry integral multiples of an elementary charge (Helmholtz 1881, J. Chem. Soc. 39, 277)

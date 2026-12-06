@@ -1,0 +1,113 @@
+@BR NUC | Nuclear physics
+O o.radioactivity | Uranium emits penetrating radiation (radioactivity) | 1896 | Becquerel 1896, C. R. Acad. Sci. 122, 420; Becquerel 1896, C. R. Acad. Sci. 122, 501 | phen
+O o.radium | Polonium and radium: radioactivity is an atomic property | 1898 | Curie and Curie 1898, C. R. Acad. Sci. 127, 175; Curie, Curie and Bemont 1898, C. R. Acad. Sci. 127, 1215 | phen
+O o.alpha_beta_gamma | Three kinds of radiation (alpha, beta, gamma) | 1899 | Rutherford 1899, Phil. Mag. 47, 109; Villard 1900, C. R. Acad. Sci. 130, 1010 | phen
+O o.decay_law | Exponential decay law; radioactive transmutation | 1902 | Rutherford and Soddy 1902, Phil. Mag. 4, 370; Rutherford and Soddy 1903, Phil. Mag. 5, 576 | reg
+O o.geiger_marsden | Large-angle alpha scattering by gold foil | 1909 | Geiger and Marsden 1909, Proc. R. Soc. A 82, 495 | phen
+O o.rutherford_scattering_law | Alpha-scattering angular distribution follows the Rutherford formula | 1913 | Geiger and Marsden 1913, Phil. Mag. 25, 604 | phen
+O o.geiger_nuttall | Geiger-Nuttall law (half-life versus alpha energy) | 1911 | Geiger and Nuttall 1911, Phil. Mag. 22, 613 | reg
+O o.isotopes | Isotopes; Aston's whole-number rule | 1913 | Soddy 1913, Nature 92, 399; Aston 1919, Phil. Mag. 38, 707 | phen
+O o.beta_continuous | Continuous beta-decay energy spectrum | 1914 | Chadwick 1914, Verh. Dtsch. Phys. Ges. 16, 383; Ellis and Wooster 1927, Proc. R. Soc. A 117, 109 | phen
+O o.transmutation_1919 | Artificial nuclear disintegration (N + alpha -> O + p) | 1919 | Rutherford 1919, Phil. Mag. 37, 581 | phen
+O o.n14_statistics | Nitrogen-14 nucleus obeys Bose statistics with spin 1 | 1929 | Rasetti 1929, PNAS 15, 515; Heitler and Herzberg 1929, Naturwissenschaften 17, 673 | phen
+O o.neutron | Discovery of the neutron | 1932 | Chadwick 1932, Nature 129, 312; Chadwick 1932, Proc. R. Soc. A 136, 692 | phen
+O o.induced_radioactivity | Artificial (induced) radioactivity | 1934 | Joliot and Curie 1934, Nature 133, 201 | phen
+O o.binding_curve | Nuclear binding energy per nucleon (~8 MeV, maximum near iron) | 1935 | Aston 1927, Proc. R. Soc. A 115, 487; Weizsacker 1935, Z. Phys. 96, 431 | reg
+O o.fission | Neutron-induced fission of uranium | 1939 | Hahn and Strassmann 1939, Naturwissenschaften 27, 11; Meitner and Frisch 1939, Nature 143, 239 | phen
+O o.chain_reaction | Self-sustaining fission chain reaction (CP-1) | 1942 | Fermi 1947, Science 105, 27 ? | phen
+O o.magic_numbers | Magic numbers 2, 8, 20, 28, 50, 82, 126 | 1948 | Mayer 1948, Phys. Rev. 74, 235 | reg
+O o.nuclear_deformation | Large quadrupole moments and rotational bands of deformed nuclei | 1949 | Townes, Foley and Low 1949, Phys. Rev. 76, 1415 | phen
+O o.nuclear_size | Nuclear charge radius R ~ 1.2 A^(1/3) fm (electron scattering) | 1956 | Hofstadter 1956, Rev. Mod. Phys. 28, 214 | reg
+O o.mossbauer | Recoilless gamma-ray emission and absorption | 1958 | Mossbauer 1958, Z. Phys. 151, 124 | phen
+O o.halo_nuclei | Neutron halo of Li-11 (anomalously large radius) | 1985 | Tanihata et al. 1985, PRL 55, 2676 | phen
+O o.double_beta_2nu | Two-neutrino double beta decay of Se-82 | 1987 | Elliott, Hahn and Moe 1987, PRL 59, 2020 | phen
+O o.no_0nubb | No neutrinoless double beta decay (half-life > 10^26 yr) | 2016 | KamLAND-Zen 2016, PRL 117, 082503; KamLAND-Zen 2023, PRL 130, 051801 | null
+M m.pe_nucleus | Proton-electron model of the nucleus | 1920 | Rutherford 1920, Proc. R. Soc. A 97, 374 | model
+M m.transmutation_theory | Radioactive transmutation theory (Rutherford-Soddy) | 1902 | Rutherford and Soddy 1902 | model
+M m.bohr_nonconservation | Bohr's statistical energy non-conservation in beta decay | 1930 | Bohr 1932, J. Chem. Soc. 1932, 349 | model
+M m.pauli_neutrino | Neutrino hypothesis | 1930 | Pauli 1930 (open letter of 4 Dec 1930) | model
+M m.pn_nucleus | Proton-neutron nucleus with isospin | 1932 | Heisenberg 1932, Z. Phys. 77, 1; Ivanenko 1932, Nature 129, 798 | model
+M m.fermi_beta | Fermi theory of beta decay (four-fermion contact interaction) | 1934 | Fermi 1934, Z. Phys. 88, 161 | theory
+M m.liquid_drop | Liquid-drop model and semi-empirical mass formula | 1935 | Weizsacker 1935, Z. Phys. 96, 431; Bethe and Bacher 1936, Rev. Mod. Phys. 8, 82; Bohr and Wheeler 1939, Phys. Rev. 56, 426 | model
+M m.yukawa | Yukawa meson theory of the nuclear force | 1935 | Yukawa 1935, Proc. Phys.-Math. Soc. Jpn. 17, 48 | theory
+M m.majorana_nu | Majorana neutrino (lepton-number violation) | 1937 | Majorana 1937, Nuovo Cimento 14, 171; Furry 1939, Phys. Rev. 56, 1184 | model
+M m.shell_model | Nuclear shell model with spin-orbit coupling | 1949 | Mayer 1949, Phys. Rev. 75, 1969; Haxel, Jensen and Suess 1949, Phys. Rev. 75, 1766 | model
+M m.collective_model | Collective (unified) model of deformed nuclei | 1953 | Rainwater 1950, Phys. Rev. 79, 432; Bohr and Mottelson 1953, Dan. Mat. Fys. Medd. 27, 16 | model
+M m.halo_model | Few-body halo model of weakly bound nuclei | 1987 | Hansen and Jonson 1987, Europhys. Lett. 4, 409 | model
+M m.chiral_eft_nuclear | Chiral effective field theory of nuclear forces | 1990 | Weinberg 1990, Phys. Lett. B 251, 288 | eff
+S s.decaying_atoms | Populations of radioactive atoms transmuting at fixed rates | 1902 | Rutherford and Soddy 1902 | space
+S s.pe_nucleus | Nucleus of A protons and A - Z electrons | 1920 | Rutherford 1920 | space
+S s.pn_isospin | Nucleons (p, n) with isospin; nuclei as A-nucleon states | 1932 | Heisenberg 1932 | space
+S s.beta_fock | Nucleon plus created electron-neutrino pair (Fock amplitudes) | 1934 | Fermi 1934 | space
+S s.nuclear_drop | Charged incompressible drop (volume, surface, Coulomb terms; deformations) | 1935 | Weizsacker 1935 | space
+S s.meson_field | Massive scalar meson field around nucleons | 1935 | Yukawa 1935 | space
+S s.nuclear_shells | Nucleon orbitals (n, l, j) in a mean potential with spin-orbit splitting | 1949 | Mayer 1949 | space
+S s.deformed_rotor | Deformed intrinsic state with collective rotations and vibrations | 1953 | Bohr and Mottelson 1953 | space
+def m.transmutation_theory > s.decaying_atoms NEW
+def m.pe_nucleus > s.pe_nucleus NEW
+bld s.rutherford_atom > m.pe_nucleus
+bld s.pe_nucleus > m.bohr_nonconservation
+bld s.pe_nucleus > m.pauli_neutrino
+def m.pn_nucleus > s.pn_isospin REPLACE
+bld s.pe_nucleus > m.pn_nucleus
+def m.fermi_beta > s.beta_fock COMPOSE
+bld s.pn_isospin,s.fock_space > m.fermi_beta
+def m.liquid_drop > s.nuclear_drop NEW
+bld s.pn_isospin > m.liquid_drop
+def m.yukawa > s.meson_field NEW
+bld s.pn_isospin,s.fock_space > m.yukawa
+bld s.beta_fock > m.majorana_nu
+def m.shell_model > s.nuclear_shells NEW
+bld s.pn_isospin > m.shell_model
+def m.collective_model > s.deformed_rotor COMPOSE
+bld s.nuclear_shells,s.nuclear_drop > m.collective_model
+bld s.nuclear_shells > m.halo_model
+bld s.pn_isospin > m.chiral_eft_nuclear
+mot o.radioactivity,o.radium,o.alpha_beta_gamma > m.transmutation_theory :unsolved
+mot o.isotopes,o.transmutation_1919 > m.pe_nucleus :unsolved
+mot o.beta_continuous > m.bohr_nonconservation :anomaly
+mot o.beta_continuous > m.pauli_neutrino :anomaly
+mot o.n14_statistics,o.neutron > m.pn_nucleus :anomaly
+mot o.beta_continuous > m.fermi_beta :anomaly
+mot o.binding_curve > m.liquid_drop :unsolved
+mot o.magic_numbers > m.shell_model :anomaly
+mot o.nuclear_deformation > m.collective_model :anomaly
+mot o.halo_nuclei > m.halo_model :anomaly
+acc m.transmutation_theory > o.decay_law +
+acc m.transmutation_theory > o.radium +
+acc m.qm > o.decay_law + @1932
+acc m.pe_nucleus > o.isotopes +
+acc m.pe_nucleus > o.transmutation_1919 +
+acc m.pe_nucleus > o.n14_statistics x
+acc m.pe_nucleus > o.beta_continuous x
+acc m.bohr_nonconservation > o.beta_continuous ~
+acc m.pauli_neutrino > o.beta_continuous +
+acc m.pn_nucleus > o.n14_statistics +
+acc m.pn_nucleus > o.neutron +
+acc m.pn_nucleus > o.isotopes +
+acc m.fermi_beta > o.beta_continuous +
+acc m.liquid_drop > o.binding_curve +
+acc m.liquid_drop > o.fission + @1939
+acc m.liquid_drop > o.nuclear_size +
+acc m.liquid_drop > o.chain_reaction + ! @1939
+acc m.liquid_drop > o.magic_numbers x
+acc m.shell_model > o.magic_numbers +
+acc m.shell_model > o.nuclear_deformation x
+acc m.collective_model > o.nuclear_deformation +
+acc m.collective_model > o.magic_numbers +
+acc m.liquid_drop > o.halo_nuclei x
+acc m.halo_model > o.halo_nuclei +
+acc m.qm > o.mossbauer + @1958 | Lamb 1939, Phys. Rev. 55, 190
+acc m.fermi_beta > o.double_beta_2nu + ! @1935 | Goeppert-Mayer 1935, Phys. Rev. 48, 512
+acc m.majorana_nu > o.no_0nubb ~ | rates not yet reached; Majorana nature open
+acc m.chiral_eft_nuclear > o.binding_curve ~
+sup m.pn_nucleus > m.pe_nucleus @1932 | retire | nitrogen-14 statistics; neutron discovered
+sup m.fermi_beta > m.bohr_nonconservation @1934 | retire | energy conservation kept with the neutrino
+ext m.fermi_beta > m.pauli_neutrino @1934
+uni m.collective_model > m.liquid_drop,m.shell_model @1953
+ext m.halo_model > m.shell_model @1987
+# accounts added 2026-12-06
+acc m.transmutation_theory > o.radioactivity + @1902 | Rutherford and Soddy 1902, Phil. Mag. 4, 370
+acc m.transmutation_theory > o.alpha_beta_gamma ~ @1902 | alpha and beta rays as particles emitted in transmutation; gamma rays not explained
+acc m.pn_nucleus > o.transmutation_1919 + @1932 | 14N(alpha,p)17O with proton-neutron nuclei
+acc m.fermi_beta > o.induced_radioactivity + @1934 | beta-plus decay of artificially produced nuclides

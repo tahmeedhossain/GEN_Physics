@@ -1,0 +1,103 @@
+@BR GR | General relativity and gravitation
+O o.mercury_perihelion | Excess perihelion advance of Mercury (~43 arcsec per century) | 1859 | Le Verrier 1859, C. R. Acad. Sci. 49, 379; Newcomb 1882, Astron. Pap. Am. Ephem. 1, 363 | phen
+O o.eotvos | Universality of free fall (torsion balance, 10^-8 to 10^-9) | 1890 | Eotvos 1890, Math. Naturwiss. Ber. Ungarn 8, 65 ?; Eotvos, Pekar and Fekete 1922, Ann. Phys. 373, 11 | reg
+O o.light_deflection | Deflection of starlight by the Sun (1919 eclipse) | 1920 | Dyson, Eddington and Davidson 1920, Phil. Trans. A 220, 291 | phen
+O o.pound_rebka | Gravitational redshift over 22.5 m (Pound-Rebka) | 1960 | Pound and Rebka 1960, PRL 4, 337 | phen
+O o.shapiro_delay | Radar echo delay near the Sun | 1968 | Shapiro et al. 1968, PRL 20, 1265; Shapiro et al. 1971, PRL 26, 1132 | phen
+O o.llr_nordtvedt | No Nordtvedt effect in lunar laser ranging | 1976 | Williams et al. 1976, PRL 36, 551; Shapiro et al. 1976, PRL 36, 555 | null
+O o.lensed_quasar | Gravitationally lensed double quasar Q0957+561 | 1979 | Walsh, Carswell and Weymann 1979, Nature 279, 381 | phen
+O o.binary_pulsar | Orbital decay of PSR B1913+16 matching gravitational-wave emission | 1979 | Hulse and Taylor 1975, ApJ 195, L51; Taylor, Fowler and McCulloch 1979, Nature 277, 437; Taylor and Weisberg 1982, ApJ 253, 908 | phen
+O o.gravity_probe_a | Redshift of a rocket-borne maser clock | 1980 | Vessot et al. 1980, PRL 45, 2081 | phen
+O o.cassini_gamma | Shapiro delay of Cassini signals (gamma - 1 ~ 10^-5) | 2003 | Bertotti, Iess and Tortora 2003, Nature 425, 374 | phen
+O o.optical_clock_height | Gravitational time dilation over 33 cm (optical clocks) | 2010 | Chou et al. 2010, Science 329, 1630 | phen
+O o.gp_b | Geodetic and frame-dragging precession (Gravity Probe B) | 2011 | Everitt et al. 2011, PRL 106, 221101 | phen
+O o.gw150914 | Gravitational waves from a binary black-hole merger | 2016 | LIGO and Virgo 2016, PRL 116, 061102 | phen
+O o.gw170817 | Neutron-star merger: gravitational waves and gamma rays arrive together (c_gw = c to 10^-15) | 2017 | LIGO and Virgo 2017, PRL 119, 161101; Abbott et al. 2017, ApJL 848, L13 | phen
+O o.microscope_ep | Weak equivalence principle to ~10^-15 in orbit (MICROSCOPE) | 2017 | Touboul et al. 2017, PRL 119, 231101; Touboul et al. 2022, PRL 129, 121102 | reg
+O o.s2_redshift | Gravitational redshift of star S2 near Sgr A* | 2018 | GRAVITY Collaboration 2018, A&A 615, L15 | phen
+O o.eht_m87 | Shadow of the black hole M87* | 2019 | Event Horizon Telescope Collaboration 2019, ApJL 875, L1 | phen
+M m.vulcan | Intra-Mercurial planet hypothesis (Vulcan) | 1859 | Le Verrier 1859, C. R. Acad. Sci. 49, 379 | model
+M m.einstein_ep | Equivalence principle with gravitational redshift (Einstein 1907) | 1907 | Einstein 1907, Jahrb. Radioakt. Elektron. 4, 411 | principle
+M m.einstein_1911 | Einstein 1911 scalar light-speed gravity (half the GR deflection) | 1911 | Einstein 1911, Ann. Phys. 340, 898 | model
+M m.nordstrom | Nordstrom's scalar gravity | 1913 | Nordstrom 1913, Ann. Phys. 347, 533 | model
+M m.gr | General relativity (Einstein field equations) | 1915 | Einstein 1915, Sitzungsber. Preuss. Akad. Wiss. 1915, 844; Hilbert 1915, Nachr. Ges. Wiss. Gottingen 1915, 395; Einstein 1916, Ann. Phys. 354, 769 | theory
+M m.adm | ADM Hamiltonian formulation of general relativity | 1959 | Arnowitt, Deser and Misner 1959, Phys. Rev. 116, 1322 | theory
+M m.brans_dicke | Brans-Dicke scalar-tensor gravity | 1961 | Brans and Dicke 1961, Phys. Rev. 124, 925 | theory
+M m.singularity_theorems | Singularity theorems (Penrose; Hawking-Penrose) | 1965 | Penrose 1965, PRL 14, 57; Hawking and Penrose 1970, Proc. R. Soc. A 314, 529 | theorem
+M m.horndeski | Horndeski scalar-tensor theories (incl. models with c_gw != c) | 1974 | Horndeski 1974, Int. J. Theor. Phys. 10, 363 | theory
+S s.curved_spacetime | Lorentzian 4-manifold with dynamical metric g_mu_nu | 1915 | Einstein 1915 | space
+S s.schwarzschild | Static spherically symmetric vacuum spacetime (Schwarzschild) | 1916 | Schwarzschild 1916, Sitzungsber. Preuss. Akad. Wiss. 1916, 189 | state
+S s.gw_perturbations | Linearized metric perturbations (gravitational waves) | 1916 | Einstein 1916, Sitzungsber. Preuss. Akad. Wiss. 1916, 688; Einstein 1918, Sitzungsber. 1918, 154 | state
+S s.kerr | Rotating black-hole spacetime (Kerr) | 1963 | Kerr 1963, PRL 11, 237 | state
+S s.scalar_gravity | Scalar gravitational field on flat spacetime | 1913 | Nordstrom 1913 | space
+S s.accelerated_frame | Uniformly accelerated frame equivalent to a gravitational field | 1907 | Einstein 1907 | space
+S s.adm_geometries | Spatial 3-geometries and extrinsic curvature (superspace) | 1959 | Arnowitt, Deser and Misner 1959 | space
+S s.scalar_tensor | Metric plus scalar field | 1961 | Brans and Dicke 1961 | space
+S s.vulcan_orbits | Solar system with an additional inner planet | 1859 | Le Verrier 1859 | space
+def m.vulcan > s.vulcan_orbits EXTEND
+bld s.newton_qv > m.vulcan
+def m.einstein_ep > s.accelerated_frame NEW
+bld s.minkowski > m.einstein_ep
+bld s.accelerated_frame > m.einstein_1911
+def m.nordstrom > s.scalar_gravity NEW
+bld s.minkowski > m.nordstrom
+def m.gr > s.curved_spacetime REPLACE
+bld s.minkowski,s.grav_potential,s.accelerated_frame > m.gr
+def m.gr > s.schwarzschild RESTRICT
+def m.gr > s.gw_perturbations RESTRICT
+def m.gr > s.kerr RESTRICT
+def m.adm > s.adm_geometries RELABEL
+bld s.curved_spacetime > m.adm
+def m.brans_dicke > s.scalar_tensor EXTEND
+bld s.curved_spacetime > m.brans_dicke
+bld s.curved_spacetime > m.singularity_theorems
+bld s.scalar_tensor > m.horndeski
+mot o.mercury_perihelion > m.vulcan :anomaly
+mot o.eotvos > m.gr :data
+mot o.mercury_perihelion > m.gr :anomaly
+acc m.newton_gravity > o.mercury_perihelion x
+acc m.vulcan > o.mercury_perihelion ~
+acc m.newton_gravity > o.light_deflection x @1920 | Newtonian corpuscle value (half the GR deflection)
+acc m.newton_gravity > o.binary_pulsar x
+acc m.newton_gravity > o.shapiro_delay x
+acc m.newton_gravity > o.eotvos +
+acc m.einstein_ep > o.pound_rebka + ! @1907
+acc m.einstein_ep > o.gravity_probe_a + ! @1907
+acc m.einstein_ep > o.optical_clock_height + ! @1907
+acc m.einstein_ep > o.eotvos +
+acc m.einstein_1911 > o.light_deflection x ! @1911
+acc m.nordstrom > o.mercury_perihelion x @1913
+acc m.nordstrom > o.light_deflection x ! @1913
+acc m.gr > o.mercury_perihelion + @1915 | Einstein 1915, Sitzungsber. Preuss. Akad. Wiss. 1915, 831
+acc m.gr > o.light_deflection + ! @1915
+acc m.gr > o.eotvos +
+acc m.gr > o.pound_rebka +
+acc m.gr > o.gravity_probe_a +
+acc m.gr > o.optical_clock_height +
+acc m.gr > o.hafele_keating +
+acc m.gr > o.shapiro_delay + ! @1964 | Shapiro 1964, PRL 13, 789
+acc m.gr > o.cassini_gamma + !
+acc m.gr > o.llr_nordtvedt + !
+acc m.gr > o.lensed_quasar + ! @1936 | Einstein 1936, Science 84, 506; Zwicky 1937, Phys. Rev. 51, 290
+acc m.gr [s.gw_perturbations] > o.binary_pulsar + ! @1918
+acc m.gr [s.gw_perturbations] > o.gw150914 + ! @1916
+acc m.gr [s.gw_perturbations] > o.gw170817 + ! @1916
+acc m.gr > o.gp_b + ! @1960 | Lense and Thirring 1918, Phys. Z. 19, 156; Schiff 1960, PRL 4, 215
+acc m.gr > o.microscope_ep +
+acc m.gr > o.s2_redshift + !
+acc m.gr [s.kerr] > o.eht_m87 + ! @2000 | Falcke, Melia and Agol 2000, ApJ 528, L13
+acc m.brans_dicke > o.cassini_gamma ~ | constrains omega > 40000
+acc m.brans_dicke > o.llr_nordtvedt ~
+acc m.horndeski > o.gw170817 x | Ezquiaga and Zumalacarregui 2017, PRL 119, 251304; Creminelli and Vernizzi 2017, PRL 119, 251302; Baker et al. 2017, PRL 119, 251301
+conf m.sr ~ m.newton_gravity @1905 | resolved=m.gr@1915 | instantaneous action at a distance is not Lorentz invariant
+sup m.gr > m.nordstrom @1919 | retire | no light deflection; wrong perihelion shift
+sup m.gr > m.einstein_1911 @1915 | retire | superseded by the field equations
+ret m.vulcan @1915 | no intra-Mercurial planet found; GR accounts for the perihelion
+uni m.gr > m.sr,m.newton_gravity @1915
+red m.gr > m.newton_gravity @1915 | weak field, v << c
+red m.gr > m.sr @1915 | locally (tangent space) / G -> 0
+ext m.gr > m.einstein_ep @1915
+eqv m.adm = m.gr @1959 | canonical (3+1) formulation
+red m.brans_dicke > m.gr @1961 | coupling omega -> infinity
+ext m.horndeski > m.brans_dicke @1974
+sup m.gr > m.horndeski @2017 | restrict | GW170817 excludes the c_gw != c subclass

@@ -1,0 +1,60 @@
+model,title,year,branch,partial_accounts,failures
+m.least_action,"Principle of least action (Maupertuis, Euler)",1744,MECH,0,0
+m.euler_rigid,Euler's rigid-body dynamics,1765,MECH,1,0
+m.lagrange_mech,"Lagrangian mechanics (generalized coordinates, constraints)",1788,MECH,0,0
+m.potential_theory,Potential theory of gravitation (Laplace-Poisson equation),1813,MECH,0,0
+m.hamilton_jacobi,Hamilton-Jacobi theory,1837,MECH,0,0
+m.poincare_dynamics,Qualitative dynamics; non-integrability of the three-body problem,1890,NLD,1,0
+m.kuramoto,Kuramoto model of coupled phase oscillators,1975,NLD,1,0
+m.soc,Self-organized criticality (sandpile model),1987,NLD,1,0
+m.ergodic_hypothesis,Ergodic hypothesis (time averages equal ensemble averages),1871,STAT,0,1
+m.maxwell_demon,Maxwell's demon (apparent second-law violation by sorting),1871,STAT,0,0
+m.boltzmann_entropy,Statistical entropy S = k log W,1877,STAT,0,0
+m.ising,Lenz-Ising lattice model,1925,STAT,0,0
+m.fermi_dirac,Fermi-Dirac statistics,1926,STAT,0,0
+m.szilard,Szilard engine (information-entropy link),1929,STAT,1,0
+m.kramers_wannier,Kramers-Wannier duality (2D Ising critical point),1941,STAT,1,0
+m.maxent,Maximum-entropy formulation of statistical mechanics,1957,STAT,0,0
+m.scaling,"Scaling hypothesis and block spins (Widom, Kadanoff)",1965,STAT,2,0
+m.adm,ADM Hamiltonian formulation of general relativity,1959,GR,0,0
+m.brans_dicke,Brans-Dicke scalar-tensor gravity,1961,GR,2,0
+m.correspondence,Correspondence principle,1920,QM,0,0
+m.born_rule,Born's statistical interpretation (probabilities from squared amplitudes),1926,QM,0,0
+m.copenhagen,Copenhagen interpretation (complementarity; measurement postulate),1927,QM,0,0
+m.bohmian,Bohmian (pilot-wave) mechanics,1952,QM,0,0
+m.everett,Relative-state (many-worlds) formulation,1957,QM,0,0
+m.grw,Spontaneous-localization collapse model (GRW),1986,QM,1,0
+m.lewis_pair,Lewis electron-pair bond,1916,AMO,1,0
+m.heitler_london,Heitler-London quantum theory of the covalent bond,1927,AMO,1,0
+m.majorana_nu,Majorana neutrino (lepton-number violation),1937,NUC,1,0
+m.yang_mills,Yang-Mills non-abelian gauge theory,1954,HEP,0,0
+m.cabibbo,Cabibbo mixing of weak currents,1963,HEP,0,0
+m.susy,Supersymmetry (Golfand-Likhtman; Wess-Zumino),1974,HEP,1,0
+m.wimp,Thermal-relic weakly interacting massive particles,1977,HEP,1,0
+m.mssm,Minimal supersymmetric Standard Model,1981,HEP,1,1
+m.bogoliubov,Bogoliubov theory of the weakly interacting Bose gas,1947,CMP,1,0
+m.spin_glass_theory,Spin-glass theory (Edwards-Anderson; Sherrington-Kirkpatrick; Parisi),1975,CMP,1,0
+m.rvb_hubbard,Hubbard and resonating-valence-bond models of cuprates; spin-fluctuation d-wave pairing,1986,CMP,2,0
+m.kitaev_chain,Kitaev chain; Majorana modes of topological superconductors,2001,CMP,1,0
+m.mode_coupling_glass,Mode-coupling theory of the glass transition,1984,SOFT,1,0
+m.rfot,Random first-order transition theory of glasses,1989,SOFT,1,0
+m.brownian_ratchet,Brownian-ratchet models of molecular motors,1993,SOFT,1,0
+m.vlasov,Vlasov kinetic equation (collisionless plasma),1938,PLASMA,0,0
+m.reconnection_theory,Magnetic reconnection (Sweet-Parker; Petschek),1957,PLASMA,1,0
+m.fermi_acceleration,Fermi acceleration of cosmic rays (diffusive shock acceleration),1949,ASTRO,1,0
+m.visible_matter_dynamics,Gravitational dynamics of luminous matter only,1933,COSMO,0,3
+m.sakharov,Sakharov conditions for baryogenesis,1967,COSMO,1,0
+m.leptogenesis,Baryogenesis via leptogenesis,1986,COSMO,1,0
+m.dynamical_de,Dynamical dark energy (quintessence; w0-wa parametrization),1988,COSMO,1,1
+m.arrhenius_greenhouse,Arrhenius CO2 greenhouse climate sensitivity,1896,GEO,1,0
+m.kaluza_klein,Kaluza-Klein five-dimensional unification,1921,QG,0,0
+m.canonical_qg,Canonical quantum gravity (Wheeler-DeWitt),1967,QG,0,0
+m.perturbative_qg,Perturbative quantum gravity (non-renormalizable),1974,QG,0,0
+m.hawking_qft,Quantum fields on black-hole backgrounds (Hawking radiation),1974,QG,1,0
+m.unruh,Unruh effect,1976,QG,0,0
+m.string_theory,String theory (superstrings; M-theory),1974,QG,0,0
+m.lqg,Loop quantum gravity,1986,QG,0,0
+m.holography,Holographic principle,1993,QG,0,0
+m.ads_cft,AdS/CFT correspondence,1997,QG,1,0
+m.information_causality,Information causality,2009,QIF,1,0
+m.deutsch_qc,Universal quantum computer (quantum circuit model),1985,QIF,0,0

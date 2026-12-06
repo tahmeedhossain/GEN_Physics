@@ -1,0 +1,27 @@
+node,title,missing
+w.ppt,Partial-transpose (Peres) criterion,member observable
+e.macrorealism_violation,Violation of macrorealism,members>=2
+e.generalized_contextuality,Preparation and measurement contextuality,members>=2
+e.psi_ontic_evidence,Evidence against psi-epistemic models,members>=2
+e.causal_nonseparability,Indefinite causal order,members>=2
+e.lf_violation,Violation of local friendliness,members>=2
+e.complex_amplitudes,Necessity of complex amplitudes in composite quantum systems,members>=2
+k.angular_momentum_conservation,Observations of angular-momentum conservation,members>=2
+k.baryon_conservation,Observations of baryon-number conservation,members>=2
+k.xy3d_exponents,3D XY critical exponents (alpha ~ -0.01),members>=2
+k.bkt_universal_jump,Universal superfluid-density jump 2/pi,members>=2
+k.polymer_exponent,Self-avoiding-walk exponent nu ~ 0.588,members>=2
+k.jointly_measurable,Jointly measurable sets of measurements,members>=2
+k.incompatible,Incompatible sets of measurements,members>=2
+c.purity_free,Maximally mixed state (free state of purity),members>=2
+c.imaginary,States with imaginary coherence,members>=2
+c.local_behaviours,Local (Bell-local) behaviours,members>=2
+c.nonlocal_behaviours,Nonlocal behaviours,members>=2
+c.nc_models,Noncontextual empirical models,members>=2
+c.unsteerable_assemblages,Unsteerable assemblages,members>=2
+c.steerable_assemblages,Steerable assemblages,members>=2
+c.momentum_eigenstates,Momentum eigenstates (plane waves),members>=2
+c.xy3d_critical,3D XY critical states (superfluid lambda point),members>=2
+c.bkt_phase,BKT critical phase (quasi-long-range order in 2D),members>=2
+c.polymer_saw,Self-avoiding polymer coils,members>=2
+f.bkt_models,Models with BKT transitions,members>=2

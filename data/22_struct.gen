@@ -1,0 +1,55 @@
+@BR STRUCT | Structural principles and theorems
+O o.pep_null | No violation of the Pauli exclusion principle in copper (atomic X-rays) | 1990 | Ramberg and Snow 1990, Phys. Lett. B 238, 438 | null
+O o.cpt_tests | Proton and antiproton charge-to-mass ratios agree to 6.9 x 10^-11 | 2015 | Ulmer et al. 2015, Nature 524, 196 | reg
+M m.earnshaw | Earnshaw's theorem (no stable electrostatic equilibrium) | 1842 | Earnshaw 1842, Trans. Camb. Phil. Soc. 7, 97 | theorem
+M m.noether | Noether's theorems (continuous symmetries and conservation laws) | 1918 | Noether 1918, Nachr. Ges. Wiss. Gottingen, Math.-Phys. Kl. 1918, 235 | theorem
+M m.weyl_1918 | Weyl's scale-gauge unification of gravity and electromagnetism | 1918 | Weyl 1918, Sitzungsber. Preuss. Akad. Wiss. 1918, 465 | theory
+M m.weyl_1929 | Phase (U(1)) gauge invariance of the electron field | 1929 | Weyl 1929, Z. Phys. 56, 330 | theory
+M m.wigner_classification | Wigner classification of particles (unitary irreducible representations of the Poincare group) | 1939 | Wigner 1939, Ann. Math. 40, 149 | theorem
+M m.spin_statistics | Spin-statistics theorem | 1940 | Fierz 1939, Helv. Phys. Acta 12, 3; Pauli 1940, Phys. Rev. 58, 716 | theorem
+M m.cpt_theorem | CPT theorem | 1954 | Luders 1954, Dan. Mat. Fys. Medd. 28, 5; Pauli 1955 (Niels Bohr and the Development of Physics, Pergamon) | theorem
+M m.aqft | Axiomatic and algebraic quantum field theory (Wightman; Haag-Kastler) | 1956 | Wightman 1956, Phys. Rev. 101, 860; Haag and Kastler 1964, J. Math. Phys. 5, 848 | axioms
+M m.gleason | Gleason's theorem (Born rule from frame functions, d >= 3) | 1957 | Gleason 1957, J. Math. Mech. 6, 885 | theorem
+M m.goldstone | Goldstone theorem (massless modes of broken continuous symmetries) | 1961 | Goldstone 1961, Nuovo Cimento 19, 154; Goldstone, Salam and Weinberg 1962, Phys. Rev. 127, 965 | theorem
+M m.coleman_mandula | Coleman-Mandula theorem (no nontrivial mixing of spacetime and internal symmetries) | 1967 | Coleman and Mandula 1967, Phys. Rev. 159, 1251; Haag, Lopuszanski and Sohnius 1975, Nucl. Phys. B 88, 257 | theorem
+M m.stability_of_matter | Stability of matter (Dyson-Lenard; Lieb-Thirring) | 1967 | Dyson and Lenard 1967, J. Math. Phys. 8, 423; Lieb and Thirring 1975, PRL 35, 687 | theorem
+M m.anomaly_cancellation | Gauge-anomaly cancellation within each fermion generation | 1972 | Bouchiat, Iliopoulos and Meyer 1972, Phys. Lett. B 38, 519; Gross and Jackiw 1972, PRD 6, 477 | principle
+S s.wigner_uirs | Particle states as Poincare irreps (mass, spin or helicity) | 1939 | Wigner 1939 | space
+S s.weyl_geometry | Weyl geometry with path-dependent lengths | 1918 | Weyl 1918 | space
+def m.wigner_classification > s.wigner_uirs SPLIT
+bld s.hilbert_space,s.minkowski > m.wigner_classification
+def m.weyl_1918 > s.weyl_geometry EXTEND
+bld s.curved_spacetime,s.em_field > m.weyl_1918
+bld s.dirac_spinor,s.em_field > m.weyl_1929
+bld s.config_TQ > m.noether
+bld s.charge_distribution > m.earnshaw
+bld s.wigner_uirs,s.occupation_numbers > m.spin_statistics
+bld s.renormalized_fields > m.cpt_theorem
+bld s.renormalized_fields > m.aqft
+bld s.hilbert_space > m.gleason
+bld s.order_parameter,s.renormalized_fields > m.goldstone
+bld s.wigner_uirs > m.coleman_mandula
+bld s.hilbert_space,s.occupation_numbers > m.stability_of_matter
+bld s.ew_fields > m.anomaly_cancellation
+mot o.pi0_gg > m.anomaly_cancellation :data
+acc m.noether > o.momentum_collisions + #U17
+acc m.noether > o.joule_equivalent + #U17
+acc m.noether > o.kepler_12 + #U17
+acc m.noether > o.charge_conservation + @1929 #U17
+acc m.weyl_1918 > o.spectral_fingerprints x
+acc m.weyl_1929 > o.charge_conservation + #U17
+acc m.wigner_classification > o.neutrino_helicity + @1958 #U17
+acc m.spin_statistics > o.periodic_table + #U17
+acc m.spin_statistics > o.n14_statistics + #U17
+acc m.spin_statistics > o.bec_gas + #U17
+acc m.spin_statistics > o.pep_null + ! @1940
+acc m.cpt_theorem > o.cpt_tests + ! @1955
+acc m.cpt_theorem > o.antiproton + ! @1954
+acc m.goldstone > o.phonon_dispersion + #U17
+acc m.goldstone > o.pion ~ #U17
+acc m.earnshaw > o.atom_stability x
+acc m.stability_of_matter > o.atom_stability +
+acc m.anomaly_cancellation > o.top_quark + ! @1977 | complete third generation required after the b quark and tau
+sup m.weyl_1929 > m.weyl_1918 @1929 | retire | atomic spectra do not depend on history (Einstein's objection)
+ext m.wigner_classification > m.sr @1939
+ext m.aqft > m.qft_early @1956

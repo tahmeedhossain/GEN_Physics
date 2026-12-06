@@ -1,0 +1,33 @@
+observable,title,year,branch,failing_live_models,partial_live_models
+o.nutation,Nutation of Earth's axis,1748,MECH,,m.euler_rigid
+o.vortex_shedding,Periodic vortex shedding and aeolian tones behind cylinders,1878,CONT,,m.navier_stokes
+o.huygens_sync,Spontaneous synchronization of pendulum clocks,1665,NLD,,m.kuramoto
+o.sandpile_powerlaw,Power-law avalanche statistics in a rice pile,1996,NLD,,m.soc
+o.joule_thomson,Cooling of gases on throttled expansion,1853,THERMO,,m.classical_thermo;m.van_der_waals
+o.andrews_critical,Critical point of CO2; continuity of liquid and gas,1869,THERMO,,m.van_der_waals;m.gibbs_thermo;m.mean_field
+o.millikan_charge,Quantized electric charge (oil drops),1913,EM,,m.maxwell_lorentz
+o.alpha_beta_gamma,"Three kinds of radiation (alpha, beta, gamma)",1899,NUC,,m.transmutation_theory
+o.no_0nubb,No neutrinoless double beta decay (half-life > 10^26 yr),2016,NUC,,m.majorana_nu
+o.cosmic_rays,Ionizing radiation increasing with altitude (cosmic rays),1912,HEP,,m.fermi_acceleration
+o.muon,Muon (penetrating cosmic-ray particle of ~200 electron masses),1937,HEP,,m.yukawa
+o.dm_direct_null,No WIMP signal in liquid-xenon direct detection,2023,HEP,,m.wimp
+o.axion_haloscope_null,No axion dark matter found in microwave-cavity searches (ADMX range),2018,HEP,,m.peccei_quinn
+o.monopole_null,No magnetic monopoles found in matter or cosmic-ray searches,1982,HEP,,m.dirac_monopole
+o.spin_glass_cusp,Cusp in the susceptibility of dilute magnetic alloys (spin glass),1972,CMP,,m.spin_glass_theory
+o.iron_pnictide,Superconductivity in iron pnictides,2008,CMP,,m.bcs
+o.majorana_zbp,Zero-bias conductance peaks in nanowires (contested Majorana signatures),2012,CMP,,m.kitaev_chain
+o.tbg,Correlated insulators and superconductivity in magic-angle twisted bilayer graphene,2018,CMP,,m.bistritzer_macdonald
+o.glass_transition,Glass transition: super-Arrhenius slowing; Kauzmann entropy crisis,1948,SOFT,,m.mode_coupling_glass;m.rfot
+o.myoglobin_structure,Three-dimensional structure of myoglobin,1958,SOFT,,m.energy_landscape
+o.kinesin_steps,Kinesin moves in 8-nm steps,1993,SOFT,,m.brownian_ratchet
+o.reconnection_mms,Electron diffusion region of magnetic reconnection observed in space,2016,PLASMA,,m.reconnection_theory
+o.icecube_nu,Astrophysical high-energy neutrinos,2013,ASTRO,,m.accretion
+o.b_modes,No primordial B-modes yet (r < 0.036); 2014 claim withdrawn,2021,COSMO,,m.inflation
+o.desi_dark_energy,"DESI BAO preference for evolving dark energy (w0 > -1, wa < 0; 3.1 sigma with CMB, 2.8-4.2 sigma adding supernovae)",2024,COSMO,,m.lcdm;m.dynamical_de
+o.geomagnetic_reversals,Reversed remanent magnetization in rocks,1906,GEO,,m.geodynamo
+o.analogue_hawking,Thermal Hawking-like radiation from an analogue (BEC) horizon,2016,QG,,m.hawking_qft
+o.qgp_viscosity,Very small shear viscosity to entropy ratio of the quark-gluon plasma,2007,QG,,m.ads_cft;m.qcd
+o.rcs_2019,Random-circuit sampling claimed beyond classical reach (Sycamore),2019,QIF,,m.rcs_hardness
+o.h_consistency,Kibble-balance and silicon-sphere determinations of h agree (basis of the 2019 SI),2018,METRO,,m.josephson_theory;m.tknn
+o.alpha_tension,Fine-structure constant from Cs (2018) and Rb (2020) atom recoil differ by more than 5 sigma,2020,METRO,,m.qed
+o.big_g_scatter,Measurements of G disagree beyond their stated uncertainties,2018,METRO,,m.newton_gravity

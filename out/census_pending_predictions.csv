@@ -1,0 +1,6 @@
+model,model_status,observable,title,status,pred_year,obs_year,where
+m.mssm,proposed,o.no_susy_lhc,No superpartners observed at the LHC up to ~TeV masses,fail,1981,2018,13_hep.gen:251
+m.peccei_quinn,active,o.axion_haloscope_null,No axion dark matter found in microwave-cavity searches (ADMX range),partial,1978,2018,13_hep.gen:254
+m.wimp,proposed,o.dm_direct_null,No WIMP signal in liquid-xenon direct detection,partial,1985,2023,13_hep.gen:255
+m.dirac_monopole,active,o.monopole_null,No magnetic monopoles found in matter or cosmic-ray searches,partial,1931,1982,13_hep.gen:257
+m.inflation,active,o.b_modes,No primordial B-modes yet (r < 0.036); 2014 claim withdrawn,partial,1981,2021,18_cosmo.gen:119

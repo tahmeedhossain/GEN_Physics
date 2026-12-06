@@ -1,0 +1,306 @@
+@BR QIF | Quantum information and foundations
+# ---------- experiments (ground observables)
+O o.bell_freedman_clauser | CHSH-type violation with atomic-cascade photon pairs | 1972 | Freedman and Clauser 1972, PRL 28, 938 | phen
+O o.bell_aspect | Bell violation with time-varying analyzers | 1982 | Aspect, Grangier and Roger 1982, PRL 49, 91; Aspect, Dalibard and Roger 1982, PRL 49, 1804 | phen
+O o.bell_weihs | Bell violation under strict Einstein locality | 1998 | Weihs et al. 1998, PRL 81, 5039 | phen
+O o.ghz_pan | Three-photon GHZ contradiction with local realism | 2000 | Pan et al. 2000, Nature 403, 515 | phen
+O o.bell_hensen | Loophole-free Bell test with electron spins in diamond | 2015 | Hensen et al. 2015, Nature 526, 682 | phen
+O o.bell_giustina | Significant-loophole-free Bell test with entangled photons (Vienna) | 2015 | Giustina et al. 2015, PRL 115, 250401 | phen
+O o.bell_shalm | Strong loophole-free Bell test with entangled photons (NIST) | 2015 | Shalm et al. 2015, PRL 115, 250402 | phen
+O o.tsirelson_approach | CHSH value approaching but not exceeding 2 sqrt(2) | 2015 | Poh et al. 2015, PRL 115, 180408 | phen
+O o.bell_rosenfeld | Event-ready Bell test with entangled atoms | 2017 | Rosenfeld et al. 2017, PRL 119, 010402 | phen
+O o.bell_bigbell | Bell tests with human-generated measurement choices | 2018 | BIG Bell Test Collaboration 2018, Nature 557, 212 | phen
+O o.bell_storz | Loophole-free Bell violation with superconducting circuits | 2023 | Storz et al. 2023, Nature 617, 265 | phen
+O o.ctx_hasegawa | Bell-like (contextuality) inequality violated with single neutrons (path-spin) | 2003 | Hasegawa et al. 2003, Nature 425, 45 | phen
+O o.ctx_kirchmair | State-independent contextuality with trapped ions | 2009 | Kirchmair et al. 2009, Nature 460, 494 | phen
+O o.ctx_amselem | State-independent contextuality with single photons | 2009 | Amselem et al. 2009, PRL 103, 160405 | phen
+O o.ctx_bartosik | Contextuality test in neutron interferometry (Peres-Mermin) | 2009 | Bartosik et al. 2009, PRL 103, 040403 | phen
+O o.ctx_lapkiewicz | KCBS-inequality violation with an indivisible system (photonic qutrit) | 2011 | Lapkiewicz et al. 2011, Nature 474, 490 | phen
+O o.ctx_mazurek | Violation of preparation-and-measurement noncontextuality (Spekkens) | 2016 | Mazurek et al. 2016, Nat. Commun. 7, 11780 | phen
+O o.ctx_leupold | Sustained state-independent contextual correlations of a single ion | 2018 | Leupold et al. 2018, PRL 120, 180401 | phen
+O o.steer_saunders | Experimental EPR steering with photons (steering inequality) | 2010 | Saunders, Jones, Wiseman and Pryde 2010, Nat. Phys. 6, 845 | phen
+O o.steer_wittmann | Loophole-free EPR steering | 2012 | Wittmann et al. 2012, New J. Phys. 14, 053030 | phen
+O o.steer_handchen | One-way EPR steering of Gaussian states | 2012 | Handchen et al. 2012, Nat. Photon. 6, 596 | phen
+O o.lgi_palacios | Leggett-Garg inequality violated by a superconducting qubit | 2010 | Palacios-Laloy et al. 2010, Nat. Phys. 6, 442 | phen
+O o.ew_bourennane | Entanglement detected with witness operators (multiphoton) | 2004 | Bourennane et al. 2004, PRL 92, 087902 | phen
+O o.top_entanglement | Entanglement of top-quark pairs at the LHC | 2024 | ATLAS Collaboration 2024, Nature 633, 542 | phen
+O o.teleport_1997 | Quantum teleportation of a photon polarization state | 1997 | Bouwmeester et al. 1997, Nature 390, 575 | phen
+O o.teleport_2017 | Ground-to-satellite quantum teleportation | 2017 | Ren et al. 2017, Nature 549, 70 | phen
+O o.dense_coding_1996 | Dense coding with entangled photons | 1996 | Mattle, Weinfurter, Kwiat and Zeilinger 1996, PRL 76, 4656 | phen
+O o.qkd_1992 | Experimental quantum key distribution | 1992 | Bennett, Bessette, Brassard, Salvail and Smolin 1992, J. Cryptol. 5, 3 | phen
+O o.qkd_satellite | Satellite-to-ground quantum key distribution | 2017 | Liao et al. 2017, Nature 549, 43 | phen
+O o.shor_15 | Factoring 15 with Shor's algorithm (NMR) | 2001 | Vandersypen et al. 2001, Nature 414, 883 | phen
+O o.mbqc_2005 | One-way (measurement-based) quantum computation with photons | 2005 | Walther et al. 2005, Nature 434, 169 | phen
+O o.rcs_2019 | Random-circuit sampling claimed beyond classical reach (Sycamore) | 2019 | Arute et al. 2019, Nature 574, 505; Pan and Zhang 2022, PRL 129, 090502 | phen
+O o.boson_sampling_2020 | Gaussian boson sampling with 76 detected photons (Jiuzhang) | 2020 | Zhong et al. 2020, Science 370, 1460 | phen
+O o.qec_threshold | Logical error suppression below the surface-code threshold | 2025 | Google Quantum AI 2025, Nature 638, 920 | phen
+O o.wneg_leibfried | Negative Wigner function of ion motional states | 1996 | Leibfried et al. 1996, PRL 77, 4281 | phen
+O o.wneg_lvovsky | Negative Wigner function of a single-photon Fock state | 2001 | Lvovsky et al. 2001, PRL 87, 050402 | phen
+O o.wneg_cat | Cavity-field cat states with negative Wigner functions | 2008 | Deleglise et al. 2008, Nature 455, 510 | phen
+O o.pbr_test | Measurements excluding maximally psi-epistemic models | 2015 | Ringbauer et al. 2015, Nat. Phys. 11, 249 | phen
+O o.causal_witness | Violation of a causal-separability witness with a quantum switch | 2017 | Rubino et al. 2017, Sci. Adv. 3, e1602589 | phen
+O o.lf_test | Violation of local-friendliness inequalities | 2020 | Bong et al. 2020, Nat. Phys. 16, 1199 | phen
+O o.real_qm_test | Network test excluding real-number quantum theory | 2022 | Chen et al. 2022, PRL 128, 040403; Li et al. 2022, PRL 128, 040402 | phen
+O o.pauli_xz | Sharp sigma_x and sigma_z measurements (incompatible pair) | 1932 | von Neumann 1932 | meas
+O o.unsharp_xz | Unsharp sigma_x and sigma_z with visibility <= 1/sqrt(2) (jointly measurable) | 1986 | Busch 1986, PRD 33, 2253 | meas
+# ---------- reference (classical / restricted) models used as foils
+M m.lhv | Local hidden-variable (local realist) models | 1935 | Einstein, Podolsky and Rosen 1935, Phys. Rev. 47, 777; Bell 1964, Physics 1, 195 | ref
+M m.classical_probability | Classical probability theory and classical statistical models (Laplace; Kolmogorov axioms) | 1812 | Laplace 1812, Theorie analytique des probabilites; Kolmogorov 1933, Grundbegriffe der Wahrscheinlichkeitsrechnung | theory
+M m.positive_phase_space | Positive phase-space (classical) descriptions of quantum states | 1932 | Wigner 1932, Phys. Rev. 40, 749; Hudson 1974, Rep. Math. Phys. 6, 249 | ref
+M m.real_qm | Real-number quantum theory (tensor-product composition) | 1960 | Stueckelberg 1960, Helv. Phys. Acta 33, 727; Renou et al. 2021, Nature 600, 625 | theory
+M m.nchv | Kochen-Specker noncontextual hidden-variable models | 1967 | Kochen and Specker 1967, J. Math. Mech. 17, 59 | ref
+M m.macrorealism | Macrorealism with non-invasive measurability | 1985 | Leggett and Garg 1985, PRL 54, 857 | ref
+M m.separable_models | Separable (classically correlated) state models | 1989 | Werner 1989, PRA 40, 4277 | ref
+M m.boxworld | Boxworld / PR-box theory (maximal no-signalling correlations) | 1994 | Popescu and Rohrlich 1994, Found. Phys. 24, 379; Barrett 2007, PRA 75, 032304 | theory
+M m.spekkens_nc | Preparation- and measurement-noncontextual ontological models | 2005 | Spekkens 2005, PRA 71, 052108 | ref
+M m.spekkens_toy | Spekkens toy theory (epistemic restriction) | 2007 | Spekkens 2007, PRA 75, 032110 | theory
+M m.lhs | Local hidden-state models | 2007 | Wiseman, Jones and Doherty 2007, PRL 98, 140402 | ref
+M m.psi_epistemic | psi-epistemic ontological models | 2010 | Harrigan and Spekkens 2010, Found. Phys. 40, 125; Pusey, Barrett and Rudolph 2012, Nat. Phys. 8, 475 | ref
+M m.causal_order | Definite (causally separable) causal order of quantum operations | 2012 | Oreshkov, Costa and Brukner 2012, Nat. Commun. 3, 1092 | ref
+M m.local_friendliness | Local friendliness (absoluteness of observed events plus locality) | 2020 | Bong et al. 2020, Nat. Phys. 16, 1199 | ref
+# ---------- principles and protocols
+M m.tsirelson | Tsirelson bound for quantum correlations | 1980 | Cirel'son 1980, Lett. Math. Phys. 4, 93 | theorem
+M m.information_causality | Information causality | 2009 | Pawlowski et al. 2009, Nature 461, 1101 | principle
+M m.bb84 | BB84 quantum key distribution (security from no-cloning) | 1984 | Bennett and Brassard 1984 (Proc. IEEE Int. Conf. Computers, Systems and Signal Processing, 175); Wootters and Zurek 1982, Nature 299, 802 | protocol
+M m.deutsch_qc | Universal quantum computer (quantum circuit model) | 1985 | Feynman 1982, Int. J. Theor. Phys. 21, 467; Deutsch 1985, Proc. R. Soc. A 400, 97 | theory
+M m.e91 | Entanglement-based key distribution with Bell-test security | 1991 | Ekert 1991, PRL 67, 661 | protocol
+M m.dense_coding | Superdense coding | 1992 | Bennett and Wiesner 1992, PRL 69, 2881 | protocol
+M m.teleportation | Quantum teleportation | 1993 | Bennett et al. 1993, PRL 70, 1895 | protocol
+M m.shor_algorithm | Shor's factoring algorithm | 1994 | Shor 1994 (Proc. 35th FOCS, 124); Shor 1997, SIAM J. Comput. 26, 1484 | protocol
+M m.qec | Quantum error correction and the threshold theorem | 1995 | Shor 1995, PRA 52, R2493; Steane 1996, PRL 77, 793; Knill, Laflamme and Zurek 1998, Science 279, 342 | theory
+M m.distillation | Entanglement distillation by LOCC | 1996 | Bennett, DiVincenzo, Smolin and Wootters 1996, PRA 54, 3824 | protocol
+M m.surface_code | Toric and surface codes | 1997 | Kitaev 2003, Ann. Phys. 303, 2 | theory
+M m.gottesman_knill | Gottesman-Knill theorem (stabilizer circuits are classically simulable) | 1998 | Gottesman 1998, arXiv:quant-ph/9807006 | theorem
+M m.mbqc | Measurement-based (one-way) quantum computation | 2001 | Raussendorf and Briegel 2001, PRL 86, 5188 | protocol
+M m.magic_distillation | Magic-state distillation | 2005 | Bravyi and Kitaev 2005, PRA 71, 022316 | protocol
+M m.boson_sampling | Boson sampling hardness | 2011 | Aaronson and Arkhipov 2011 (Proc. 43rd STOC, 333) | protocol
+M m.quantum_switch | Quantum switch (superposition of causal orders) | 2013 | Chiribella, D'Ariano, Perinotti and Valiron 2013, PRA 88, 022318 | protocol
+M m.rcs_hardness | Hardness of random-circuit sampling | 2018 | Boixo et al. 2018, Nat. Phys. 14, 595 | protocol
+# ---------- elementary processes (members of process classes)
+M m.proc_local_unitary | Local unitary operations with classical communication | 1993 | Bennett et al. 1993 | process
+M m.proc_clifford | Clifford gates and Pauli measurements | 1997 | Gottesman 1997 (PhD thesis, Caltech) | process
+M m.proc_t_gate | T (pi/8) gate | 1999 | Boykin et al. 1999 (Proc. 40th FOCS, 486) ? | process
+M m.proc_dephasing | Dephasing and incoherent Kraus operations | 2014 | Baumgratz, Cramer and Plenio 2014, PRL 113, 140401 | process
+M m.proc_thermal_contact | Energy-conserving coupling to a thermal bath | 2000 | Janzing et al. 2000, Int. J. Theor. Phys. 39, 2717 | process
+M m.proc_unital_noise | Unital (noisy) channels | 2003 | Horodecki, Horodecki and Oppenheim 2003, PRA 67, 062104 | process
+M m.proc_beam_splitter | Passive linear optics and displacements | 1963 | Glauber 1963 | process
+M m.proc_squeezer | Squeezing and homodyne measurement (Gaussian operations) | 1976 | Yuen 1976, PRA 13, 2226 | process
+M m.proc_wiring | Local wirings of correlation boxes with shared randomness | 2012 | Gallego, Wurflinger, Acin and Navascues 2012, PRL 109, 070401 | process
+M m.proc_postprocessing | Classical pre- and post-processing of measurements | 2020 | Buscemi, Chitambar and Zhou 2020, PRL 124, 120401 | process
+M m.proc_real_ops | Operations with real Kraus operators | 2018 | Hickey and Gour 2018, J. Phys. A 51, 414009 | process
+M m.proc_covariant | Group-covariant operations | 2008 | Gour and Spekkens 2008, New J. Phys. 10, 033023 | process
+M m.proc_one_way_locc | One-way LOCC on steering assemblages | 2015 | Gallego and Aolita 2015, PRX 5, 041008 | process
+M m.proc_nc_wiring | Noncontextual wirings of contextuality scenarios | 2018 | Amaral, Cabello, Terra Cunha and Aolita 2018, PRL 120, 130403 | process
+# ---------- state spaces of the foils and frameworks
+S s.lhv_lambda | Hidden variables lambda with local response functions | 1935 | Bell 1964 | space
+S s.kolmogorov_simplex | Probability simplex of classical sample spaces | 1933 | Kolmogorov 1933 | space
+S s.positive_wigner | Non-negative phase-space distributions | 1932 | Wigner 1932 | space
+S s.real_hilbert | Real Hilbert spaces composed by tensor product | 1960 | Stueckelberg 1960 | space
+S s.nc_ontic | Ontic states assigning context-independent values | 1967 | Kochen and Specker 1967 | space
+S s.macroreal_states | Definite macrostates at all times | 1985 | Leggett and Garg 1985 | space
+S s.separable_set | Convex hull of product states | 1989 | Werner 1989 | space
+S s.boxes | Correlation boxes p(a,b given x,y) in the no-signalling polytope | 1994 | Popescu and Rohrlich 1994 | space
+S s.ontic_distributions | Ontic state space with preparation-dependent distributions | 2005 | Spekkens 2005 | space
+S s.epistricted | Epistemically restricted phase-space states | 2007 | Spekkens 2007 | space
+S s.lhs_assemblage | Assemblages produced by local hidden states | 2007 | Wiseman et al. 2007 | space
+S s.psi_ontic_overlap | Ontic states shared by distinct quantum states | 2010 | Harrigan and Spekkens 2010 | space
+S s.process_matrix | Process matrices of quantum operations without a fixed order | 2012 | Oreshkov et al. 2012 | space
+S s.lf_events | Absolute observed events of observers and friends | 2020 | Bong et al. 2020 | space
+# ---------- specific quantum states (elements of the quantum state space)
+S s.zero_state | Computational-basis state zero | 1932 | von Neumann 1932 | state
+S s.plus_state | Equal superposition plus-state (real, coherent in Z, stabilizer) | 1932 | von Neumann 1932 | state
+S s.plus_i_state | Imaginary superposition plus-i state | 1932 | von Neumann 1932 | state
+S s.product_state | Product states of two systems | 1932 | von Neumann 1932 | state
+S s.max_mixed | Maximally mixed state I/d | 1927 | von Neumann 1927 | state
+S s.gibbs_state | Quantum Gibbs (thermal) state exp(-beta H)/Z | 1927 | von Neumann 1927; Landau 1927 | state
+S s.singlet | Two-qubit singlet (Bell) state | 1935 | Einstein, Podolsky and Rosen 1935; Bohm 1951, Quantum Theory | state
+S s.werner | Werner states (singlet mixed with white noise) | 1989 | Werner 1989 | state
+S s.ghz | GHZ state | 1989 | Greenberger, Horne and Zeilinger 1989 (in Bell's Theorem, Quantum Theory and Conceptions of the Universe, 69) | state
+S s.bound_entangled | PPT bound-entangled states | 1998 | Horodecki, Horodecki and Horodecki 1998, PRL 80, 5239 | state
+S s.w_state | W state | 2000 | Dur, Vidal and Cirac 2000, PRA 62, 062314 | state
+S s.cluster_state | Cluster (graph) states | 2001 | Briegel and Raussendorf 2001, PRL 86, 910 | state
+S s.t_state | T-type magic state | 2005 | Bravyi and Kitaev 2005 | state
+S s.coherent_state | Glauber coherent state | 1963 | Glauber 1963 | state
+S s.squeezed_state | Squeezed vacuum | 1976 | Yuen 1976 | state
+S s.fock_n | Photon-number (Fock) state with n >= 1 | 1932 | Fock 1932, Z. Phys. 75, 622 | state
+S s.cat_state | Superposition of coherent states (cat state) | 1986 | Yurke and Stoler 1986, PRL 57, 13 | state
+S s.pr_box | PR box (maximal CHSH value 4) | 1994 | Popescu and Rohrlich 1994 | state
+S s.local_box | Local deterministic boxes and their mixtures | 1964 | Bell 1964 | state
+S s.kcbs_behaviour | Quantum KCBS correlations of a qutrit | 2008 | Klyachko, Can, Binicioglu and Shumovsky 2008, PRL 101, 020403 | state
+S s.steerable_assemblage | Assemblages from steerable entangled states | 2007 | Wiseman et al. 2007 | state
+def m.lhv > s.lhv_lambda NEW
+def m.classical_probability > s.kolmogorov_simplex NEW
+def m.positive_phase_space > s.positive_wigner NEW
+bld s.phase_space > m.positive_phase_space
+def m.real_qm > s.real_hilbert RESTRICT
+bld s.hilbert_space > m.real_qm
+def m.nchv > s.nc_ontic NEW
+def m.macrorealism > s.macroreal_states NEW
+def m.separable_models > s.separable_set RESTRICT
+bld s.hilbert_space > m.separable_models
+def m.boxworld > s.boxes NEW
+def m.spekkens_nc > s.ontic_distributions NEW
+def m.spekkens_toy > s.epistricted NEW
+bld s.phase_space > m.spekkens_toy
+def m.lhs > s.lhs_assemblage NEW
+def m.psi_epistemic > s.psi_ontic_overlap NEW
+def m.causal_order > s.process_matrix NEW
+bld s.hilbert_space > m.causal_order
+def m.local_friendliness > s.lf_events NEW
+bld s.hilbert_space > m.tsirelson
+bld s.boxes > m.information_causality
+bld s.hilbert_space > m.bb84
+bld s.hilbert_space > m.deutsch_qc
+bld s.hilbert_space > m.e91
+bld s.hilbert_space > m.dense_coding
+bld s.hilbert_space > m.teleportation
+bld s.hilbert_space > m.shor_algorithm
+bld s.hilbert_space > m.qec
+bld s.hilbert_space > m.distillation
+bld s.hilbert_space > m.surface_code
+bld s.hilbert_space > m.gottesman_knill
+bld s.hilbert_space > m.mbqc
+bld s.hilbert_space > m.magic_distillation
+bld s.fock_space > m.boson_sampling
+bld s.process_matrix > m.quantum_switch
+bld s.hilbert_space > m.rcs_hardness
+bld s.hilbert_space > m.proc_local_unitary
+bld s.hilbert_space > m.proc_clifford
+bld s.hilbert_space > m.proc_t_gate
+bld s.hilbert_space > m.proc_dephasing
+bld s.density_matrix > m.proc_thermal_contact
+bld s.hilbert_space > m.proc_unital_noise
+bld s.photon_modes > m.proc_beam_splitter
+bld s.photon_modes > m.proc_squeezer
+bld s.boxes > m.proc_wiring
+bld s.hilbert_space > m.proc_postprocessing
+bld s.hilbert_space > m.proc_real_ops
+bld s.hilbert_space > m.proc_covariant
+bld s.hilbert_space > m.proc_one_way_locc
+bld s.boxes > m.proc_nc_wiring
+def m.qm > s.zero_state RESTRICT
+def m.qm > s.plus_state RESTRICT
+def m.qm > s.plus_i_state RESTRICT
+def m.qm > s.product_state RESTRICT
+def m.quantum_stat > s.max_mixed RESTRICT
+def m.quantum_stat > s.gibbs_state RESTRICT
+def m.qm > s.singlet RESTRICT
+def m.qm > s.werner RESTRICT
+def m.qm > s.ghz RESTRICT
+def m.qm > s.bound_entangled RESTRICT
+def m.qm > s.w_state RESTRICT
+def m.qm > s.cluster_state RESTRICT
+def m.magic_distillation > s.t_state RESTRICT
+def m.glauber_qo > s.coherent_state RESTRICT
+def m.glauber_qo > s.squeezed_state RESTRICT
+def m.qft_early > s.fock_n RESTRICT
+def m.qm > s.cat_state RESTRICT
+def m.boxworld > s.pr_box RESTRICT
+def m.lhv > s.local_box RESTRICT
+def m.qm > s.kcbs_behaviour RESTRICT
+def m.qm > s.steerable_assemblage RESTRICT
+# ---------- accounts
+acc m.lhv > o.bell_freedman_clauser x
+acc m.lhv > o.bell_aspect x
+acc m.lhv > o.bell_weihs x
+acc m.lhv > o.ghz_pan x
+acc m.lhv > o.bell_hensen x
+acc m.lhv > o.bell_giustina x
+acc m.lhv > o.bell_shalm x
+acc m.lhv > o.bell_rosenfeld x
+acc m.lhv > o.bell_bigbell x
+acc m.lhv > o.bell_storz x
+acc m.qm [s.singlet] > o.bell_freedman_clauser + ! @1969 | Clauser, Horne, Shimony and Holt 1969, PRL 23, 880
+acc m.qm [s.singlet] > o.bell_aspect + ! @1964
+acc m.qm [s.singlet] > o.bell_weihs + ! @1964
+acc m.qm [s.ghz] > o.ghz_pan + ! @1989
+acc m.qm [s.singlet] > o.bell_hensen + ! @1964
+acc m.qm [s.singlet] > o.bell_giustina + ! @1964
+acc m.qm [s.singlet] > o.bell_shalm + ! @1964
+acc m.qm [s.singlet] > o.bell_rosenfeld + ! @1964
+acc m.qm [s.singlet] > o.bell_bigbell + ! @1964
+acc m.qm [s.singlet] > o.bell_storz + ! @1964
+acc m.tsirelson > o.tsirelson_approach + ! @1980
+acc m.boxworld > o.tsirelson_approach ~
+acc m.information_causality > o.tsirelson_approach ~
+acc m.nchv > o.ctx_hasegawa x
+acc m.nchv > o.ctx_kirchmair x
+acc m.nchv > o.ctx_amselem x
+acc m.nchv > o.ctx_bartosik x
+acc m.nchv > o.ctx_lapkiewicz x
+acc m.nchv > o.ctx_leupold x
+acc m.spekkens_nc > o.ctx_mazurek x
+acc m.qm > o.ctx_hasegawa + ! @1967
+acc m.qm > o.ctx_kirchmair + ! @1990 | Peres 1990, Phys. Lett. A 151, 107; Mermin 1990, PRL 65, 3373
+acc m.qm > o.ctx_amselem + ! @1990
+acc m.qm > o.ctx_bartosik + ! @1990
+acc m.qm [s.kcbs_behaviour] > o.ctx_lapkiewicz + ! @2008
+acc m.qm > o.ctx_leupold + ! @1990
+acc m.qm > o.ctx_mazurek + ! @2005
+acc m.lhs > o.steer_saunders x
+acc m.lhs > o.steer_wittmann x
+acc m.lhs > o.steer_handchen x
+acc m.qm [s.steerable_assemblage] > o.steer_saunders + ! @2007
+acc m.qm [s.steerable_assemblage] > o.steer_wittmann + ! @2007
+acc m.qm > o.steer_handchen + ! @2010
+acc m.macrorealism > o.lgi_palacios x
+acc m.qm > o.lgi_palacios + ! @1985
+acc m.separable_models > o.ew_bourennane x
+acc m.separable_models > o.top_entanglement x
+acc m.qm > o.ew_bourennane +
+acc m.standard_model > o.top_entanglement + ! @2021 | Afik and de Nova 2021, Eur. Phys. J. Plus 136, 907
+acc m.teleportation > o.teleport_1997 + ! @1993
+acc m.teleportation > o.teleport_2017 +
+acc m.dense_coding > o.dense_coding_1996 + ! @1992
+acc m.bb84 > o.qkd_1992 + ! @1984
+acc m.bb84 > o.qkd_satellite +
+acc m.shor_algorithm > o.shor_15 + ! @1994
+acc m.mbqc [s.cluster_state] > o.mbqc_2005 + ! @2001
+acc m.rcs_hardness > o.rcs_2019 ~ ! @2018 | classical simulations later reduced the claimed gap
+acc m.boson_sampling > o.boson_sampling_2020 + ! @2011
+acc m.surface_code > o.qec_threshold + ! @2003
+acc m.qec > o.qec_threshold + ! @1998
+acc m.positive_phase_space > o.wneg_leibfried x
+acc m.positive_phase_space > o.wneg_lvovsky x
+acc m.positive_phase_space > o.wneg_cat x
+acc m.qm > o.wneg_leibfried +
+acc m.qm [s.fock_n] > o.wneg_lvovsky + !
+acc m.qm [s.cat_state] > o.wneg_cat + !
+acc m.psi_epistemic > o.pbr_test x
+acc m.qm > o.pbr_test + ! @2012
+acc m.causal_order > o.causal_witness x
+acc m.quantum_switch > o.causal_witness + ! @2013
+acc m.local_friendliness > o.lf_test x
+acc m.qm > o.lf_test +
+acc m.real_qm > o.real_qm_test x ! @2021
+acc m.qm > o.real_qm_test + ! @2021 | Renou et al. 2021, Nature 600, 625
+acc m.qm > o.pauli_xz +
+acc m.qm > o.unsharp_xz +
+acc m.classical_probability > o.pauli_xz x
+acc m.spekkens_toy > o.teleport_1997 +
+acc m.spekkens_toy > o.bell_aspect x
+acc m.spekkens_toy > o.ctx_kirchmair x
+acc m.boxworld > o.bell_aspect +
+conf m.qm ~ m.nchv @1967 | resolved=m.qm@2009 | Kochen-Specker theorem: quantum predictions versus noncontextual value assignments (settled empirically)
+conf m.qm ~ m.psi_epistemic @2012 | resolved=m.qm@2015 | PBR theorem under preparation independence
+# ---------- intertheory relations
+ext m.qm > m.classical_probability @1933
+red m.qm > m.classical_probability @1933 | commuting observables (diagonal states)
+ext m.boxworld > m.qm @1994
+red m.information_causality > m.boxworld @2009 | singles out the Tsirelson bound for CHSH
+eqv m.real_qm = m.qm @1960 | single systems (differs only for composites)
+ret m.lhv @2015 | loophole-free Bell violations
+ret m.nchv @2009 | state-independent contextuality experiments
+ret m.lhs @2012 | loophole-free steering
+ret m.macrorealism @2010 | Leggett-Garg violations (subject to the clumsiness loophole)
+ret m.psi_epistemic @2015 | maximally psi-epistemic models excluded
+ret m.real_qm @2022 | network test
+ret m.local_friendliness @2020 | local-friendliness inequalities violated (if quantum theory holds for friends)
+ret m.causal_order @2017 | causal-witness violation
+ext m.e91 > m.bb84 @1991
+ext m.surface_code > m.qec @1997
+ext m.magic_distillation > m.gottesman_knill @2005
+ext m.mbqc > m.deutsch_qc @2001
+ext m.shor_algorithm > m.deutsch_qc @1994
+eqv m.mbqc = m.deutsch_qc @2001 | computationally equivalent models
+ext m.distillation > m.teleportation @1996

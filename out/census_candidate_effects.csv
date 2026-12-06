@@ -1,0 +1,3 @@
+members,n,year,fail_model,succ_model,best_jaccard_historical
+o.binary_pulsar;o.light_deflection;o.mercury_perihelion;o.shapiro_delay,4,1920,m.newton_gravity,m.gr,0.4
+o.arago_spot;o.foucault_water;o.young_interference,3,1819,m.corpuscular,m.fresnel_wave,0.4

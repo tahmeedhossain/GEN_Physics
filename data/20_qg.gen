@@ -1,0 +1,68 @@
+@BR QG | Quantum gravity, black-hole thermodynamics and unification programmes
+O o.bh_area_test | Black-hole horizon area increases in a merger (GW150914 ringdown) | 2021 | Isi, Farr, Giesler, Scheel and Teukolsky 2021, PRL 127, 011103 | phen
+O o.analogue_hawking | Thermal Hawking-like radiation from an analogue (BEC) horizon | 2016 | Steinhauer 2016, Nat. Phys. 12, 959; Munoz de Nova et al. 2019, Nature 569, 688 | phen
+O o.grb_lorentz | No energy-dependent photon speed from GRB 090510 beyond the Planck scale | 2009 | Fermi LAT and GBM Collaborations (Abdo et al.) 2009, Nature 462, 331 | null
+O o.qgp_viscosity | Very small shear viscosity to entropy ratio of the quark-gluon plasma | 2007 | Romatschke and Romatschke 2007, PRL 99, 172301 | const
+O o.hawking_radiation | Hawking radiation from astrophysical black holes | - | predicted only (Hawking 1974) | phen
+M m.kaluza_klein | Kaluza-Klein five-dimensional unification | 1921 | Kaluza 1921, Sitzungsber. Preuss. Akad. Wiss. 1921, 966; Klein 1926, Z. Phys. 37, 895 | theory
+M m.canonical_qg | Canonical quantum gravity (Wheeler-DeWitt) | 1967 | DeWitt 1967, Phys. Rev. 160, 1113 | theory
+M m.perturbative_qg | Perturbative quantum gravity (non-renormalizable) | 1974 | 't Hooft and Veltman 1974, Ann. Inst. Henri Poincare A 20, 69; Goroff and Sagnotti 1986, Nucl. Phys. B 266, 709 | theory
+M m.bh_thermo | Black-hole entropy and the laws of black-hole mechanics | 1973 | Bekenstein 1973, PRD 7, 2333; Bardeen, Carter and Hawking 1973, Commun. Math. Phys. 31, 161; Hawking 1971, PRL 26, 1344 | theory
+M m.hawking_qft | Quantum fields on black-hole backgrounds (Hawking radiation) | 1974 | Hawking 1974, Nature 248, 30; Hawking 1975, Commun. Math. Phys. 43, 199 | theory
+M m.unruh | Unruh effect | 1976 | Unruh 1976, PRD 14, 870 | theory
+M m.string_theory | String theory (superstrings; M-theory) | 1974 | Veneziano 1968, Nuovo Cimento A 57, 190; Scherk and Schwarz 1974, Nucl. Phys. B 81, 118; Green and Schwarz 1984, Phys. Lett. B 149, 117; Witten 1995, Nucl. Phys. B 443, 85 | theory
+M m.lqg | Loop quantum gravity | 1986 | Ashtekar 1986, PRL 57, 2244; Rovelli and Smolin 1990, Nucl. Phys. B 331, 80; Rovelli and Smolin 1995, PRD 52, 5743 | theory
+M m.holography | Holographic principle | 1993 | 't Hooft 1993, arXiv:gr-qc/9310026; Susskind 1995, J. Math. Phys. 36, 6377 | principle
+M m.gr_eft | General relativity as an effective field theory | 1994 | Donoghue 1994, PRD 50, 3874 | eff
+M m.ads_cft | AdS/CFT correspondence | 1997 | Maldacena 1998, Adv. Theor. Math. Phys. 2, 231; Ryu and Takayanagi 2006, PRL 96, 181602 | theory
+M m.lorentz_violating_qg | Planck-scale modified photon dispersion (Lorentz-violating quantum-gravity phenomenology) | 1998 | Amelino-Camelia et al. 1998, Nature 393, 763 | model
+S s.kk_fields | Five-dimensional metric (4D metric, vector potential, scalar) | 1921 | Kaluza 1921 | space
+S s.wdw_wavefunction | Wave functional of 3-geometries Psi[h_ij] | 1967 | DeWitt 1967 | space
+S s.graviton_fock | Graviton Fock states on a flat background | 1974 | 't Hooft and Veltman 1974 | space
+S s.bh_thermo_state | Black hole as a thermodynamic system (M, J, Q; area as entropy) | 1973 | Bekenstein 1973 | space
+S s.qft_curved | Quantum field states on curved backgrounds (Hawking and Unruh states) | 1974 | Hawking 1974 | space
+S s.string_states | String excitation modes (target-space fields incl. graviton) | 1974 | Scherk and Schwarz 1974 | space
+S s.spin_networks | Spin-network states (quantized area and volume) | 1995 | Rovelli and Smolin 1995 | space
+S s.bulk_boundary | Bulk AdS geometries dual to boundary CFT states | 1997 | Maldacena 1998 | space
+def m.kaluza_klein > s.kk_fields EXTEND
+bld s.curved_spacetime,s.em_field > m.kaluza_klein
+def m.canonical_qg > s.wdw_wavefunction REPLACE
+bld s.adm_geometries,s.hilbert_space > m.canonical_qg
+def m.perturbative_qg > s.graviton_fock COMPOSE
+bld s.gw_perturbations,s.fock_space > m.perturbative_qg
+def m.bh_thermo > s.bh_thermo_state COMPOSE
+bld s.kerr,s.thermo_state > m.bh_thermo
+def m.hawking_qft > s.qft_curved COMPOSE
+bld s.fock_space,s.schwarzschild > m.hawking_qft
+bld s.qft_curved > m.unruh
+def m.string_theory > s.string_states REPLACE
+bld s.fock_space,s.curved_spacetime > m.string_theory
+def m.lqg > s.spin_networks REPLACE
+bld s.adm_geometries > m.lqg
+bld s.bh_thermo_state > m.holography
+bld s.graviton_fock > m.gr_eft
+def m.ads_cft > s.bulk_boundary MERGE
+bld s.string_states,s.gauge_connections > m.ads_cft
+bld s.minkowski > m.lorentz_violating_qg
+acc m.bh_thermo > o.bh_area_test + ! @1973
+acc m.hawking_qft > o.analogue_hawking ~ ! @1974 | same kinematics in an analogue system (Unruh 1981, PRL 46, 1351)
+acc m.hawking_qft > o.hawking_radiation + ! @1974
+acc m.lorentz_violating_qg > o.grb_lorentz x
+acc m.sr > o.grb_lorentz +
+acc m.ads_cft > o.qgp_viscosity ~ ! @2005 | Kovtun, Son and Starinets 2005, PRL 94, 111601
+acc m.qcd > o.qgp_viscosity ~
+acc m.gr > o.bh_area_test +
+conf m.gr ~ m.qm @1930 | quantization of gravity: non-renormalizability, problem of time, singularities (Rosenfeld 1930; Bronstein 1936) -- open
+conf m.hawking_qft ~ m.qm @1976 | black-hole information paradox: evaporation versus unitarity (Hawking 1976, PRD 14, 2460) -- open
+conf m.perturbative_qg ~ m.perturbative_qg @1986 | two-loop divergence of pure gravity (Goroff and Sagnotti 1986) -- open
+uni m.string_theory > m.gr,m.standard_model @1984
+uni m.kaluza_klein > m.gr,m.maxwell_em @1921
+eqv m.canonical_qg = m.adm @1967 | quantization of the ADM constraints
+ext m.lqg > m.canonical_qg @1986
+ext m.hawking_qft > m.bh_thermo @1974
+ext m.unruh > m.hawking_qft @1976
+eft m.gr_eft > m.perturbative_qg @1994 | energies << Planck scale
+red m.gr_eft > m.gr @1994 | classical limit
+ext m.ads_cft > m.string_theory @1997
+ext m.ads_cft > m.holography @1997
+ret m.lorentz_violating_qg @2009 | linear Planck-scale dispersion excluded

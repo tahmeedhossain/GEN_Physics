@@ -1,0 +1,94 @@
+@BR NLD | Nonlinear dynamics, chaos and complex systems
+O o.huygens_sync | Spontaneous synchronization of pendulum clocks | 1665 | Huygens 1665 (letter of 26 Feb 1665); Huygens 1673, Horologium Oscillatorium | phen
+O o.solitary_wave | Solitary wave of translation in a canal | 1844 | Russell 1844, Rep. 14th Meet. Br. Assoc. Adv. Sci., 311 | phen
+O o.fpu_recurrence | Fermi-Pasta-Ulam recurrence: no equipartition in a nonlinear chain (numerical) | 1955 | Fermi, Pasta and Ulam 1955, Los Alamos report LA-1940 | num
+O o.bz_reaction | Oscillating chemical reaction (Belousov-Zhabotinsky) | 1959 | Belousov 1959 (abstract collection on radiation medicine); Zhabotinsky 1964, Biofizika 9, 306 | phen
+O o.lorenz_sensitivity | Sensitive dependence on initial conditions in a convection model (numerical) | 1963 | Lorenz 1963, J. Atmos. Sci. 20, 130 | num
+O o.henon_heiles | Mixed regular and chaotic phase space (numerical) | 1964 | Henon and Heiles 1964, Astron. J. 69, 73 | num
+O o.soliton_collisions | Solitons pass through each other unchanged (numerical) | 1965 | Zabusky and Kruskal 1965, PRL 15, 240 | num
+O o.gollub_swinney | Few-frequency onset then broadband spectrum in Taylor-Couette flow | 1975 | Gollub and Swinney 1975, PRL 35, 927 | phen
+O o.logistic_chaos | Period doubling and chaos in the logistic map | 1976 | May 1976, Nature 261, 459 | num
+O o.feigenbaum_delta | Universal period-doubling ratio delta = 4.669... | 1978 | Feigenbaum 1978, J. Stat. Phys. 19, 25 | num
+O o.period_doubling_exp | Period-doubling cascade in Rayleigh-Benard convection | 1982 | Libchaber, Laroche and Fauve 1982, J. Phys. Lett. 43, L211 | phen
+O o.turing_patterns | Stationary Turing patterns in the CIMA reaction | 1990 | Castets, Dulos, Boissonade and De Kepper 1990, PRL 64, 2953 | phen
+O o.sandpile_powerlaw | Power-law avalanche statistics in a rice pile | 1996 | Frette et al. 1996, Nature 379, 49 | phen
+M m.poincare_dynamics | Qualitative dynamics; non-integrability of the three-body problem | 1890 | Poincare 1890, Acta Math. 13, 1 | theory
+M m.kdv | Korteweg-de Vries equation (weakly nonlinear shallow-water waves) | 1895 | Korteweg and de Vries 1895, Phil. Mag. 39, 422 | model
+M m.landau_turbulence | Landau's quasi-periodic route to turbulence | 1944 | Landau 1944, Dokl. Akad. Nauk SSSR 44, 311 | model
+M m.turing_rd | Turing reaction-diffusion morphogenesis | 1952 | Turing 1952, Phil. Trans. R. Soc. B 237, 37 | model
+M m.kam | KAM theorem (persistence of invariant tori) | 1954 | Kolmogorov 1954, Dokl. Akad. Nauk SSSR 98, 527; Moser 1962; Arnold 1963, Usp. Mat. Nauk 18, 13 | theorem
+M m.fpu_chain | Fermi-Pasta-Ulam nonlinear lattice | 1955 | Fermi, Pasta and Ulam 1955, LA-1940 | model
+M m.lorenz_model | Lorenz three-mode convection model | 1963 | Lorenz 1963, J. Atmos. Sci. 20, 130 | model
+M m.inverse_scattering | Inverse scattering transform (integrable PDEs) | 1967 | Gardner, Greene, Kruskal and Miura 1967, PRL 19, 1095 | theory
+M m.ruelle_takens | Ruelle-Takens strange-attractor route to turbulence | 1971 | Ruelle and Takens 1971, Commun. Math. Phys. 20, 167 | model
+M m.oregonator | Field-Koros-Noyes mechanism (Oregonator) | 1972 | Field, Koros and Noyes 1972, J. Am. Chem. Soc. 94, 8649; Field and Noyes 1974, J. Chem. Phys. 60, 1877 | model
+M m.kuramoto | Kuramoto model of coupled phase oscillators | 1975 | Kuramoto 1975, Lect. Notes Phys. 39, 420 | model
+M m.logistic_map | Logistic map population model | 1976 | May 1976, Nature 261, 459 | model
+M m.feigenbaum_rg | Renormalization theory of period doubling | 1978 | Feigenbaum 1978, J. Stat. Phys. 19, 25 | theory
+M m.soc | Self-organized criticality (sandpile model) | 1987 | Bak, Tang and Wiesenfeld 1987, PRL 59, 381 | model
+S s.phase_orbits | Phase-space trajectories and Poincare sections | 1890 | Poincare 1890 | space
+S s.shallow_wave | Surface elevation field of shallow-water waves | 1895 | Korteweg and de Vries 1895 | space
+S s.quasi_tori | Quasi-periodic states on high-dimensional tori | 1944 | Landau 1944 | space
+S s.rd_fields | Concentration fields of reacting and diffusing species | 1952 | Turing 1952 | space
+S s.invariant_tori | Invariant tori with chaotic layers (near-integrable phase space) | 1954 | Kolmogorov 1954 | space
+S s.fpu_lattice | Displacements and momenta of a nonlinear chain | 1955 | Fermi, Pasta and Ulam 1955 | space
+S s.lorenz_xyz | Three convection-mode amplitudes (x, y, z) | 1963 | Lorenz 1963 | space
+S s.scattering_data | Spectral (scattering) data of integrable PDEs | 1967 | Gardner et al. 1967 | space
+S s.strange_attractor | Strange attractors (fractal invariant sets) | 1971 | Ruelle and Takens 1971 | space
+S s.oscillator_phases | Phases of N coupled oscillators (N-torus) | 1975 | Kuramoto 1975 | space
+S s.interval_map | Iterates x in [0,1] of a one-dimensional map | 1976 | May 1976 | space
+S s.map_space | Space of unimodal maps with a renormalization fixed point | 1978 | Feigenbaum 1978 | space
+S s.sandpile_cfg | Integer heights on a lattice (slow drive, fast relaxation) | 1987 | Bak, Tang and Wiesenfeld 1987 | space
+def m.poincare_dynamics > s.phase_orbits REFINE
+bld s.phase_space > m.poincare_dynamics
+def m.kdv > s.shallow_wave NEW
+bld s.ideal_fluid > m.kdv
+def m.landau_turbulence > s.quasi_tori NEW
+bld s.viscous_fluid > m.landau_turbulence
+def m.turing_rd > s.rd_fields NEW
+def m.kam > s.invariant_tori REFINE
+bld s.phase_space > m.kam
+def m.fpu_chain > s.fpu_lattice NEW
+bld s.phase_space > m.fpu_chain
+def m.lorenz_model > s.lorenz_xyz RESTRICT
+bld s.viscous_fluid > m.lorenz_model
+def m.inverse_scattering > s.scattering_data RELABEL
+bld s.shallow_wave > m.inverse_scattering
+def m.ruelle_takens > s.strange_attractor NEW
+bld s.phase_orbits > m.ruelle_takens
+bld s.rd_fields > m.oregonator
+def m.kuramoto > s.oscillator_phases NEW
+def m.logistic_map > s.interval_map NEW
+def m.feigenbaum_rg > s.map_space NEW
+bld s.interval_map > m.feigenbaum_rg
+def m.soc > s.sandpile_cfg NEW
+mot o.solitary_wave > m.kdv :unsolved
+mot o.fpu_recurrence > m.inverse_scattering :anomaly
+mot o.lorenz_sensitivity > m.ruelle_takens :unsolved
+mot o.logistic_chaos > m.feigenbaum_rg :unsolved
+mot o.huygens_sync > m.kuramoto :unsolved
+mot o.bz_reaction > m.oregonator :unsolved
+acc m.kdv > o.solitary_wave +
+acc m.kdv > o.soliton_collisions +
+acc m.inverse_scattering > o.soliton_collisions +
+acc m.fpu_chain > o.fpu_recurrence +
+acc m.kam > o.henon_heiles +
+acc m.kam > o.fpu_recurrence ~ @1964
+acc m.poincare_dynamics > o.henon_heiles ~
+acc m.lorenz_model > o.lorenz_sensitivity +
+acc m.landau_turbulence > o.gollub_swinney x
+acc m.ruelle_takens > o.gollub_swinney + ! @1971
+acc m.logistic_map > o.logistic_chaos +
+acc m.feigenbaum_rg > o.feigenbaum_delta +
+acc m.feigenbaum_rg > o.period_doubling_exp + ! @1978
+acc m.kuramoto > o.huygens_sync ~
+acc m.oregonator > o.bz_reaction +
+acc m.turing_rd > o.turing_patterns + ! @1952
+acc m.soc > o.sandpile_powerlaw ~ ! @1987
+ext m.poincare_dynamics > m.hamilton_mech @1890
+eft m.kdv > m.euler_ideal @1895 | shallow, weakly nonlinear long waves
+ext m.kam > m.hamilton_mech @1954
+eft m.lorenz_model > m.navier_stokes @1963 | three-mode Galerkin truncation of Boussinesq convection
+ext m.inverse_scattering > m.kdv @1967
+sup m.ruelle_takens > m.landau_turbulence @1975 | retire | broadband spectrum after few bifurcations
+uni m.feigenbaum_rg > m.logistic_map @1978 | universality of unimodal maps

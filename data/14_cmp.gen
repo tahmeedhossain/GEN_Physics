@@ -1,0 +1,304 @@
+@BR CMP | Condensed matter physics
+O o.semiconductor_t | Conductivity of silver sulphide rises with temperature | 1833 | Faraday 1833, Experimental Researches in Electricity (4th series) | phen
+O o.wiedemann_franz | Wiedemann-Franz law (thermal/electrical conductivity ratio proportional to T) | 1853 | Wiedemann and Franz 1853, Ann. Phys. 165, 497 | reg
+O o.hall_positive | Positive Hall coefficients in some metals | 1880 | Hall 1880, Phil. Mag. 10, 301 ? | phen
+O o.curie_law | Curie law of paramagnetism (chi proportional to 1/T); ferromagnetic Curie point | 1895 | Curie 1895, Ann. Chim. Phys. 5, 289 | reg
+O o.metal_paramagnetism | Weak, nearly temperature-independent paramagnetism of metals | 1910 | Honda 1910, Ann. Phys. 337, 1027 ? | phen
+O o.superconductivity | Zero electrical resistance of mercury below 4.2 K | 1911 | Kamerlingh Onnes 1911, Commun. Phys. Lab. Univ. Leiden 120b | phen
+O o.xray_diffraction | X-ray diffraction by crystals | 1912 | Friedrich, Knipping and Laue 1912, Sitzungsber. Bayer. Akad. Wiss. 1912, 303; Bragg 1913, Proc. Camb. Phil. Soc. 17, 43 | phen
+O o.dhva | de Haas-van Alphen magnetization oscillations | 1930 | de Haas and van Alphen 1930, Proc. K. Ned. Akad. Wet. 33, 1106 | phen
+O o.meissner | Meissner-Ochsenfeld flux expulsion | 1933 | Meissner and Ochsenfeld 1933, Naturwissenschaften 21, 787 | phen
+O o.kondo_minimum | Resistance minimum in dilute magnetic alloys | 1934 | de Haas, de Boer and van den Berg 1934, Physica 1, 1115 | phen
+O o.mott_oxides | Insulating transition-metal oxides with partly filled bands (NiO) | 1937 | de Boer and Verwey 1937, Proc. Phys. Soc. 49, 59 | phen
+O o.superfluid_he4 | Superfluidity of helium-4 below 2.17 K | 1938 | Kapitza 1938, Nature 141, 74; Allen and Misener 1938, Nature 141, 75 | phen
+O o.second_sound | Second sound in He II | 1944 | Peshkov 1944, J. Phys. USSR 8, 381 | phen
+O o.transistor | Transistor action | 1948 | Bardeen and Brattain 1948, Phys. Rev. 74, 230 | phen
+O o.afm_neutrons | Antiferromagnetic order seen by neutron diffraction (MnO) | 1949 | Shull and Smart 1949, Phys. Rev. 76, 1256 | phen
+O o.isotope_effect | Isotope effect of the superconducting T_c | 1950 | Maxwell 1950, Phys. Rev. 78, 477; Reynolds et al. 1950, Phys. Rev. 78, 487 | phen
+O o.phonon_dispersion | Phonon dispersion measured by inelastic neutron scattering | 1955 | Brockhouse and Stewart 1955, Phys. Rev. 100, 756 | phen
+O o.sc_gap | Superconducting energy gap seen in tunnelling | 1960 | Giaever 1960, PRL 5, 147 | phen
+O o.flux_quantization | Magnetic flux quantization in units h/2e | 1961 | Deaver and Fairbank 1961, PRL 7, 43; Doll and Nabauer 1961, PRL 7, 51 | phen
+O o.quantized_vortices | Quantized circulation in He II | 1961 | Vinen 1961, Proc. R. Soc. A 260, 218 | phen
+O o.josephson_effect | Josephson tunnelling of supercurrent | 1963 | Anderson and Rowell 1963, PRL 10, 230; Shapiro 1963, PRL 11, 80 | phen
+O o.vortex_lattice | Abrikosov vortex lattice imaged (decoration) | 1967 | Essmann and Trauble 1967, Phys. Lett. A 24, 526 | phen
+O o.he3_superfluid | Superfluid phases of helium-3 | 1972 | Osheroff, Richardson and Lee 1972, PRL 28, 885 | phen
+O o.spin_glass_cusp | Cusp in the susceptibility of dilute magnetic alloys (spin glass) | 1972 | Cannella and Mydosh 1972, PRB 6, 4220 | phen
+O o.bkt_jump | Universal jump of the superfluid density in He-4 films | 1978 | Bishop and Reppy 1978, PRL 40, 1727 | phen
+O o.iqhe | Integer quantum Hall effect | 1980 | von Klitzing, Dorda and Pepper 1980, PRL 45, 494 | phen
+O o.fqhe | Fractional quantum Hall effect (nu = 1/3) | 1982 | Tsui, Stormer and Gossard 1982, PRL 48, 1559 | phen
+O o.high_tc | High-temperature superconductivity in cuprates | 1986 | Bednorz and Muller 1986, Z. Phys. B 64, 189; Wu et al. 1987, PRL 58, 908 | phen
+O o.dwave | d-wave pairing symmetry of cuprates (phase-sensitive tests) | 1993 | Wollman et al. 1993, PRL 71, 2134; Tsuei et al. 1994, PRL 73, 593 | phen
+O o.lambda_alpha | Specific-heat exponent of the He-4 lambda point measured in orbit | 1996 | Lipa et al. 1996, PRL 76, 944; Lipa et al. 2003, PRB 68, 174518 | reg
+O o.fractional_charge | Fractional charge e/3 from shot noise | 1997 | de-Picciotto et al. 1997, Nature 389, 162; Saminadayar et al. 1997, PRL 79, 2526 | phen
+O o.graphene_qhe | Massless Dirac fermions and half-integer quantum Hall effect in graphene | 2005 | Novoselov et al. 2005, Nature 438, 197; Zhang et al. 2005, Nature 438, 201 | phen
+O o.qshe | Quantum spin Hall effect in HgTe quantum wells | 2007 | Konig et al. 2007, Science 318, 766 | phen
+O o.ti_arpes | Topological-insulator surface Dirac cones | 2008 | Hsieh et al. 2008, Nature 452, 970; Xia et al. 2009, Nat. Phys. 5, 398 | phen
+O o.anderson_loc_exp | Anderson localization of matter waves | 2008 | Billy et al. 2008, Nature 453, 891; Roati et al. 2008, Nature 453, 895 | phen
+O o.iron_pnictide | Superconductivity in iron pnictides | 2008 | Kamihara et al. 2008, J. Am. Chem. Soc. 130, 3296 | phen
+O o.majorana_zbp | Zero-bias conductance peaks in nanowires (contested Majorana signatures) | 2012 | Mourik et al. 2012, Science 336, 1003 | phen
+O o.qahe | Quantum anomalous Hall effect | 2013 | Chang et al. 2013, Science 340, 167 | phen
+O o.h3s | Superconductivity near 203 K in compressed H3S | 2015 | Drozdov et al. 2015, Nature 525, 73 | phen
+O o.weyl_arcs | Weyl-semimetal Fermi arcs (TaAs) | 2015 | Xu et al. 2015, Science 349, 613; Lv et al. 2015, PRX 5, 031013 | phen
+O o.tbg | Correlated insulators and superconductivity in magic-angle twisted bilayer graphene | 2018 | Cao et al. 2018, Nature 556, 43; Cao et al. 2018, Nature 556, 80 | phen
+M m.crystal_lattice | Lattice theory of crystals (Hauy; Bravais) | 1850 | Hauy 1784, Essai d'une theorie sur la structure des crystaux; Bravais 1850, J. Ec. Polytech. 19, 1 | theory
+M m.drude | Drude classical free-electron model | 1900 | Drude 1900, Ann. Phys. 306, 566; Drude 1900, Ann. Phys. 308, 369 | model
+M m.langevin_magnetism | Langevin theory of paramagnetism (fixed moments) | 1905 | Langevin 1905, Ann. Chim. Phys. 5, 70 | model
+M m.weiss | Weiss molecular-field theory of ferromagnetism | 1907 | Weiss 1907, J. Phys. Theor. Appl. 6, 661 | model
+M m.bohr_van_leeuwen | Bohr-van Leeuwen theorem (no magnetism in classical equilibrium statistics) | 1911 | Bohr 1911 (doctoral thesis, Copenhagen); van Leeuwen 1921, J. Phys. Radium 2, 361 | theorem
+M m.lattice_dynamics | Born-von Karman lattice dynamics (phonons) | 1912 | Born and von Karman 1912, Phys. Z. 13, 297 | theory
+M m.sommerfeld | Sommerfeld free-electron model (Fermi-Dirac electrons) | 1928 | Sommerfeld 1928, Z. Phys. 47, 1; Pauli 1927, Z. Phys. 41, 81 | model
+M m.heisenberg_exchange | Heisenberg exchange theory of ferromagnetism | 1928 | Heisenberg 1928, Z. Phys. 49, 619 | theory
+M m.band_theory | Bloch band theory (Bloch; Peierls; Wilson) | 1929 | Bloch 1929, Z. Phys. 52, 555; Peierls 1929, Z. Phys. 53, 255; Wilson 1931, Proc. R. Soc. A 133, 458 | theory
+M m.landau_levels | Landau quantization of electron orbits (Landau diamagnetism; Onsager relation) | 1930 | Landau 1930, Z. Phys. 64, 629; Onsager 1952, Phil. Mag. 43, 1006 | theory
+M m.london | London electrodynamics of superconductors | 1935 | London and London 1935, Proc. R. Soc. A 149, 71 | model
+M m.neel | Neel theory of antiferromagnetism | 1936 | Neel 1936; Neel 1948, Ann. Phys. (Paris) 3, 137 | model
+M m.two_fluid | Two-fluid theory of He II (Tisza; Landau phonon-roton spectrum) | 1938 | Tisza 1938, Nature 141, 913; Landau 1941, J. Phys. USSR 5, 71 | model
+M m.bogoliubov | Bogoliubov theory of the weakly interacting Bose gas | 1947 | Bogoliubov 1947, J. Phys. USSR 11, 23 | model
+M m.wallace_graphene | Band structure of graphite layers (Dirac cones) | 1947 | Wallace 1947, Phys. Rev. 71, 622 | model
+M m.mott_hubbard | Mott-Hubbard theory of correlated insulators | 1949 | Mott 1949, Proc. Phys. Soc. A 62, 416; Hubbard 1963, Proc. R. Soc. A 276, 238 | theory
+M m.semiconductor_devices | p-n junction and transistor theory | 1949 | Shockley 1949, Bell Syst. Tech. J. 28, 435 | model
+M m.onsager_feynman_vortices | Quantized vortices in superfluids (Onsager; Feynman) | 1949 | Onsager 1949, Nuovo Cimento 6 Suppl. 2, 279; Feynman 1955, Prog. Low Temp. Phys. 1, 17 | model
+M m.ginzburg_landau | Ginzburg-Landau theory of superconductivity | 1950 | Ginzburg and Landau 1950, Zh. Eksp. Teor. Fiz. 20, 1064 | theory
+M m.frohlich | Electron-phonon interaction (Frohlich) | 1950 | Frohlich 1950, Phys. Rev. 79, 845 | model
+M m.landau_fermi_liquid | Landau Fermi-liquid theory | 1956 | Landau 1956, Sov. Phys. JETP 3, 920 | theory
+M m.bcs | BCS theory of superconductivity (Cooper pairs) | 1957 | Cooper 1956, Phys. Rev. 104, 1189; Bardeen, Cooper and Schrieffer 1957, Phys. Rev. 108, 1175 | theory
+M m.abrikosov | Abrikosov vortex lattice (type-II superconductors) | 1957 | Abrikosov 1957, Sov. Phys. JETP 5, 1174 | model
+M m.anderson_localization | Anderson localization in disordered lattices | 1958 | Anderson 1958, Phys. Rev. 109, 1492 | theory
+M m.eliashberg | Eliashberg strong-coupling theory | 1960 | Eliashberg 1960, Sov. Phys. JETP 11, 696 | theory
+M m.p_wave_pairing | Anisotropic (p-wave) pairing in He-3 (Anderson-Morel; Balian-Werthamer) | 1961 | Anderson and Morel 1961, Phys. Rev. 123, 1911; Balian and Werthamer 1963, Phys. Rev. 131, 1553 | model
+M m.josephson_theory | Josephson tunnelling theory | 1962 | Josephson 1962, Phys. Lett. 1, 251 | theory
+M m.dft | Density functional theory (Hohenberg-Kohn; Kohn-Sham) | 1964 | Hohenberg and Kohn 1964, Phys. Rev. 136, B864; Kohn and Sham 1965, Phys. Rev. 140, A1133 | theory
+M m.kondo | Kondo s-d exchange theory (and Wilson's renormalization-group solution) | 1964 | Kondo 1964, Prog. Theor. Phys. 32, 37; Wilson 1975, Rev. Mod. Phys. 47, 773 | model
+M m.spin_glass_theory | Spin-glass theory (Edwards-Anderson; Sherrington-Kirkpatrick; Parisi) | 1975 | Edwards and Anderson 1975, J. Phys. F 5, 965; Sherrington and Kirkpatrick 1975, PRL 35, 1792; Parisi 1979, PRL 43, 1754 | theory
+M m.laughlin_gauge | Laughlin's gauge argument for exact Hall quantization | 1981 | Laughlin 1981, PRB 23, 5632 | model
+M m.tknn | TKNN Chern-number formula for the Hall conductance | 1982 | Thouless, Kohmoto, Nightingale and den Nijs 1982, PRL 49, 405 | theory
+M m.laughlin_liquid | Laughlin wave function (incompressible liquid, fractional charge) | 1983 | Laughlin 1983, PRL 50, 1395 | theory
+M m.rvb_hubbard | Hubbard and resonating-valence-bond models of cuprates; spin-fluctuation d-wave pairing | 1986 | Scalapino, Loh and Hirsch 1986, PRB 34, 8190; Anderson 1987, Science 235, 1196 | model
+M m.haldane_chern | Haldane model (Chern insulator without Landau levels) | 1988 | Haldane 1988, PRL 61, 2015 | model
+M m.wen_order | Topological order | 1989 | Wen 1989, PRB 40, 7387; Wen 1990, Int. J. Mod. Phys. B 4, 239 | theory
+M m.kitaev_chain | Kitaev chain; Majorana modes of topological superconductors | 2001 | Kitaev 2001, Phys.-Usp. 44, 131; Lutchyn, Sau and Das Sarma 2010, PRL 105, 077001; Oreg, Refael and von Oppen 2010, PRL 105, 177002 | model
+M m.z2_ti | Z2 topological insulators (Kane-Mele; Bernevig-Hughes-Zhang) | 2005 | Kane and Mele 2005, PRL 95, 226801; Bernevig, Hughes and Zhang 2006, Science 314, 1757 | theory
+M m.ti_3d | Three-dimensional topological insulators (Fu-Kane-Mele; Moore-Balents; Roy) | 2007 | Fu, Kane and Mele 2007, PRL 98, 106803; Moore and Balents 2007, PRB 75, 121306 | theory
+M m.weyl_theory | Weyl semimetals | 2011 | Wan et al. 2011, PRB 83, 205101; Weng et al. 2015, PRX 5, 011029 | theory
+M m.bistritzer_macdonald | Continuum model of twisted bilayer graphene (magic-angle flat bands) | 2011 | Bistritzer and MacDonald 2011, PNAS 108, 12233 | model
+S s.crystal_lattice | Periodic arrangement of atoms (Bravais lattice plus basis) | 1850 | Bravais 1850 | space
+S s.classical_electron_gas | Classical electron gas in a metal | 1900 | Drude 1900 | space
+S s.local_moments | Permanent atomic magnetic moments in a field | 1905 | Langevin 1905 | space
+S s.molecular_field | Moments aligned by an internal molecular field | 1907 | Weiss 1907 | space
+S s.phonons | Lattice normal modes (dispersion omega(k)) | 1912 | Born and von Karman 1912 | space
+S s.fermi_sea | Degenerate Fermi sea of electrons | 1928 | Sommerfeld 1928 | space
+S s.heisenberg_spins | Exchange-coupled quantum spins on a lattice | 1928 | Heisenberg 1928 | space
+S s.bloch_bands | Bloch states in a Brillouin zone (bands, gaps, holes) | 1929 | Bloch 1929 | space
+S s.landau_level_states | Landau levels (quantized cyclotron states) | 1930 | Landau 1930 | space
+S s.london_superfluid | Rigid superfluid electron density (London) | 1935 | London and London 1935 | space
+S s.neel_state | Two-sublattice antiparallel order | 1936 | Neel 1936 | space
+S s.two_fluid_he | Superfluid and normal components with separate velocities | 1938 | Tisza 1938 | space
+S s.bogoliubov_qp | Bogoliubov quasiparticles over a condensate | 1947 | Bogoliubov 1947 | space
+S s.dirac_cones | Honeycomb bands with two-dimensional Dirac cones | 1947 | Wallace 1947 | space
+S s.hubbard_states | Lattice electrons with on-site repulsion | 1949 | Mott 1949; Hubbard 1963 | space
+S s.quantized_vortex | Superfluid flow with quantized circulation h/m | 1949 | Onsager 1949 | space
+S s.gl_order | Complex order parameter psi(r) of a superconductor | 1950 | Ginzburg and Landau 1950 | space
+S s.fermi_liquid_qp | Landau quasiparticles near the Fermi surface | 1956 | Landau 1956 | space
+S s.bcs_ground | BCS paired ground state with energy gap | 1957 | Bardeen, Cooper and Schrieffer 1957 | space
+S s.abrikosov_lattice | Lattice of flux vortices in a type-II superconductor | 1957 | Abrikosov 1957 | space
+S s.localized_states | Exponentially localized eigenstates in disorder | 1958 | Anderson 1958 | space
+S s.p_wave_condensate | Anisotropic p-wave condensates (ABM and BW states) | 1961 | Anderson and Morel 1961 | space
+S s.kohn_sham | Kohn-Sham orbitals and electron density | 1964 | Kohn and Sham 1965 | space
+S s.spin_glass_states | Frozen disordered spin configurations (replica-symmetry breaking) | 1975 | Edwards and Anderson 1975 | space
+S s.chern_bands | Bloch bands with nonzero Chern number (Berry curvature) | 1982 | Thouless et al. 1982 | space
+S s.laughlin_states | Laughlin incompressible liquid with fractional quasiparticles | 1983 | Laughlin 1983 | space
+S s.topologically_ordered | Topologically ordered ground states (anyons; torus degeneracy) | 1989 | Wen 1989 | space
+S s.majorana_modes | Majorana zero modes at the ends of topological superconductors | 2001 | Kitaev 2001 | space
+S s.z2_states | Z2 topological band insulators with helical edge or Dirac surface states | 2005 | Kane and Mele 2005 | space
+S s.weyl_nodes | Weyl nodes with surface Fermi arcs | 2011 | Wan et al. 2011 | space
+S s.moire_bands | Moire flat bands of twisted bilayers | 2011 | Bistritzer and MacDonald 2011 | space
+def m.crystal_lattice > s.crystal_lattice NEW
+def m.drude > s.classical_electron_gas NEW
+bld s.velocity_distribution,s.crystal_lattice > m.drude
+def m.langevin_magnetism > s.local_moments NEW
+bld s.gibbs_ensemble > m.langevin_magnetism
+def m.weiss > s.molecular_field EXTEND
+bld s.local_moments > m.weiss
+bld s.gibbs_ensemble > m.bohr_van_leeuwen
+def m.lattice_dynamics > s.phonons NEW
+bld s.crystal_lattice > m.lattice_dynamics
+def m.sommerfeld > s.fermi_sea REPLACE
+bld s.classical_electron_gas,s.occupation_numbers > m.sommerfeld
+def m.heisenberg_exchange > s.heisenberg_spins REPLACE
+bld s.molecular_field,s.spinors > m.heisenberg_exchange
+def m.band_theory > s.bloch_bands REFINE
+bld s.fermi_sea,s.crystal_lattice > m.band_theory
+def m.landau_levels > s.landau_level_states NEW
+bld s.fermi_sea > m.landau_levels
+def m.london > s.london_superfluid NEW
+bld s.classical_electron_gas > m.london
+def m.neel > s.neel_state SPLIT
+bld s.molecular_field > m.neel
+def m.two_fluid > s.two_fluid_he NEW
+bld s.occupation_numbers > m.two_fluid
+def m.bogoliubov > s.bogoliubov_qp NEW
+bld s.occupation_numbers > m.bogoliubov
+def m.wallace_graphene > s.dirac_cones RESTRICT
+bld s.bloch_bands > m.wallace_graphene
+def m.mott_hubbard > s.hubbard_states NEW
+bld s.bloch_bands > m.mott_hubbard
+bld s.bloch_bands > m.semiconductor_devices
+def m.onsager_feynman_vortices > s.quantized_vortex NEW
+bld s.two_fluid_he > m.onsager_feynman_vortices
+def m.ginzburg_landau > s.gl_order NEW
+bld s.london_superfluid,s.order_parameter > m.ginzburg_landau
+bld s.phonons,s.fermi_sea > m.frohlich
+def m.landau_fermi_liquid > s.fermi_liquid_qp REPLACE
+bld s.fermi_sea > m.landau_fermi_liquid
+def m.bcs > s.bcs_ground NEW
+bld s.fermi_sea,s.phonons > m.bcs
+def m.abrikosov > s.abrikosov_lattice NEW
+bld s.gl_order > m.abrikosov
+def m.anderson_localization > s.localized_states NEW
+bld s.bloch_bands > m.anderson_localization
+bld s.bcs_ground > m.eliashberg
+def m.p_wave_pairing > s.p_wave_condensate EXTEND
+bld s.bcs_ground,s.fermi_liquid_qp > m.p_wave_pairing
+bld s.bcs_ground > m.josephson_theory
+def m.dft > s.kohn_sham RELABEL
+bld s.hf_determinants > m.dft
+bld s.fermi_sea,s.local_moments > m.kondo
+def m.spin_glass_theory > s.spin_glass_states NEW
+bld s.ising_cfg > m.spin_glass_theory
+bld s.landau_level_states > m.laughlin_gauge
+def m.tknn > s.chern_bands REFINE
+bld s.bloch_bands,s.landau_level_states > m.tknn
+def m.laughlin_liquid > s.laughlin_states NEW
+bld s.landau_level_states > m.laughlin_liquid
+bld s.hubbard_states > m.rvb_hubbard
+bld s.dirac_cones,s.chern_bands > m.haldane_chern
+def m.wen_order > s.topologically_ordered NEW
+bld s.laughlin_states > m.wen_order
+def m.kitaev_chain > s.majorana_modes NEW
+bld s.bcs_ground > m.kitaev_chain
+def m.z2_ti > s.z2_states REFINE
+bld s.chern_bands > m.z2_ti
+bld s.z2_states > m.ti_3d
+def m.weyl_theory > s.weyl_nodes NEW
+bld s.bloch_bands > m.weyl_theory
+def m.bistritzer_macdonald > s.moire_bands NEW
+bld s.dirac_cones > m.bistritzer_macdonald
+mot o.wiedemann_franz > m.drude :unsolved
+mot o.curie_law > m.langevin_magnetism :unsolved
+mot o.curie_law > m.weiss :unsolved
+mot o.hall_positive,o.semiconductor_t > m.band_theory :anomaly
+mot o.metal_paramagnetism,o.dulong_petit > m.sommerfeld :anomaly
+mot o.curie_law > m.heisenberg_exchange :anomaly
+mot o.dhva > m.landau_levels :data
+mot o.meissner > m.london :unsolved
+mot o.superfluid_he4 > m.two_fluid :unsolved
+mot o.mott_oxides > m.mott_hubbard :anomaly
+mot o.superfluid_he4 > m.onsager_feynman_vortices :unsolved
+mot o.superconductivity,o.meissner > m.ginzburg_landau :unsolved
+mot o.superconductivity,o.meissner,o.isotope_effect > m.bcs :unsolved
+mot o.kondo_minimum > m.kondo :anomaly
+mot o.spin_glass_cusp > m.spin_glass_theory :unsolved
+mot o.iqhe > m.laughlin_gauge :unsolved
+mot o.iqhe > m.tknn :unsolved
+mot o.fqhe > m.laughlin_liquid :anomaly
+mot o.high_tc > m.rvb_hubbard :anomaly
+mot o.fqhe > m.wen_order :unsolved
+mot o.transistor > m.semiconductor_devices :unsolved
+acc m.crystal_lattice > o.xray_diffraction + @1912
+acc m.drude > o.wiedemann_franz ~
+acc m.drude > o.ohm_law +
+acc m.drude > o.hall_effect +
+acc m.drude > o.hall_positive x
+acc m.drude > o.dulong_petit x
+acc m.drude > o.superconductivity x
+acc m.drude > o.iqhe x
+acc m.langevin_magnetism > o.curie_law ~
+acc m.weiss > o.curie_law +
+acc m.bohr_van_leeuwen > o.curie_law x
+acc m.lattice_dynamics > o.phonon_dispersion + ! @1912
+acc m.lattice_dynamics > o.low_t_specific_heat + @1912
+acc m.sommerfeld > o.wiedemann_franz +
+acc m.sommerfeld > o.dulong_petit +
+acc m.sommerfeld > o.metal_paramagnetism +
+acc m.sommerfeld > o.hall_positive x
+acc m.sommerfeld > o.semiconductor_t x
+acc m.sommerfeld > o.superconductivity x
+acc m.heisenberg_exchange > o.curie_law +
+acc m.band_theory > o.hall_positive +
+acc m.band_theory > o.semiconductor_t + @1931
+acc m.band_theory > o.mott_oxides x
+acc m.band_theory > o.transistor +
+acc m.landau_levels > o.dhva +
+acc m.london > o.meissner +
+acc m.london > o.flux_quantization x ! @1950 | London 1950, Superfluids, vol. 1 (predicted quantum h/e)
+acc m.neel > o.afm_neutrons + ! @1948
+acc m.two_fluid > o.superfluid_he4 +
+acc m.two_fluid > o.second_sound + ! @1938
+acc m.bogoliubov > o.superfluid_he4 ~
+acc m.mott_hubbard > o.mott_oxides +
+acc m.semiconductor_devices > o.transistor +
+acc m.onsager_feynman_vortices > o.quantized_vortices + ! @1949
+acc m.ginzburg_landau > o.meissner +
+acc m.ginzburg_landau > o.flux_quantization + @1961 | with pair charge 2e (Gor'kov 1959, Sov. Phys. JETP 9, 1364)
+acc m.frohlich > o.isotope_effect + ! @1950
+acc m.landau_fermi_liquid > o.metal_paramagnetism +
+acc m.bcs > o.superconductivity +
+acc m.bcs > o.meissner +
+acc m.bcs > o.isotope_effect +
+acc m.bcs > o.sc_gap + ! @1957
+acc m.bcs > o.flux_quantization + ! @1957 | Byers and Yang 1961, PRL 7, 46
+acc m.bcs > o.high_tc x
+acc m.bcs > o.dwave x
+acc m.bcs > o.iron_pnictide ~
+acc m.abrikosov > o.vortex_lattice + ! @1957
+acc m.anderson_localization > o.anderson_loc_exp + ! @1958
+acc m.eliashberg > o.h3s + ! @2014 | Duan et al. 2014, Sci. Rep. 4, 6968 (DFT-Eliashberg prediction)
+acc m.p_wave_pairing > o.he3_superfluid + ! @1961
+acc m.josephson_theory > o.josephson_effect + ! @1962
+acc m.kondo > o.kondo_minimum +
+acc m.spin_glass_theory > o.spin_glass_cusp ~
+acc m.laughlin_gauge > o.iqhe +
+acc m.tknn > o.iqhe +
+acc m.landau_levels > o.fqhe x
+acc m.laughlin_liquid > o.fqhe +
+acc m.laughlin_liquid > o.fractional_charge + ! @1983
+acc m.bkt > o.bkt_jump + ! @1977 | Nelson and Kosterlitz 1977, PRL 39, 1201
+acc m.rvb_hubbard > o.high_tc ~
+acc m.rvb_hubbard > o.dwave ~ ! @1986
+acc m.wen_order > o.fqhe +
+acc m.wallace_graphene > o.graphene_qhe + ! @1947
+acc m.haldane_chern > o.qahe + ! @1988
+acc m.z2_ti > o.qshe + ! @2006
+acc m.ti_3d > o.ti_arpes + ! @2007
+acc m.kitaev_chain > o.majorana_zbp ~
+acc m.weyl_theory > o.weyl_arcs + ! @2011 | surface Fermi arcs predicted (Wan et al. 2011); TaAs family predicted (Weng et al. 2015; Huang et al. 2015)
+acc m.bistritzer_macdonald > o.tbg ~ ! @2011
+acc m.rg_wilson > o.lambda_alpha ~ | 3D XY universality class; tension between the orbital value and bootstrap/Monte Carlo (Chester et al. 2020, JHEP 2020(06), 142)
+acc m.mean_field > o.lambda_alpha x
+acc m.dft > o.h3s + ! @2014 | Duan et al. 2014, Sci. Rep. 4, 6968
+acc m.qm > o.xray_diffraction +
+conf m.kondo ~ m.kondo @1964 | resolved=m.rg_wilson@1975 | logarithmic divergence of perturbation theory as T -> 0
+sup m.sommerfeld > m.drude @1928 | restrict | electronic heat capacity and paramagnetism
+red m.sommerfeld > m.drude @1928 | non-degenerate (Maxwell-Boltzmann) limit, T >> T_F
+red m.band_theory > m.sommerfeld @1929 | weak periodic potential (nearly free electrons)
+red m.heisenberg_exchange > m.weiss @1928 | mean-field approximation
+red m.heisenberg_exchange > m.langevin_magnetism @1928 | weak exchange, high temperature
+eft m.ginzburg_landau > m.bcs @1959 | temperatures near T_c (Gor'kov 1959)
+eft m.london > m.ginzburg_landau @1950 | uniform order-parameter magnitude
+ext m.eliashberg > m.bcs @1960
+ext m.p_wave_pairing > m.bcs @1961
+eft m.landau_fermi_liquid > m.qm @1956 | low-energy quasiparticles of interacting fermions
+red m.landau_fermi_liquid > m.sommerfeld @1956 | interactions -> 0
+eft m.heisenberg_exchange > m.mott_hubbard @1963 | U >> t at half filling (superexchange)
+ext m.abrikosov > m.ginzburg_landau @1957
+ext m.josephson_theory > m.bcs @1962
+ext m.dft > m.qm @1964
+eqv m.laughlin_gauge = m.tknn @1982 | two derivations of exact Hall quantization
+ext m.z2_ti > m.tknn @2005
+ext m.ti_3d > m.z2_ti @2007
+ext m.wen_order > m.laughlin_liquid @1989
+ext m.haldane_chern > m.tknn @1988
+eft m.wallace_graphene > m.band_theory @1947 | tight-binding honeycomb lattice
+eft m.bistritzer_macdonald > m.wallace_graphene @2011 | long-wavelength moire continuum
+eft m.lattice_dynamics > m.qm @1927 | harmonic nuclei on Born-Oppenheimer surfaces
+eft m.elasticity > m.lattice_dynamics @1912 | long-wavelength limit

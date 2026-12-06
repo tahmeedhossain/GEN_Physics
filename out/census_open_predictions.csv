@@ -1,0 +1,2 @@
+model,observable,title,status,pred_year,where
+m.hawking_qft,o.hawking_radiation,Hawking radiation from astrophysical black holes,full,1974,20_qg.gen:49

@@ -1,0 +1,25 @@
+rule,name,phase,trigger,guard,source,events,guard_true,guard_false,guard_na,guard_rate
+U1,Record observation,observe,tier-0 observable arrives,none,"Herschel 1830, A Preliminary Discourse on the Study of Natural Philosophy",481,481,0,0,1.0
+U2,Colligate observables,observe,fam edge in the observable layer,both ends present,"Whewell 1840, The Philosophy of the Inductive Sciences (colligation)",0,0,0,0,
+U3,Select problem,deficit,mot edge O > M,"unsolved: O has no full account by a non-retired model; anomaly: as unsolved, or a non-retired model fails or partly fails on O; data: O observed no later than M; unify: O already accounted by another model","Laudan 1977, Progress and Its Problems (empirical problems)",238,208,30,0,0.874
+U4,Register conceptual problem,deficit,conf edge,both models present and not retired,Laudan 1977 (conceptual problems),24,24,0,0,1.0
+U5,Abduce model from a deficit,hypothesize,model arrives with an observational mot edge,at least one of its mot edges passes the U3 guard,"Peirce, Collected Papers 5.189 (abduction)",168,160,8,0,0.952
+U6,Propose model from theory,hypothesize,model arrives without an observational mot edge,"resolves a conceptual problem, or reduces, generalizes, unifies or is an effective theory of an older model (red/ext/uni/eft, any date), or is equivalent to one at arrival, or is motivated by unification, or is a theorem/axiom/principle","Laudan 1977; Post 1971, Stud. Hist. Phil. Sci. 2, 213 (heuristics)",245,115,95,35,0.548
+U7,Construct state space,hypothesize,def M > S NEW (and the arrival of S),the defining model is not later than the state space,atomic-graph rule of this project,288,288,0,0,1.0
+U8,Build on a state space,hypothesize,bld S > M,state space present,"Kuhn 1962, The Structure of Scientific Revolutions (retention of exemplars)",483,483,0,0,1.0
+U9,Restructure state space,restructure,def M > S with EXTEND/RESTRICT/MERGE/REPLACE/REFINE/SPLIT/RELABEL/COMPOSE,"the model also builds on, or defines, an earlier state space",Kuhn 1962; atomic-graph rule,268,268,0,0,1.0
+U10,Generalize,restructure,ext Mnew > Mold (and fam in the M or S layer),Mold not later than Mnew,"Nagel 1961, The Structure of Science",80,78,2,0,0.975
+U11,Unify,restructure,uni M* > M,unified model present,"Whewell 1840 (consilience); Friedman 1974, J. Phil. 71, 5; Kitcher 1981, Phil. Sci. 48, 507",42,42,0,0,1.0
+U12,Identify equivalent formulations,restructure,eqv,both present,"Duhem 1906, La theorie physique",19,19,0,0,1.0
+U13,Predict,predict,acc M > O with '!',O not observed before the prediction; M not retired,"Popper 1959, The Logic of Scientific Discovery; Lakatos 1970 (novel facts)",232,232,0,0,1.0
+U14,Explain or accommodate,predict,"acc M > O full or partial, no '!'",O observed; M not retired,"Hempel and Oppenheim 1948, Phil. Sci. 15, 135",494,490,4,0,0.992
+U15,Corroborate,falsify,observable arrives that an earlier prediction (+ or ~) concerned,predicting model not retired before the observation,Popper 1959 (corroboration),221,220,1,0,0.995
+U16,Refute,falsify,acc M > O fails (x); or a failed prediction tested at observation,M not retired before the event (a live model),Popper 1959,166,158,8,0,0.952
+U17,Subsume under a principle,reduce,"acc from a theorem, principle or axioms model to an observable not younger than it, or tag #U17",the observable is not younger than the principle (retrodictive derivation),Hempel and Oppenheim 1948; Nagel 1961,16,16,0,0,1.0
+U18,Reduce (correspondence),reduce,red Mhi > Mlo; eft Mlo > Mhi,the higher model accounts for at least one observable that the lower model accounts for fully,"Bohr 1920, Z. Phys. 2, 423; Post 1971; Nagel 1961",94,30,44,20,0.405
+U19,Calibrate,calibrate,cal O > M,O observed and M present,"Kuhn 1961, Isis 52, 161 (function of measurement)",14,14,0,0,1.0
+U20,Retire,falsify,ret M; sup Mnew > Mold retire,the retired model has a recorded failure or an unresolved conceptual problem by then,Popper 1959; Lakatos 1970,46,42,4,0,0.913
+U21,Restrict domain,reduce,sup Mnew > Mold restrict,"a red, eft, ext or uni edge recovers Mold as a limit, special case or component of some model",Post 1971 (general correspondence principle),9,5,4,0,0.556
+U22,Form cluster,cluster,"tier-1 node (effect, witness, quantifier, class, framework, process class) and its legs",node: three-leg well-formedness at its year; leg: ends present,Whewell 1840 (colligation); Carnap 1950 (explication),734,615,119,0,0.838
+U23,Form or relate cross-layer concept,cluster,"tier-2/3 node and its legs; sub, rel, comp, disj",node: all role legs present at its year; relation: ends present,Whewell 1840 (consilience of inductions),206,191,15,0,0.927
+U24,Descend,descend,edge joining a higher-tier node to a lower-tier node that arrives no earlier than it,the higher-tier node was well-formed before the new item arrived,Lakatos 1970 (positive heuristic),400,258,142,0,0.645

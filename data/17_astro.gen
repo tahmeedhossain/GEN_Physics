@@ -1,0 +1,134 @@
+@BR ASTRO | Astrophysics: stars, compact objects, high-energy astrophysics
+O o.stellar_classes | Stellar spectral sequence (Harvard classification) | 1901 | Cannon 1901, Ann. Harvard Coll. Obs. 28, 129 | reg
+O o.earth_age | Radiometric ages of rocks of ~10^9 years | 1907 | Boltwood 1907, Am. J. Sci. 23, 77; Holmes 1913, The Age of the Earth | phen
+O o.cepheid_pl | Cepheid period-luminosity relation | 1912 | Leavitt 1908, Ann. Harvard Coll. Obs. 60, 87; Leavitt and Pickering 1912, Harvard Coll. Obs. Circ. 173, 1 | reg
+O o.hr_diagram | Hertzsprung-Russell diagram (main sequence and giants) | 1911 | Hertzsprung 1911, Publ. Astrophys. Obs. Potsdam 22, 1; Russell 1914, Nature 93, 227 | reg
+O o.sirius_b | Sirius B: faint, hot and extremely dense (white dwarf) | 1915 | Adams 1915, PASP 27, 236 | phen
+O o.mass_luminosity | Stellar mass-luminosity relation | 1924 | Eddington 1924, MNRAS 84, 308 | reg
+O o.stellar_composition | Stellar atmospheres are mostly hydrogen and helium | 1925 | Payne 1925, Stellar Atmospheres (PhD thesis, Radcliffe College) | phen
+O o.technetium_stars | Technetium lines in S-type stars (ongoing nucleosynthesis) | 1952 | Merrill 1952, ApJ 116, 21 | phen
+O o.hoyle_state | 7.65 MeV excited state of carbon-12 | 1953 | Dunbar, Pixley, Wenzel and Whaling 1953, Phys. Rev. 92, 649; Cook, Fowler, Lauritsen and Lauritsen 1957, Phys. Rev. 107, 508 | phen
+O o.cosmic_abundances | Cosmic abundance pattern of the elements | 1956 | Suess and Urey 1956, Rev. Mod. Phys. 28, 53 | reg
+O o.five_minute_osc | Solar five-minute oscillations (helioseismology) | 1962 | Leighton, Noyes and Simon 1962, ApJ 135, 474 | phen
+O o.sco_x1 | First extrasolar X-ray source (Sco X-1) | 1962 | Giacconi, Gursky, Paolini and Rossi 1962, PRL 9, 439 | phen
+O o.quasars | Quasar 3C 273 at redshift 0.158 | 1963 | Schmidt 1963, Nature 197, 1040 | phen
+O o.pulsars | Radio pulsars | 1968 | Hewish et al. 1968, Nature 217, 709 | phen
+O o.crab_pulsar | Crab pulsar (33 ms) slowing down in the remnant of SN 1054 | 1968 | Staelin and Reifenstein 1968, Science 162, 1481; Richards and Comella 1969, Nature 222, 551 | phen
+O o.cyg_x1 | Cygnus X-1: X-ray binary with a dark companion above 3 solar masses | 1972 | Bolton 1972, Nature 235, 271; Webster and Murdin 1972, Nature 235, 37 | phen
+O o.sn1987a_nu | Neutrino burst from SN 1987A | 1987 | Hirata et al. 1987, PRL 58, 1490; Bionta et al. 1987, PRL 58, 1494 | phen
+O o.exoplanets | Exoplanets incl. close-in giant planets (51 Peg b) | 1995 | Wolszczan and Frail 1992, Nature 355, 145; Mayor and Queloz 1995, Nature 378, 355 | phen
+O o.sgr_a_orbits | Stellar orbits around Sgr A* (~4 million solar masses) | 1998 | Ghez et al. 1998, ApJ 509, 678; Schodel et al. 2002, Nature 419, 694 | phen
+O o.gzk_suppression | Suppression of the cosmic-ray flux above ~5 x 10^19 eV | 2008 | HiRes Collaboration 2008, PRL 100, 101101; Pierre Auger Collaboration 2008, PRL 101, 061101 | phen
+O o.icecube_nu | Astrophysical high-energy neutrinos | 2013 | IceCube Collaboration 2013, Science 342, 1242856 | phen
+O o.kilonova | Kilonova of GW170817 (r-process heavy elements) | 2017 | Kasen et al. 2017, Nature 551, 80; Pian et al. 2017, Nature 551, 67 | phen
+M m.kelvin_helmholtz | Gravitational-contraction power of the Sun | 1862 | Helmholtz 1854 (lecture); Thomson 1862, Macmillan's Mag. 5, 388 | model
+M m.saha | Saha ionization equation | 1920 | Saha 1920, Phil. Mag. 40, 472 | model
+M m.eddington_stars | Eddington's theory of stellar structure (radiative equilibrium) | 1916 | Eddington 1916, MNRAS 77, 16; Eddington 1926, The Internal Constitution of the Stars | theory
+M m.pulsation | Stellar pulsation theory of Cepheids (kappa mechanism) | 1917 | Eddington 1917, Observatory 40, 290; Zhevakin 1953, Astron. Zh. 30, 161 | model
+M m.fowler_degeneracy | Electron degeneracy pressure in white dwarfs | 1926 | Fowler 1926, MNRAS 87, 114 | model
+M m.chandrasekhar | Relativistic degenerate stars; Chandrasekhar mass limit | 1931 | Chandrasekhar 1931, ApJ 74, 81 | model
+M m.fermi_acceleration | Fermi acceleration of cosmic rays (diffusive shock acceleration) | 1949 | Fermi 1949, Phys. Rev. 75, 1169; Bell 1978, MNRAS 182, 147; Blandford and Ostriker 1978, ApJ 221, L29 | model
+M m.neutron_stars | Neutron stars (Baade-Zwicky; Oppenheimer-Volkoff) | 1934 | Baade and Zwicky 1934, PNAS 20, 254; Oppenheimer and Volkoff 1939, Phys. Rev. 55, 374 | model
+M m.stellar_fusion | Stellar thermonuclear fusion (pp chain; CNO cycle) | 1939 | Bethe and Critchfield 1938, Phys. Rev. 54, 248; Bethe 1939, Phys. Rev. 55, 434; Weizsacker 1938, Phys. Z. 39, 633 | theory
+M m.bh_collapse | Gravitational collapse to a black hole (Oppenheimer-Snyder) | 1939 | Oppenheimer and Snyder 1939, Phys. Rev. 56, 455 | model
+M m.b2fh | Stellar nucleosynthesis (B2FH; Cameron) | 1957 | Burbidge, Burbidge, Fowler and Hoyle 1957, Rev. Mod. Phys. 29, 547; Cameron 1957, PASP 69, 201 | theory
+M m.hoyle_resonance | Hoyle's resonance requirement for triple-alpha carbon production | 1953 | Hoyle 1954, ApJS 1, 121 | model
+M m.ssm | Standard solar model | 1964 | Bahcall 1964, PRL 12, 300 | model
+M m.gzk | GZK cutoff (photopion losses on the CMB) | 1966 | Greisen 1966, PRL 16, 748; Zatsepin and Kuzmin 1966, JETP Lett. 4, 78 | model
+M m.core_collapse | Core-collapse supernova with neutrino emission | 1966 | Colgate and White 1966, ApJ 143, 626 | model
+M m.rotating_ns | Rotating magnetized neutron-star model of pulsars | 1968 | Pacini 1967, Nature 216, 567; Gold 1968, Nature 218, 731 | model
+M m.accretion | Accretion onto compact objects; thin accretion disks | 1964 | Salpeter 1964, ApJ 140, 796; Lynden-Bell 1969, Nature 223, 690; Shakura and Sunyaev 1973, A&A 24, 337 | theory
+M m.in_situ_planets | In-situ core-accretion formation of giant planets beyond the snow line | 1996 | Pollack et al. 1996, Icarus 124, 62 | model
+M m.planet_migration | Disk-driven planet migration | 1980 | Goldreich and Tremaine 1980, ApJ 241, 425; Lin, Bodenheimer and Richardson 1996, Nature 380, 606 | model
+M m.kilonova_model | Kilonova from neutron-star mergers (r-process heating) | 1998 | Li and Paczynski 1998, ApJ 507, L59 | model
+S s.contracting_sun | Contracting gaseous Sun (gravitational energy budget) | 1862 | Thomson 1862 | space
+S s.ionization_balance | Ionization equilibrium of stellar atmospheres | 1920 | Saha 1920 | space
+S s.stellar_structure | Stellar interior profiles (rho, T, P, L versus r) in hydrostatic and radiative equilibrium | 1926 | Eddington 1926 | space
+S s.pulsating_star | Radially pulsating stellar envelope | 1917 | Eddington 1917 | space
+S s.degenerate_star | Star supported by degenerate electrons (polytrope) | 1926 | Fowler 1926 | space
+S s.neutron_star | Neutron-star interior in TOV equilibrium | 1934 | Baade and Zwicky 1934 | space
+S s.reaction_network | Composition evolving by a nuclear reaction network | 1939 | Bethe 1939 | space
+S s.accretion_flow | Accretion disk (Keplerian rotation, viscous heating) | 1964 | Salpeter 1964 | space
+S s.planetary_disk | Protoplanetary disk with migrating planets | 1980 | Goldreich and Tremaine 1980 | space
+def m.kelvin_helmholtz > s.contracting_sun NEW
+bld s.grav_potential,s.thermo_state > m.kelvin_helmholtz
+def m.saha > s.ionization_balance NEW
+bld s.gibbs_ensemble,s.bohr_stationary > m.saha
+def m.eddington_stars > s.stellar_structure NEW
+bld s.thermo_state,s.grav_potential,s.cavity_radiation > m.eddington_stars
+def m.pulsation > s.pulsating_star NEW
+bld s.thermo_state > m.pulsation
+def m.fowler_degeneracy > s.degenerate_star NEW
+bld s.occupation_numbers,s.stellar_structure > m.fowler_degeneracy
+bld s.degenerate_star,s.minkowski > m.chandrasekhar
+def m.neutron_stars > s.neutron_star NEW
+bld s.degenerate_star,s.pn_isospin > m.neutron_stars
+def m.stellar_fusion > s.reaction_network NEW
+bld s.stellar_structure,s.pn_isospin > m.stellar_fusion
+bld s.neutron_star,s.curved_spacetime > m.bh_collapse
+bld s.reaction_network > m.b2fh
+bld s.reaction_network > m.hoyle_resonance
+bld s.reaction_network > m.ssm
+bld s.fock_space > m.gzk
+bld s.neutron_star > m.core_collapse
+bld s.neutron_star > m.rotating_ns
+def m.accretion > s.accretion_flow NEW
+bld s.curved_spacetime,s.viscous_fluid > m.accretion
+bld s.planetary_disk > m.in_situ_planets
+def m.planet_migration > s.planetary_disk NEW
+bld s.newton_qv,s.viscous_fluid > m.planet_migration
+bld s.neutron_star > m.kilonova_model
+mot o.stellar_classes > m.saha :unsolved
+mot o.hr_diagram > m.eddington_stars :unsolved
+mot o.cepheid_pl > m.pulsation :unsolved
+mot o.sirius_b > m.fowler_degeneracy :anomaly
+mot o.earth_age > m.stellar_fusion :anomaly
+mot o.cosmic_abundances,o.technetium_stars > m.b2fh :unsolved
+mot o.pulsars > m.rotating_ns :unsolved
+mot o.quasars,o.sco_x1 > m.accretion :unsolved
+acc m.kelvin_helmholtz > o.earth_age x
+acc m.saha > o.stellar_classes +
+acc m.saha > o.stellar_composition +
+acc m.eddington_stars > o.hr_diagram ~
+acc m.eddington_stars > o.mass_luminosity + @1924
+acc m.pulsation > o.cepheid_pl +
+acc m.fowler_degeneracy > o.sirius_b +
+acc m.stellar_fusion > o.earth_age +
+acc m.stellar_fusion > o.hr_diagram +
+acc m.hoyle_resonance > o.hoyle_state + ! @1953 | prediction communicated before the Dunbar et al. measurement; published Hoyle 1954
+acc m.b2fh > o.cosmic_abundances +
+acc m.b2fh > o.technetium_stars +
+acc m.b2fh > o.hoyle_state +
+acc m.b2fh > o.kilonova ~
+acc m.kilonova_model > o.kilonova + ! @1998
+acc m.ssm > o.five_minute_osc + @1970 | Ulrich 1970, ApJ 162, 993
+acc m.ssm > o.homestake_deficit x ! @1964
+acc m.ssm > o.sno_nc + ! @1964
+acc m.neutron_stars > o.pulsars + ! @1934
+acc m.rotating_ns > o.pulsars +
+acc m.rotating_ns > o.crab_pulsar + ! @1968
+acc m.chandrasekhar > o.sirius_b +
+acc m.bh_collapse > o.cyg_x1 + ! @1939
+acc m.bh_collapse > o.sgr_a_orbits + ! @1939
+acc m.accretion > o.quasars +
+acc m.accretion > o.sco_x1 +
+acc m.accretion > o.cyg_x1 +
+acc m.core_collapse > o.sn1987a_nu + ! @1966
+acc m.gzk > o.gzk_suppression + ! @1966
+acc m.accretion > o.icecube_nu ~
+acc m.in_situ_planets > o.exoplanets x
+acc m.planet_migration > o.exoplanets + @1996 | hot Jupiters by inward migration (Lin, Bodenheimer and Richardson 1996, Nature 380, 606)
+acc m.newton_gravity > o.exoplanets +
+acc m.newton_gravity > o.sgr_a_orbits +
+sup m.stellar_fusion > m.kelvin_helmholtz @1939 | retire | solar age far exceeds the contraction timescale
+ext m.chandrasekhar > m.fowler_degeneracy @1931
+red m.chandrasekhar > m.fowler_degeneracy @1931 | non-relativistic electrons (low mass)
+ext m.rotating_ns > m.neutron_stars @1968
+ext m.b2fh > m.stellar_fusion @1957
+ext m.ssm > m.stellar_fusion @1964
+ext m.b2fh > m.hoyle_resonance @1957
+sup m.planet_migration > m.in_situ_planets @1996 | restrict | close-in giant planets require migration
+# added 2026-12-06: origin of cosmic rays
+bld s.fields_charges > m.fermi_acceleration
+mot o.cosmic_rays > m.fermi_acceleration :unsolved
+acc m.fermi_acceleration > o.cosmic_rays ~ @1978 | power-law spectrum of Galactic cosmic rays from shock acceleration; origin of the highest energies open

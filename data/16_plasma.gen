@@ -1,0 +1,75 @@
+@BR PLASMA | Plasma physics and space plasmas
+O o.electrolyte_activity | Activity coefficients of dilute electrolytes (log gamma ~ -sqrt(I)) | 1923 | Debye and Huckel 1923, Phys. Z. 24, 185 | reg
+O o.ionosphere | Reflecting ionized layer of the upper atmosphere | 1925 | Appleton and Barnett 1925, Nature 115, 382 | phen
+O o.plasma_oscillations | Electron plasma oscillations in gas discharges | 1929 | Tonks and Langmuir 1929, Phys. Rev. 33, 195 | phen
+O o.alfven_waves_lab | Alfven waves in liquid mercury | 1949 | Lundquist 1949, Phys. Rev. 76, 1805 | phen
+O o.van_allen | Trapped radiation belts around Earth | 1958 | Van Allen et al. 1958, Jet Propulsion 28, 588 | phen
+O o.solar_wind | Continuous supersonic solar wind (Mariner 2) | 1962 | Neugebauer and Snyder 1962, Science 138, 1095 | phen
+O o.landau_damping_exp | Landau damping of electron plasma waves | 1964 | Malmberg and Wharton 1964, PRL 13, 184 | phen
+O o.tokamak_t3 | Kilo-electronvolt electron temperatures in the T-3 tokamak | 1969 | Peacock et al. 1969, Nature 224, 488 | phen
+O o.lab_dynamo | Self-excited laboratory fluid dynamo (Riga; Karlsruhe) | 2000 | Gailitis et al. 2000, PRL 84, 4365; Stieglitz and Muller 2001, Phys. Fluids 13, 561 | phen
+O o.reconnection_mms | Electron diffusion region of magnetic reconnection observed in space | 2016 | Burch et al. 2016, Science 352, aaf2939 | phen
+O o.fusion_gain | Inertial-fusion target gain above unity (NIF, Dec 2022) | 2022 | Abu-Shawareb et al. 2024, PRL 132, 065102 | phen
+M m.debye_huckel | Debye-Huckel screening theory | 1923 | Debye and Huckel 1923 | model
+M m.langmuir_plasma | Langmuir's plasma (quasi-neutral ionized gas) | 1928 | Langmuir 1928, PNAS 14, 627 | model
+M m.magnetoionic | Appleton-Hartree magneto-ionic theory | 1932 | Appleton 1932, J. IEE 71, 642 | model
+M m.vlasov | Vlasov kinetic equation (collisionless plasma) | 1938 | Vlasov 1938, Zh. Eksp. Teor. Fiz. 8, 291 | theory
+M m.mhd | Magnetohydrodynamics (frozen-in flux; Alfven waves) | 1942 | Alfven 1942, Nature 150, 405 | theory
+M m.landau_damping | Landau damping | 1946 | Landau 1946, J. Phys. USSR 10, 25 | theory
+M m.dynamo_theory | Self-excited magnetohydrodynamic dynamo theory | 1946 | Larmor 1919, Rep. Br. Assoc. Adv. Sci. 1919, 159; Cowling 1933, MNRAS 94, 39; Elsasser 1946, Phys. Rev. 69, 106; Ponomarenko 1973, J. Appl. Mech. Tech. Phys. 14, 775 | theory
+M m.bohm_diffusion | Bohm diffusion (anomalous cross-field transport) | 1949 | Bohm 1949 (in Guthrie and Wakerling, The Characteristics of Electrical Discharges in Magnetic Fields) | model
+M m.lawson | Lawson criterion for fusion energy gain | 1957 | Lawson 1957, Proc. Phys. Soc. B 70, 6 | model
+M m.reconnection_theory | Magnetic reconnection (Sweet-Parker; Petschek) | 1957 | Parker 1957, J. Geophys. Res. 62, 509; Sweet 1958 (IAU Symp. 6, 123); Petschek 1964 (NASA SP-50, 425) | theory
+M m.parker_wind | Parker solar-wind model | 1958 | Parker 1958, ApJ 128, 664 | model
+M m.tokamak_equilibrium | Tokamak confinement (Grad-Shafranov equilibria) | 1958 | Shafranov 1958, Sov. Phys. JETP 6, 545; Grad and Rubin 1958 (Proc. 2nd UN Conf. Peaceful Uses of Atomic Energy 31, 190) | theory
+M m.magnetic_mirror | Charged-particle trapping in dipole fields (Stormer orbits; adiabatic invariants) | 1907 | Stormer 1907 ?; Alfven 1950, Cosmical Electrodynamics | model
+S s.screened_ions | Ions with Debye screening clouds | 1923 | Debye and Huckel 1923 | space
+S s.plasma_fluid | Quasi-neutral electron and ion fluids | 1928 | Langmuir 1928 | space
+S s.magnetoionic_medium | Ionized medium with refractive index in a magnetic field | 1932 | Appleton 1932 | space
+S s.vlasov_f | Phase-space distribution f(x, v, t) with self-consistent fields | 1938 | Vlasov 1938 | space
+S s.mhd_fields | Conducting-fluid velocity with frozen-in magnetic field | 1942 | Alfven 1942 | space
+S s.flux_surfaces | Nested magnetic flux surfaces | 1958 | Shafranov 1958 | space
+S s.trapped_orbits | Gyrating, bouncing and drifting charged particles | 1907 | Stormer 1907 | space
+def m.debye_huckel > s.screened_ions NEW
+bld s.gibbs_ensemble,s.charge_distribution > m.debye_huckel
+def m.langmuir_plasma > s.plasma_fluid NEW
+bld s.screened_ions > m.langmuir_plasma
+def m.magnetoionic > s.magnetoionic_medium NEW
+bld s.plasma_fluid,s.em_field > m.magnetoionic
+def m.vlasov > s.vlasov_f REFINE
+bld s.boltzmann_f,s.em_field > m.vlasov
+def m.mhd > s.mhd_fields MERGE
+bld s.viscous_fluid,s.em_field > m.mhd
+bld s.vlasov_f > m.landau_damping
+bld s.mhd_fields > m.dynamo_theory
+bld s.plasma_fluid > m.bohm_diffusion
+bld s.plasma_fluid > m.lawson
+bld s.mhd_fields > m.reconnection_theory
+bld s.mhd_fields > m.parker_wind
+def m.tokamak_equilibrium > s.flux_surfaces RESTRICT
+bld s.mhd_fields > m.tokamak_equilibrium
+def m.magnetic_mirror > s.trapped_orbits NEW
+bld s.fields_charges > m.magnetic_mirror
+mot o.electrolyte_activity > m.debye_huckel :unsolved
+mot o.ionosphere > m.magnetoionic :unsolved
+mot o.earth_magnet > m.dynamo_theory :unsolved
+acc m.debye_huckel > o.electrolyte_activity +
+acc m.langmuir_plasma > o.plasma_oscillations + ! @1928
+acc m.magnetoionic > o.ionosphere +
+acc m.mhd > o.alfven_waves_lab + ! @1942
+acc m.landau_damping > o.landau_damping_exp + ! @1946
+acc m.langmuir_plasma > o.landau_damping_exp x
+acc m.parker_wind > o.solar_wind + ! @1958
+acc m.magnetic_mirror > o.van_allen +
+acc m.bohm_diffusion > o.tokamak_t3 x
+acc m.tokamak_equilibrium > o.tokamak_t3 +
+acc m.dynamo_theory > o.lab_dynamo + ! @1973
+acc m.dynamo_theory > o.earth_magnet ~
+acc m.reconnection_theory > o.reconnection_mms ~
+acc m.lawson > o.fusion_gain + ! @1957
+eft m.mhd > m.vlasov @1958 | low frequency, scales >> gyroradius (collisional/fluid closure)
+red m.vlasov > m.langmuir_plasma @1938 | cold plasma (fluid moments)
+ext m.landau_damping > m.vlasov @1946
+ext m.parker_wind > m.mhd @1958
+sup m.tokamak_equilibrium > m.bohm_diffusion @1969 | restrict | confinement better than Bohm scaling
+eft m.debye_huckel > m.gibbs_ensembles @1923 | weak coupling mean-field (Poisson-Boltzmann)

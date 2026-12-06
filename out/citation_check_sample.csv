@@ -1,0 +1,44 @@
+ref,doi,cr_title,cr_first,cr_year,cr_vol,cr_page,vol_ok,page_ok,yr_ok,auth_ok,retracted,notices,verdict,note
+"Smith, Purcell and Ramsey 1957, Phys. Rev. 108, 120",10.1103/physrev.108.120,Experimental Limit to the Electric Dipole Moment of the Neutron,J. H. Smith,1957.0,108,120-122,True,True,True,True,False,0.0,matches,
+"Maddox, Efstathiou, Sutherland and Loveday 1990, MNRAS 242, 43P",10.1093/mnras/242.1.43p,Galaxy correlations on large scales,S. J. Maddox,1990.0,242,43P-47P,True,True,True,True,False,0.0,matches,
+"Efstathiou, Sutherland and Maddox 1990, Nature 348, 705",10.1038/348705a0,The cosmological constant and cold dark matter,G. Efstathiou,1990.0,348,705-707,True,True,True,True,False,0.0,matches,
+"Fermi 1949, Phys. Rev. 75, 1169",10.1103/physrev.75.1169,On the Origin of the Cosmic Radiation,ENRICO Fermi,1949.0,75,1169-1174,True,True,True,True,False,0.0,matches,
+"Bell 1978, MNRAS 182, 147",10.1093/mnras/182.2.147,The acceleration of cosmic rays in shock fronts - I,A. R. Bell,1978.0,182,147-156,True,True,True,True,False,0.0,matches,
+"Blandford and Ostriker 1978, ApJ 221, L29",10.1086/182658,Particle acceleration by astrophysical shocks,R. D. Blandford,1978.0,221,L29,True,True,True,True,False,0.0,matches,
+"Revelle and Suess 1957, Tellus 9, 18",10.1111/j.2153-3490.1957.tb01849.x,Carbon Dioxide Exchange Between Atmosphere and Ocean and the Question of an Incr,ROGER REVELLE,1957.0,9,18-27,True,True,True,True,False,0.0,matches,
+"Aguillard et al. 2025, PRL 135, 101802",,,,,,,,,,,,,matches (secondary),"volume, page and year as listed in the reference list of PoS 485, 037 (2025); DOI not checked (APS and Elsevier 2025 DOIs not found by search)"
+"Aliberti et al. 2025, Phys. Rep. 1143, 1",,,,,,,,,,,,,matches (secondary),"volume, page and year as listed in the reference list of PoS 485, 037 (2025); DOI not checked (APS and Elsevier 2025 DOIs not found by search)"
+"CDF Collaboration 2022, Science 376, 170",10.1126/science.abk1781,"High-precision measurement of the
+                    <i>W</i>
+                 ",CDF Collaboration†‡,2022.0,376,170-176,True,True,True,True,False,0.0,matches,
+"Shapiro et al. 1971, PRL 26, 1132",10.1103/physrevlett.26.1132,Fourth Test of General Relativity: New Radar Result,Irwin I. Shapiro,1971.0,26,1132-1135,True,True,True,True,False,0.0,matches,
+"Landau 1956, Sov. Phys. JETP 3, 920",,,,,,,,,,,,,unverified,no Crossref record for this journal and year (translation journal or pre-DOI volume)
+"Lawson 1957, Proc. Phys. Soc. B 70, 6",10.1088/0370-1301/70/1/303,Some Criteria for a Power Producing Thermonuclear Reactor,J D Lawson,1957.0,70,6-10,True,True,True,True,False,0.0,matches,
+"Piani and Watrous 2015, PRL 114, 060404",10.1103/physrevlett.114.060404,Necessary and Sufficient Quantum Information Characterization of Einstein-Podols,Marco Piani,2015.0,114,060404,True,True,True,True,False,0.0,matches,
+"Colgate and White 1966, ApJ 143, 626",10.1086/148549,The Hydrodynamic Behavior of Supernovae Explosions,Stirling A. Colgate,1966.0,143,626,True,True,True,True,False,0.0,matches,
+"Mukhanov and Chibisov 1981, JETP Lett. 33, 532",,,,,,,,,,,,,unverified,no Crossref record for this journal and year (translation journal or pre-DOI volume)
+"Wollman et al. 1993, PRL 71, 2134",10.1103/physrevlett.71.2134,Experimental determination of the superconducting pairing state in YBCO from the,D. A. Wollman,1993.0,71,2134-2137,True,True,True,True,False,0.0,matches,
+"Liphardt et al. 2002, Science 296, 1832",10.1126/science.1071152,Equilibrium Information from Nonequilibrium Measurements in an Experimental Test,Jan Liphardt,2002.0,296,1832-1835,True,True,True,True,False,0.0,matches,
+"Arute et al. 2019, Nature 574, 505",10.1038/s41586-019-1666-5,Quantum supremacy using a programmable superconducting processor,Frank Arute,2019.0,574,505-510,True,True,True,True,False,0.0,matches,
+"Bryngelson and Wolynes 1987, PNAS 84, 7524",10.1073/pnas.84.21.7524,Spin glasses and the statistical mechanics of protein folding.,J D Bryngelson,1987.0,84,7524-7528,True,True,True,True,False,0.0,matches,
+"Glauber 1963, Phys. Rev. 131, 2766",10.1103/physrev.131.2766,Coherent and Incoherent States of the Radiation Field,Roy J. Glauber,1963.0,131,2766-2788,True,True,True,True,False,0.0,matches,
+"Bell 1964, Physics 1, 195",10.1103/physicsphysiquefizika.1.195,On the Einstein Podolsky Rosen paradox,J. S. Bell,1964.0,1,195-200,True,True,True,True,False,0.0,matches,
+"Yurke and Stoler 1986, PRL 57, 13",10.1103/physrevlett.57.13,Generating quantum mechanical superpositions of macroscopically distinguishable ,B. Yurke,1986.0,57,13-16,True,True,True,True,False,0.0,matches,
+"Shafranov 1958, Sov. Phys. JETP 6, 545",,,,,,,,,,,,,unverified,no Crossref record for this journal and year (translation journal or pre-DOI volume)
+"Hasert et al. 1973, Phys. Lett. B 46, 121",10.1016/0370-2693(73)90494-2,Search for elastic muon-neutrino electron scattering,F.J. Hasert,1973.0,46,121-124,True,True,True,True,False,0.0,matches,
+"Manabe and Wetherald 1967, J. Atmos. Sci. 24, 241",10.1175/1520-0469(1967)024<0241:teotaw>2.0.co;2,Thermal Equilibrium of the Atmosphere with a Given Distribution of Relative Humi,Syukuro Manabe,1967.0,24,241-259,True,True,True,True,False,0.0,matches,
+"Coleman and Mandula 1967, Phys. Rev. 159, 1251",10.1103/physrev.159.1251,"All Possible Symmetries of the
+                    <mml:math xmlns:mml=""http://w",Sidney Coleman,1967.0,159,1251-1256,True,True,True,True,False,0.0,matches,
+"Van Allen et al. 1958, Jet Propulsion 28, 588",10.2514/8.7396,Observation of High Intensity Radiation by Satellites 1958 Alpha and Gamma,J. A. VAN ALLEN,1958.0,28,588-592,True,True,True,True,False,0.0,matches,
+"Vine and Matthews 1963, Nature 199, 947",10.1038/199947a0,Magnetic Anomalies Over Oceanic Ridges,F. J. VINE,1963.0,199,947-949,True,True,True,True,False,0.0,matches,
+"Bjorken 1969, Phys. Rev. 179, 1547",10.1103/physrev.179.1547,Asymptotic Sum Rules at Infinite Momentum,J. D. Bjorken,1969.0,179,1547-1553,True,True,True,True,False,0.0,matches,
+"Weinberg 1967, PRL 19, 1264",10.1103/physrevlett.19.1264,A Model of Leptons,Steven Weinberg,1967.0,19,1264-1266,True,True,True,True,False,0.0,matches,
+"Belle Collaboration 2001, PRL 87, 091802",10.1103/PhysRevLett.87.091802,"Observation of Large<mml:math xmlns:mml=""http://www.w3.org/1998/Math/MathML"" dis",K. Abe,2001.0,87,091802,True,True,True,True,False,0.0,matches,
+"Chou et al. 2010, Science 329, 1630",10.1126/science.1192720,Optical Clocks and Relativity,C. W. Chou,2010.0,329,1630-1633,True,True,True,True,False,0.0,matches,
+"Feynman 1955, Prog. Low Temp. Phys. 1, 17",10.1016/S0079-6417(08)60077-3,Chapter II Application of Quantum Mechanics to Liquid Helium,,1955.0,,17-53,False,True,True,False,False,0.0,matches,"Crossref record has title, year and pages 17-53 but no author or volume field"
+"Mossbauer 1958, Z. Phys. 151, 124",10.1007/bf01344210,Kernresonanzfluoreszenz von Gammastrahlung in Ir191,Rudolf L. M�ssbauer,1958.0,151,124-143,True,True,True,False,False,0.0,matches,author name encoding differs only
+"Horodecki and Oppenheim 2013, Nat. Commun. 4, 2059",10.1038/ncomms3059,Fundamental limitations for quantum and nanoscale thermodynamics,Michał Horodecki,2013.0,4,2059,True,True,True,True,False,0.0,matches,
+"Shakura and Sunyaev 1973, A&A 24, 337",,,,,,,,,,,,,unverified,no Crossref record for this journal and year (translation journal or pre-DOI volume)
+"Glauber 1963, Phys. Rev. 130, 2529",10.1103/physrev.130.2529,The Quantum Theory of Optical Coherence,Roy J. Glauber,1963.0,130,2529-2539,True,True,True,True,False,0.0,matches,
+"Kolmogorov 1962, J. Fluid Mech. 13, 82",10.1017/s0022112062000518,A refinement of previous hypotheses concerning the local structure of turbulence,A. N. Kolmogorov,1962.0,13,82-85,True,True,True,True,False,0.0,matches,
+"Wootters and Zurek 1982, Nature 299, 802",10.1038/299802a0,A single quantum cannot be cloned,W. K. Wootters,1982.0,299,802-803,True,True,True,True,False,0.0,matches,

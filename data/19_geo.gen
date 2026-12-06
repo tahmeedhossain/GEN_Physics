@@ -1,0 +1,72 @@
+@BR GEO | Geophysics and atmospheric physics
+O o.cyclone_rotation | Cyclones rotate counterclockwise in the northern hemisphere (Redfield; Buys Ballot's law) | 1831 | Redfield 1831, Am. J. Sci. 20, 17 ?; Buys Ballot 1857, C. R. Acad. Sci. 45, 765 ? | reg
+O o.co2_absorption | Infrared absorption by water vapour and carbon dioxide | 1861 | Tyndall 1861, Phil. Trans. 151, 1 | phen
+O o.geomagnetic_reversals | Reversed remanent magnetization in rocks | 1906 | Brunhes 1906, J. Phys. Theor. Appl. 5, 705; Matuyama 1929, Proc. Imp. Acad. Jpn. 5, 203 | phen
+O o.seismic_core | Seismic shadow zone and liquid outer core | 1906 | Oldham 1906, Q. J. Geol. Soc. 62, 456; Gutenberg 1914, Nachr. Ges. Wiss. Gottingen 1914, 166; Jeffreys 1926, Geophys. J. Int. 1, 371 ? | phen
+O o.moho | Crust-mantle seismic discontinuity | 1910 | Mohorovicic 1910, Jahrb. Meteorol. Obs. Zagreb 9, 1 | phen
+O o.continental_fit | Continental coastline fit and matching fossils and rocks | 1915 | Wegener 1915, Die Entstehung der Kontinente und Ozeane | phen
+O o.inner_core | Solid inner core | 1936 | Lehmann 1936, Publ. Bur. Cent. Seismol. Int. A 14, 87 | phen
+O o.warming_trend | Rising global mean surface temperature in the instrumental record | 1938 | Callendar 1938, Q. J. R. Meteorol. Soc. 64, 223; Hansen and Lebedeff 1987, J. Geophys. Res. 92, 13345 | phen
+O o.rossby_waves | Planetary-scale waves of the mid-latitude westerlies | 1939 | Rossby 1939, J. Mar. Res. 2, 38 | phen
+O o.keeling_curve | Rising atmospheric CO2 with a seasonal cycle (Mauna Loa) | 1960 | Keeling 1960, Tellus 12, 200 | phen
+O o.seafloor_stripes | Symmetric magnetic stripes at mid-ocean ridges | 1963 | Vine and Matthews 1963, Nature 199, 947 | phen
+M m.fixed_continents | Fixed continents with land bridges | 1885 | Suess 1885, Das Antlitz der Erde | model
+M m.continental_drift | Continental drift (Wegener) | 1915 | Wegener 1912, Geol. Rundsch. 3, 276; Wegener 1915 | model
+M m.layered_earth | Layered Earth: crust, mantle, liquid outer core, solid inner core | 1906 | Oldham 1906; Gutenberg 1914; Lehmann 1936 | model
+M m.plate_tectonics | Plate tectonics (seafloor spreading; rigid plates) | 1962 | Hess 1962 (History of Ocean Basins, Petrologic Studies, Geol. Soc. Am.); Wilson 1965, Nature 207, 343; McKenzie and Parker 1967, Nature 216, 1276; Morgan 1968, J. Geophys. Res. 73, 1959 | theory
+M m.geodynamo | Self-excited geodynamo in the liquid core | 1946 | Elsasser 1946, Phys. Rev. 69, 106; Bullard 1949, Proc. R. Soc. A 197, 433; Glatzmaier and Roberts 1995, Nature 377, 203 | theory
+M m.arrhenius_greenhouse | Arrhenius CO2 greenhouse climate sensitivity | 1896 | Arrhenius 1896, Phil. Mag. 41, 237 | model
+M m.radiative_convective | Radiative-convective climate model | 1967 | Manabe and Wetherald 1967, J. Atmos. Sci. 24, 241 | model
+M m.carbon_cycle | Anthropogenic CO2 accumulation with ocean buffering (Revelle factor) | 1957 | Revelle and Suess 1957, Tellus 9, 18 | model
+M m.geostrophic | Geostrophic and quasi-geostrophic atmospheric dynamics (Ferrel; Rossby; Charney) | 1856 | Ferrel 1856, Nashville J. Med. Surg. 11, 287 ?; Rossby 1939; Charney 1948, Geofys. Publ. 17, 3 | theory
+S s.fixed_crust | Fixed continents and oceans with sunken land bridges | 1885 | Suess 1885 | space
+S s.drifting_continents | Continents ploughing through oceanic crust | 1915 | Wegener 1915 | space
+S s.earth_layers | Radial Earth structure (density and elastic moduli by layer) | 1906 | Oldham 1906 | space
+S s.plates | Rigid lithospheric plates with relative rotations (Euler poles) | 1962 | Hess 1962; McKenzie and Parker 1967 | space
+S s.core_flow | Core fluid flow with magnetic field | 1946 | Elsasser 1946 | space
+S s.atmosphere_column | Vertical radiative-convective temperature profile | 1896 | Arrhenius 1896 | space
+S s.rotating_layer | Rotating stratified fluid layer in geostrophic balance | 1856 | Ferrel 1856 | space
+def m.fixed_continents > s.fixed_crust NEW
+def m.continental_drift > s.drifting_continents REPLACE
+bld s.fixed_crust > m.continental_drift
+def m.layered_earth > s.earth_layers NEW
+bld s.elastic_field > m.layered_earth
+def m.plate_tectonics > s.plates REPLACE
+bld s.drifting_continents,s.earth_layers > m.plate_tectonics
+def m.geodynamo > s.core_flow COMPOSE
+bld s.earth_layers,s.mhd_fields > m.geodynamo
+def m.arrhenius_greenhouse > s.atmosphere_column NEW
+bld s.cavity_radiation > m.arrhenius_greenhouse
+bld s.atmosphere_column > m.radiative_convective
+def m.geostrophic > s.rotating_layer NEW
+bld s.ideal_fluid > m.geostrophic
+mot o.continental_fit > m.continental_drift :unsolved
+mot o.seismic_core > m.layered_earth :unsolved
+mot o.continental_fit > m.plate_tectonics :unsolved
+mot o.earth_magnet,o.geomagnetic_reversals > m.geodynamo :unsolved
+mot o.co2_absorption > m.arrhenius_greenhouse :data
+mot o.keeling_curve > m.radiative_convective :data
+mot o.cyclone_rotation > m.geostrophic :unsolved
+acc m.fixed_continents > o.continental_fit ~
+acc m.fixed_continents > o.seafloor_stripes x
+acc m.continental_drift > o.continental_fit +
+acc m.layered_earth > o.seismic_core +
+acc m.layered_earth > o.moho +
+acc m.layered_earth > o.inner_core + @1936
+acc m.plate_tectonics > o.seafloor_stripes + ! @1962
+acc m.plate_tectonics > o.continental_fit +
+acc m.geodynamo > o.earth_magnet +
+acc m.geodynamo > o.geomagnetic_reversals ~ @1995
+acc m.arrhenius_greenhouse > o.warming_trend ~ ! @1896
+acc m.radiative_convective > o.warming_trend + @1981 | Hansen et al. 1981, Science 213, 957
+acc m.radiative_convective > o.co2_absorption +
+acc m.geostrophic > o.cyclone_rotation +
+acc m.geostrophic > o.rossby_waves +
+conf m.continental_drift ~ m.layered_earth @1924 | resolved=m.plate_tectonics@1967 | no mechanism for continents to plough through a rigid crust (Jeffreys 1924, The Earth)
+sup m.plate_tectonics > m.continental_drift @1967 | retire | plates carry continents; seafloor spreading supplies the mechanism
+sup m.plate_tectonics > m.fixed_continents @1967 | retire | magnetic stripes; transform faults
+ext m.radiative_convective > m.arrhenius_greenhouse @1967
+ext m.geodynamo > m.dynamo_theory @1946
+# added 2026-12-06: atmospheric CO2
+bld s.gas_pvt > m.carbon_cycle
+acc m.carbon_cycle > o.keeling_curve + ! @1957 | accumulation of fossil-fuel CO2 anticipated; measurements Keeling 1960, Tellus 12, 200

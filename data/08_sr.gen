@@ -1,0 +1,67 @@
+@BR SR | Special relativity
+O o.michelson_morley | Null result of aether-drift interferometry | 1887 | Michelson and Morley 1887, Am. J. Sci. 34, 333; Michelson 1881, Am. J. Sci. 22, 120 | null
+O o.trouton_noble | Null torque on a charged moving capacitor | 1903 | Trouton and Noble 1903, Phil. Trans. A 202, 165 | null
+O o.kaufmann_bucherer | Velocity dependence of the electron's e/m (Kaufmann 1906; Bucherer 1908) | 1906 | Kaufmann 1906, Ann. Phys. 324, 487; Bucherer 1908, Phys. Z. 9, 755 | phen
+O o.sagnac | Sagnac fringe shift in a rotating interferometer | 1913 | Sagnac 1913, C. R. Acad. Sci. 157, 708 | phen
+O o.thomas_half | Factor 1/2 in the spin-orbit (fine-structure) coupling | 1926 | Thomas 1926, Nature 117, 514 | phen
+O o.kennedy_thorndike | Null result with an unequal-arm interferometer | 1932 | Kennedy and Thorndike 1932, Phys. Rev. 42, 400 | null
+O o.mass_energy_nuclear | Mass-energy balance in nuclear disintegration | 1932 | Cockcroft and Walton 1932, Proc. R. Soc. A 137, 229; Rainville et al. 2005, Nature 438, 1096 | phen
+O o.ives_stilwell | Transverse Doppler shift (time dilation) in canal rays | 1938 | Ives and Stilwell 1938, J. Opt. Soc. Am. 28, 215 | phen
+O o.muon_dilation | Time dilation of cosmic-ray muons | 1941 | Rossi and Hall 1941, Phys. Rev. 59, 223 | phen
+O o.bertozzi | Electron speed approaches c at any energy | 1964 | Bertozzi 1964, Am. J. Phys. 32, 551 | phen
+O o.hafele_keating | Clock differences after circumnavigating flights | 1972 | Hafele and Keating 1972, Science 177, 166; Science 177, 168 | phen
+M m.aether_theory | Stationary luminiferous aether (Fresnel drag) | 1818 | Fresnel 1818, Ann. Chim. Phys. 9, 57 | theory
+M m.abraham_electron | Abraham's rigid spherical electron (electromagnetic mass) | 1903 | Abraham 1903, Ann. Phys. 315, 105 | model
+M m.lorentz_1904 | Lorentz's electron theory with contraction and local time (corresponding states) | 1904 | FitzGerald 1889, Science 13, 390; Lorentz 1904, Proc. R. Neth. Acad. Arts Sci. 6, 809; Poincare 1906, Rend. Circ. Mat. Palermo 21, 129 | theory
+M m.sr | Special relativity | 1905 | Einstein 1905, Ann. Phys. 322, 891; Einstein 1905, Ann. Phys. 323, 639; Minkowski 1909, Phys. Z. 10, 104 | theory
+S s.aether_medium | State of a stationary aether carrying the electromagnetic field | 1818 | Fresnel 1818 | space
+S s.rigid_electron | Rigid charged sphere with electromagnetic momentum | 1903 | Abraham 1903 | space
+S s.corresponding_states | Fields and contracted bodies in the aether frame (local time) | 1904 | Lorentz 1904 | space
+S s.minkowski | Events in Minkowski spacetime (four-vectors, worldlines) | 1905 | Einstein 1905; Minkowski 1909 | space
+def m.aether_theory > s.aether_medium NEW
+bld s.aether_waves > m.aether_theory
+def m.abraham_electron > s.rigid_electron NEW
+bld s.fields_charges > m.abraham_electron
+def m.lorentz_1904 > s.corresponding_states REFINE
+bld s.aether_medium,s.fields_charges > m.lorentz_1904
+def m.sr > s.minkowski REPLACE
+bld s.newton_qv,s.em_field,s.aether_medium > m.sr
+mot o.stellar_aberration > m.aether_theory :data
+mot o.cathode_rays > m.abraham_electron :unsolved
+mot o.michelson_morley,o.trouton_noble > m.lorentz_1904 :anomaly
+mot o.michelson_morley > m.sr :anomaly
+acc m.aether_theory > o.stellar_aberration ~
+acc m.aether_theory > o.fizeau_drag + ! @1818
+acc m.aether_theory > o.michelson_morley x ! @1881 | Michelson 1881 (predicted fringe shift)
+acc m.aether_theory > o.trouton_noble x ! @1901
+acc m.aether_theory > o.sagnac +
+acc m.abraham_electron > o.kaufmann_bucherer + @1906
+acc m.abraham_electron > o.kaufmann_bucherer x @1908
+acc m.lorentz_1904 > o.michelson_morley +
+acc m.lorentz_1904 > o.trouton_noble +
+acc m.lorentz_1904 > o.kaufmann_bucherer x @1906
+acc m.lorentz_1904 > o.kaufmann_bucherer + @1908
+acc m.lorentz_1904 > o.kennedy_thorndike +
+acc m.sr > o.michelson_morley +
+acc m.sr > o.trouton_noble +
+acc m.sr > o.fizeau_drag + @1907 | Laue 1907, Ann. Phys. 328, 989
+acc m.sr > o.stellar_aberration +
+acc m.sr > o.kaufmann_bucherer x @1906
+acc m.sr > o.kaufmann_bucherer + @1908
+acc m.sr > o.sagnac +
+acc m.sr > o.thomas_half +
+acc m.sr > o.kennedy_thorndike + !
+acc m.sr > o.mass_energy_nuclear + ! @1905
+acc m.sr > o.ives_stilwell + ! @1907 | Einstein 1907 proposed canal-ray test
+acc m.sr > o.muon_dilation + ! @1905
+acc m.sr > o.bertozzi + ! @1905
+acc m.sr > o.hafele_keating ~ ! @1905
+acc m.newton_laws > o.bertozzi x
+acc m.newton_laws > o.muon_dilation x
+conf m.maxwell_em ~ m.newton_laws @1865 | resolved=m.sr@1905 | Lorentz versus Galilean invariance (privileged aether frame)
+sup m.sr > m.aether_theory @1905 | retire | no detectable aether frame (null drift experiments)
+sup m.sr > m.abraham_electron @1908 | retire | Bucherer's e/m measurements
+sup m.sr > m.lorentz_1904 @1911 | retire | empirically equivalent; aether frame unobservable (parsimony)
+eqv m.sr = m.lorentz_1904 @1905 | empirical (same predictions for electrodynamics of moving bodies)
+red m.sr > m.newton_laws @1905 | v << c
+ext m.sr > m.maxwell_lorentz @1905

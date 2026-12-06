@@ -1,0 +1,3 @@
+m1,m2,shared,shared_observables,branches
+m.radiation_thermo,m.planck,2,o.stefan_t4;o.wien_displacement,THERMO/QM
+m.fresnel_wave,m.sr,2,o.fizeau_drag;o.stellar_aberration,OPT/SR

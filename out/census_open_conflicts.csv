@@ -1,0 +1,8 @@
+m1,m2,year,note,internal,where
+m.qm,m.qm,1932,measurement problem: unitary evolution versus definite outcomes (still debated),True,10_qm.gen:192
+m.standard_model,m.standard_model,1979,"hierarchy (naturalness) problem of the Higgs mass (Susskind 1979, PRD 20, 2619)",True,13_hep.gen:264
+m.qcd,m.qcd,1976,strong CP problem: theta term allowed but unobserved,True,13_hep.gen:265
+m.gr,m.standard_model,1989,"cosmological constant problem: vacuum energy versus observed Lambda (Weinberg 1989, Rev. Mod. Phys. 61, 1)",False,18_cosmo.gen:145
+m.gr,m.qm,1930,"quantization of gravity: non-renormalizability, problem of time, singularities (Rosenfeld 1930; Bronstein 1936) -- open",False,20_qg.gen:55
+m.hawking_qft,m.qm,1976,"black-hole information paradox: evaporation versus unitarity (Hawking 1976, PRD 14, 2460) -- open",False,20_qg.gen:56
+m.perturbative_qg,m.perturbative_qg,1986,two-loop divergence of pure gravity (Goroff and Sagnotti 1986) -- open,True,20_qg.gen:57

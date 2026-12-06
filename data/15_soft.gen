@@ -1,0 +1,87 @@
+@BR SOFT | Soft matter and biological physics
+O o.rubber_thermoelastic | Rubber elasticity is entropic (Gough-Joule effect) | 1859 | Gough 1805, Mem. Lit. Phil. Soc. Manchester 1, 288 ?; Joule 1859, Phil. Trans. 149, 91 | phen
+O o.liquid_crystals | Liquid-crystalline mesophase (double melting of cholesteryl benzoate) | 1888 | Reinitzer 1888, Monatsh. Chem. 9, 421 | phen
+O o.tmv_nematic | Nematic ordering in concentrated rod-like virus suspensions | 1936 | Bawden, Pirie, Bernal and Fankuchen 1936, Nature 138, 1051 | phen
+O o.glass_transition | Glass transition: super-Arrhenius slowing; Kauzmann entropy crisis | 1948 | Kauzmann 1948, Chem. Rev. 43, 219 | phen
+O o.action_potential | Action-potential generation in the squid giant axon (voltage clamp) | 1952 | Hodgkin and Huxley 1952, J. Physiol. 117, 500 | phen
+O o.dna_xray | X-ray fibre diffraction of DNA (helical pattern) | 1953 | Franklin and Gosling 1953, Nature 171, 740 | phen
+O o.myoglobin_structure | Three-dimensional structure of myoglobin | 1958 | Kendrew et al. 1958, Nature 181, 662 | phen
+O o.anfinsen_refolding | Spontaneous refolding of denatured ribonuclease (native state at the free-energy minimum) | 1973 | Anfinsen 1973, Science 181, 223 | phen
+O o.optical_trapping | Optical trapping of dielectric particles | 1970 | Ashkin 1970, PRL 24, 156; Ashkin et al. 1986, Opt. Lett. 11, 288 | phen
+O o.polymer_scaling | Polymer coil size R ~ N^0.588 in good solvent (neutron scattering) | 1974 | Cotton et al. 1974, Macromolecules 7, 863 | reg
+O o.kinesin_steps | Kinesin moves in 8-nm steps | 1993 | Svoboda, Schmidt, Schnapp and Block 1993, Nature 365, 721 | phen
+M m.entropic_elasticity | Entropic theory of rubber elasticity (Kuhn; James-Guth) | 1936 | Kuhn 1936, Kolloid-Z. 76, 258; James and Guth 1943, J. Chem. Phys. 11, 455 | model
+M m.onsager_rods | Onsager excluded-volume theory of nematic ordering | 1949 | Onsager 1949, Ann. N. Y. Acad. Sci. 51, 627 | model
+M m.flory | Flory theory of polymer swelling (nu = 3/5) | 1949 | Flory 1949, J. Chem. Phys. 17, 303 | model
+M m.hodgkin_huxley | Hodgkin-Huxley ionic-conductance model | 1952 | Hodgkin and Huxley 1952 | model
+M m.watson_crick | DNA double-helix model | 1953 | Watson and Crick 1953, Nature 171, 737 | model
+M m.maier_saupe | Maier-Saupe mean-field theory of nematics | 1958 | Maier and Saupe 1958, Z. Naturforsch. A 13, 564 | model
+M m.random_search_folding | Random conformational search of protein folding (Levinthal paradox) | 1968 | Levinthal 1968, J. Chim. Phys. 65, 44 | model
+M m.de_gennes_polymer | Polymer-magnet analogy (n -> 0 vector model) | 1972 | de Gennes 1972, Phys. Lett. A 38, 339 | theory
+M m.mode_coupling_glass | Mode-coupling theory of the glass transition | 1984 | Bengtzelius, Gotze and Sjolander 1984, J. Phys. C 17, 5915 | model
+M m.energy_landscape | Funnel energy landscape of protein folding | 1987 | Bryngelson and Wolynes 1987, PNAS 84, 7524 | theory
+M m.rfot | Random first-order transition theory of glasses | 1989 | Kirkpatrick, Thirumalai and Wolynes 1989, PRA 40, 1045 | theory
+M m.brownian_ratchet | Brownian-ratchet models of molecular motors | 1993 | Magnasco 1993, PRL 71, 1477; Julicher, Ajdari and Prost 1997, Rev. Mod. Phys. 69, 1269 | model
+S s.polymer_network | Gaussian polymer chains in a cross-linked network | 1936 | Kuhn 1936 | space
+S s.nematic_director | Orientational order (director field; order parameter) | 1949 | Onsager 1949 | space
+S s.swollen_coil | Self-avoiding polymer conformations | 1949 | Flory 1949 | space
+S s.membrane_potential | Membrane potential with gating variables (m, h, n) | 1952 | Hodgkin and Huxley 1952 | space
+S s.dna_helix | Base-paired double-helical DNA | 1953 | Watson and Crick 1953 | space
+S s.folding_conformations | Protein conformations searched at random | 1968 | Levinthal 1968 | space
+S s.glass_correlators | Density correlators with dynamical arrest | 1984 | Bengtzelius et al. 1984 | space
+S s.folding_funnel | Conformational free-energy landscape (funnel) | 1987 | Bryngelson and Wolynes 1987 | space
+S s.glass_landscape | Metastable amorphous configurations on a rugged landscape | 1989 | Kirkpatrick et al. 1989 | space
+S s.motor_states | Motor chemical states on a periodic asymmetric potential | 1993 | Magnasco 1993 | space
+def m.entropic_elasticity > s.polymer_network NEW
+bld s.gibbs_ensemble > m.entropic_elasticity
+def m.onsager_rods > s.nematic_director NEW
+bld s.gibbs_ensemble > m.onsager_rods
+def m.flory > s.swollen_coil REFINE
+bld s.polymer_network > m.flory
+def m.hodgkin_huxley > s.membrane_potential NEW
+bld s.circuit_state > m.hodgkin_huxley
+def m.watson_crick > s.dna_helix NEW
+bld s.nematic_director > m.maier_saupe
+def m.random_search_folding > s.folding_conformations NEW
+bld s.swollen_coil > m.de_gennes_polymer
+def m.mode_coupling_glass > s.glass_correlators NEW
+bld s.gibbs_ensemble > m.mode_coupling_glass
+def m.energy_landscape > s.folding_funnel REPLACE
+bld s.folding_conformations,s.spin_glass_states > m.energy_landscape
+def m.rfot > s.glass_landscape NEW
+bld s.spin_glass_states > m.rfot
+def m.brownian_ratchet > s.motor_states NEW
+bld s.langevin_traj > m.brownian_ratchet
+mot o.rubber_thermoelastic > m.entropic_elasticity :unsolved
+mot o.tmv_nematic > m.onsager_rods :unsolved
+mot o.liquid_crystals > m.maier_saupe :unsolved
+mot o.action_potential > m.hodgkin_huxley :unsolved
+mot o.dna_xray > m.watson_crick :unsolved
+mot o.myoglobin_structure > m.random_search_folding :data
+mot o.anfinsen_refolding > m.energy_landscape :anomaly
+mot o.glass_transition > m.mode_coupling_glass :unsolved
+mot o.glass_transition > m.rfot :unsolved
+mot o.kinesin_steps > m.brownian_ratchet :unsolved
+acc m.entropic_elasticity > o.rubber_thermoelastic +
+acc m.onsager_rods > o.tmv_nematic +
+acc m.maier_saupe > o.liquid_crystals +
+acc m.flory > o.polymer_scaling ~
+acc m.de_gennes_polymer > o.polymer_scaling +
+acc m.hodgkin_huxley > o.action_potential +
+acc m.watson_crick > o.dna_xray +
+acc m.random_search_folding > o.anfinsen_refolding x
+acc m.energy_landscape > o.anfinsen_refolding +
+acc m.mode_coupling_glass > o.glass_transition ~
+acc m.rfot > o.glass_transition ~
+acc m.brownian_ratchet > o.kinesin_steps ~
+acc m.maxwell_em > o.optical_trapping + | radiation-pressure gradient force
+red m.flory > m.entropic_elasticity @1949 | ideal chains (no excluded volume)
+sup m.de_gennes_polymer > m.flory @1972 | restrict | nu = 0.588 rather than 3/5
+red m.de_gennes_polymer > m.flory @1972 | mean-field exponent nu = 1/2 at the upper critical dimension d = 4
+sup m.energy_landscape > m.random_search_folding @1987 | retire | folding times far shorter than random search
+eft m.maier_saupe > m.onsager_rods @1958 | thermotropic mean-field analogue
+ext m.energy_landscape > m.spin_glass_theory @1987
+ext m.rfot > m.spin_glass_theory @1989
+eft m.hodgkin_huxley > m.circuit_theory @1952 | membrane as a nonlinear circuit
+# accounts added 2026-12-06
+acc m.energy_landscape > o.myoglobin_structure ~ @1987 | unique native fold at the bottom of a funnelled landscape (Bryngelson and Wolynes 1987, PNAS 84, 7524)

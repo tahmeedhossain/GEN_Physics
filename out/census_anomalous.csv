@@ -1,0 +1,8 @@
+observable,title,year,branch,failing_live_models,partial_live_models
+o.gauge_couplings,Precision gauge couplings do not unify in the Standard Model,1991,HEP,m.standard_model,m.mssm
+o.high_tc,High-temperature superconductivity in cuprates,1986,CMP,m.bcs,m.rvb_hubbard
+o.dwave,d-wave pairing symmetry of cuprates (phase-sensitive tests),1993,CMP,m.bcs,m.rvb_hubbard
+o.lambda_alpha,Specific-heat exponent of the He-4 lambda point measured in orbit,1996,CMP,m.mean_field,m.rg_wilson
+o.baryon_asymmetry,Matter-antimatter asymmetry of the universe (no antimatter domains),1976,COSMO,m.standard_model,m.sakharov;m.leptogenesis
+o.lithium7_problem,Primordial lithium-7 a factor ~3 below big-bang nucleosynthesis predictions,1982,COSMO,m.hot_big_bang;m.lcdm,
+o.hubble_tension,H0 tension: local distance ladder (~73) versus CMB-inferred LCDM (~67) km/s/Mpc,2016,COSMO,m.lcdm;m.dynamical_de,

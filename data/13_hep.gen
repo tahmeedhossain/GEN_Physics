@@ -1,0 +1,304 @@
+@BR HEP | Particle physics and quantum field theory
+O o.cosmic_rays | Ionizing radiation increasing with altitude (cosmic rays) | 1912 | Hess 1912, Phys. Z. 13, 1084 | phen
+O o.positron | Positron discovered in cosmic-ray cloud chamber | 1932 | Anderson 1932, Science 76, 238; Anderson 1933, Phys. Rev. 43, 491 | phen
+O o.pair_production | Electron-positron pair creation and annihilation | 1933 | Blackett and Occhialini 1933, Proc. R. Soc. A 139, 699 | phen
+O o.muon | Muon (penetrating cosmic-ray particle of ~200 electron masses) | 1937 | Neddermeyer and Anderson 1937, Phys. Rev. 51, 884; Street and Stevenson 1937, Phys. Rev. 52, 1003 | phen
+O o.muon_weak | Negative muons are not absorbed strongly by nuclei | 1947 | Conversi, Pancini and Piccioni 1947, Phys. Rev. 71, 209 | phen
+O o.pion | Charged pion in nuclear emulsions | 1947 | Lattes, Muirhead, Occhialini and Powell 1947, Nature 159, 694 | phen
+O o.strange_particles | V particles produced strongly, decaying weakly (strangeness) | 1947 | Rochester and Butler 1947, Nature 160, 855 | phen
+O o.electron_g2 | Anomalous magnetic moment of the electron | 1947 | Kusch and Foley 1947, Phys. Rev. 72, 1256; Kusch and Foley 1948, Phys. Rev. 74, 250; Fan et al. 2023, PRL 130, 071801 | phen
+O o.pi0_gg | Neutral pion decays to two photons | 1950 | Bjorklund et al. 1950, Phys. Rev. 77, 213; Steinberger 1949, Phys. Rev. 76, 1180 | phen
+O o.hadron_resonances | Proliferation of hadron resonances (Delta(1232) onward) | 1952 | Anderson, Fermi, Long and Nagle 1952, Phys. Rev. 85, 936 | phen
+O o.tau_theta | tau-theta puzzle: equal masses and lifetimes, opposite parities | 1953 | Dalitz 1953, Phil. Mag. 44, 1068 | phen
+O o.antiproton | Antiproton discovered | 1955 | Chamberlain, Segre, Wiegand and Ypsilantis 1955, Phys. Rev. 100, 947 | phen
+O o.reactor_neutrinos | Reactor antineutrinos detected (inverse beta decay) | 1956 | Cowan et al. 1956, Science 124, 103 | phen
+O o.parity_violation | Parity violation in Co-60 beta decay and muon decay | 1957 | Wu et al. 1957, Phys. Rev. 105, 1413; Garwin, Lederman and Weinrich 1957, Phys. Rev. 105, 1415 | phen
+O o.neutrino_helicity | The neutrino is left-handed | 1958 | Goldhaber, Grodzins and Sunyar 1958, Phys. Rev. 109, 1015 | phen
+O o.two_neutrinos | Muon neutrino distinct from electron neutrino | 1962 | Danby et al. 1962, PRL 9, 36 | phen
+O o.omega_minus | Omega-minus baryon discovered | 1964 | Barnes et al. 1964, PRL 12, 204 | phen
+O o.cp_violation_k | CP violation in K_L -> pi+ pi- | 1964 | Christenson, Cronin, Fitch and Turlay 1964, PRL 13, 138 | phen
+O o.no_free_quarks | No free fractionally charged particles found | 1965~ | searches since 1964 (review: Perl et al. 2009, Int. J. Mod. Phys. A 24, 2457 ?) | null
+O o.dis_scaling | Deep-inelastic electron-proton scattering: Bjorken scaling | 1968 | Panofsky 1968, Proc. 14th Int. Conf. High Energy Physics (Vienna), 23 ?; Bloom et al. 1969, PRL 23, 930; Breidenbach et al. 1969, PRL 23, 935 | phen
+O o.kl_mumu | Strong suppression of K_L -> mu+ mu- (no FCNC) | 1971 | Clark et al. 1971, PRL 26, 1667 ? | null
+O o.neutral_currents | Weak neutral currents (Gargamelle) | 1973 | Hasert et al. 1973, Phys. Lett. B 46, 121; Hasert et al. 1973, Phys. Lett. B 46, 138 | phen
+O o.j_psi | J/psi (charmonium) discovered | 1974 | Aubert et al. 1974, PRL 33, 1404; Augustin et al. 1974, PRL 33, 1406 | phen
+O o.r_ratio | e+e- -> hadrons cross-section ratio R ~ N_c times sum of quark charges squared | 1975 | Augustin et al. 1975, PRL 34, 764 ? | reg
+O o.tau_lepton | Tau lepton discovered | 1975 | Perl et al. 1975, PRL 35, 1489 | phen
+O o.upsilon | Upsilon (bottom quark) discovered | 1977 | Herb et al. 1977, PRL 39, 252 | phen
+O o.three_jets | Three-jet events in e+e- annihilation (gluon) | 1979 | TASSO Collaboration 1979, Phys. Lett. B 86, 243 | phen
+O o.w_z_bosons | W and Z bosons discovered | 1983 | UA1 Collaboration 1983, Phys. Lett. B 122, 103; UA2 Collaboration 1983, Phys. Lett. B 122, 476; UA1 Collaboration 1983, Phys. Lett. B 126, 398 | phen
+O o.n_nu_three | Z lineshape: three light neutrino species | 1989 | ALEPH Collaboration 1989, Phys. Lett. B 231, 519 | reg
+O o.gauge_couplings | Precision gauge couplings do not unify in the Standard Model | 1991 | Amaldi, de Boer and Furstenau 1991, Phys. Lett. B 260, 447 | reg
+O o.top_quark | Top quark discovered | 1995 | CDF Collaboration 1995, PRL 74, 2626; D0 Collaboration 1995, PRL 74, 2632 | phen
+O o.b_cp_violation | CP violation in B0 -> J/psi K_S | 2001 | BaBar Collaboration 2001, PRL 87, 091801; Belle Collaboration 2001, PRL 87, 091802 | phen
+O o.tau_neutrino | Tau neutrino directly observed | 2001 | DONUT Collaboration 2001, Phys. Lett. B 504, 218 | phen
+O o.qgp | Strongly coupled quark-gluon plasma (near-perfect fluid) | 2005 | STAR Collaboration 2005, Nucl. Phys. A 757, 102; PHENIX Collaboration 2005, Nucl. Phys. A 757, 184 | phen
+O o.higgs_boson | Higgs boson discovered (m ~ 125 GeV) | 2012 | ATLAS Collaboration 2012, Phys. Lett. B 716, 1; CMS Collaboration 2012, Phys. Lett. B 716, 30 | phen
+O o.pentaquark | Pentaquark states P_c | 2015 | LHCb Collaboration 2015, PRL 115, 072001 | phen
+O o.proton_stability | Proton lifetime above 10^34 years | 1998 | Shiozawa et al. 1998, PRL 81, 3319; Abe et al. 2017, PRD 95, 012004 | null
+O o.neutron_edm_null | Neutron electric dipole moment consistent with zero (bound 1.8 x 10^-26 e cm in 2020) | 1957 | Smith, Purcell and Ramsey 1957, Phys. Rev. 108, 120; Abel et al. 2020, PRL 124, 081803 | null
+O o.homestake_deficit | Solar neutrino deficit (Homestake chlorine) | 1968 | Davis, Harmer and Hoffman 1968, PRL 20, 1205 | phen
+O o.atm_oscillation | Atmospheric neutrino oscillation (Super-Kamiokande) | 1998 | Fukuda et al. 1998, PRL 81, 1562 | phen
+O o.sno_nc | Solar neutrino flavour change: total B-8 flux matches the solar model (SNO) | 2002 | Ahmad et al. 2001, PRL 87, 071301; Ahmad et al. 2002, PRL 89, 011301 | phen
+O o.kamland | Reactor antineutrino disappearance (KamLAND) | 2003 | Eguchi et al. 2003, PRL 90, 021802 | phen
+O o.theta13 | Non-zero theta_13 (Daya Bay) | 2012 | An et al. 2012, PRL 108, 171803 | const
+O o.muon_g2 | Muon anomalous magnetic moment (BNL, Fermilab) | 2006 | Bennett et al. 2006, PRD 73, 072003; Abi et al. 2021, PRL 126, 141801; Aguillard et al. 2023, PRL 131, 161802; Aguillard et al. 2025, PRL 135, 101802; Aliberti et al. 2025, Phys. Rep. 1143, 1 | phen
+O o.proton_radius | Proton charge radius from muonic hydrogen (0.84 fm) versus older electron data (0.88 fm) | 2010 | Pohl et al. 2010, Nature 466, 213; Bezginov et al. 2019, Science 365, 1007; Xiong et al. 2019, Nature 575, 147 | phen
+O o.no_susy_lhc | No superpartners observed at the LHC up to ~TeV masses | 2018~ | ATLAS and CMS searches 2011-2018 (summary in the PDG Review of Particle Physics) ? | null
+O o.dm_direct_null | No WIMP signal in liquid-xenon direct detection | 2023 | LZ Collaboration 2023, PRL 131, 041002 | null
+O o.axion_haloscope_null | No axion dark matter found in microwave-cavity searches (ADMX range) | 2018 | Du et al. 2018, PRL 120, 151301 | null
+O o.monopole_null | No magnetic monopoles found in matter or cosmic-ray searches | 1982~ | Cabrera 1982, PRL 48, 1378 (single unconfirmed candidate) | null
+O o.charge_quantization | Electric charge is quantized (proton and electron charges equal and opposite) | 1913 | Millikan 1913; Bressi et al. 2011, PRA 83, 052101 ? | reg
+M m.dirac_eq | Dirac equation (relativistic electron, spin, g = 2) | 1928 | Dirac 1928, Proc. R. Soc. A 117, 610 | theory
+M m.dirac_hole | Dirac hole theory (antiparticles) | 1931 | Dirac 1930, Proc. R. Soc. A 126, 360; Dirac 1931, Proc. R. Soc. A 133, 60 | theory
+M m.dirac_monopole | Dirac magnetic monopole (explains charge quantization) | 1931 | Dirac 1931, Proc. R. Soc. A 133, 60 | model
+M m.qft_early | Early quantum field theory and QED (Dirac; Jordan-Wigner; Heisenberg-Pauli; Fermi) | 1927 | Dirac 1927, Proc. R. Soc. A 114, 243; Jordan and Wigner 1928, Z. Phys. 47, 631; Heisenberg and Pauli 1929, Z. Phys. 56, 1; Fermi 1932, Rev. Mod. Phys. 4, 87 | theory
+M m.qed | Renormalized quantum electrodynamics (Tomonaga, Schwinger, Feynman, Dyson) | 1948 | Tomonaga 1946, Prog. Theor. Phys. 1, 27; Schwinger 1948, Phys. Rev. 73, 416; Feynman 1949, Phys. Rev. 76, 769; Dyson 1949, Phys. Rev. 75, 486 | theory
+M m.strangeness | Strangeness quantum number (Gell-Mann-Nishijima) | 1953 | Gell-Mann 1953, Phys. Rev. 92, 833; Nakano and Nishijima 1953, Prog. Theor. Phys. 10, 581 | model
+M m.yang_mills | Yang-Mills non-abelian gauge theory | 1954 | Yang and Mills 1954, Phys. Rev. 96, 191 | theory
+M m.lee_yang_pv | Lee-Yang hypothesis of parity non-conservation in weak interactions | 1956 | Lee and Yang 1956, Phys. Rev. 104, 254 | model
+M m.p_conserving_weak | Parity-conserving weak-interaction models (pre-1956 Fermi-type couplings) | 1934 | Fermi 1934, Z. Phys. 88, 161 (parity-conserving form) | model
+M m.v_minus_a | V-A theory of weak interactions | 1958 | Feynman and Gell-Mann 1958, Phys. Rev. 109, 193; Sudarshan and Marshak 1958, Phys. Rev. 109, 1860 | theory
+M m.eightfold_way | SU(3) flavour symmetry (eightfold way) | 1961 | Gell-Mann 1961, Caltech report CTSL-20; Ne'eman 1961, Nucl. Phys. 26, 222 | model
+M m.cabibbo | Cabibbo mixing of weak currents | 1963 | Cabibbo 1963, PRL 10, 531 | model
+M m.quark_model | Quark model (Gell-Mann, Zweig) | 1964 | Gell-Mann 1964, Phys. Lett. 8, 214; Zweig 1964, CERN-TH-401 | model
+M m.colour | Colour quantum number (three colours) | 1964 | Greenberg 1964, PRL 13, 598; Han and Nambu 1965, Phys. Rev. 139, B1006 | model
+M m.higgs_mechanism | Brout-Englert-Higgs mechanism | 1964 | Englert and Brout 1964, PRL 13, 321; Higgs 1964, PRL 13, 508; Guralnik, Hagen and Kibble 1964, PRL 13, 585 | theory
+M m.cp_conserving | CP-conserving weak interactions (two quark generations, real couplings) | 1958 | Feynman and Gell-Mann 1958 (as a CP-invariant theory) | model
+M m.electroweak | Glashow-Weinberg-Salam electroweak theory | 1967 | Glashow 1961, Nucl. Phys. 22, 579; Weinberg 1967, PRL 19, 1264; Salam 1968 (Proc. 8th Nobel Symposium, 367) | theory
+M m.parton_model | Parton model and Bjorken scaling | 1968 | Bjorken 1969, Phys. Rev. 179, 1547; Feynman 1969, PRL 23, 1415 | model
+M m.abj_anomaly | Chiral (Adler-Bell-Jackiw) anomaly | 1969 | Adler 1969, Phys. Rev. 177, 2426; Bell and Jackiw 1969, Nuovo Cimento A 60, 47 | theory
+M m.gim | GIM mechanism (charm quark) | 1970 | Glashow, Iliopoulos and Maiani 1970, PRD 2, 1285 | model
+M m.km | Kobayashi-Maskawa three-generation CP violation | 1973 | Kobayashi and Maskawa 1973, Prog. Theor. Phys. 49, 652 | model
+M m.qcd | Quantum chromodynamics (asymptotically free SU(3) gauge theory) | 1973 | Gross and Wilczek 1973, PRL 30, 1343; Politzer 1973, PRL 30, 1346; Fritzsch, Gell-Mann and Leutwyler 1973, Phys. Lett. B 47, 365 | theory
+M m.lattice_qcd | Lattice gauge theory | 1974 | Wilson 1974, PRD 10, 2445; Creutz 1980, PRD 21, 2308; Durr et al. 2008, Science 322, 1224 | theory
+M m.standard_model | Standard Model SU(3)xSU(2)xU(1) with three generations and a Higgs field | 1973~ | Gross and Wilczek 1973, PRL 30, 1343; Politzer 1973, PRL 30, 1346; Fritzsch, Gell-Mann and Leutwyler 1973, Phys. Lett. B 47, 365; Kobayashi and Maskawa 1973, Prog. Theor. Phys. 49, 652 | theory
+M m.gut_su5 | SU(5) grand unification (Georgi-Glashow) | 1974 | Georgi and Glashow 1974, PRL 32, 438 | theory
+M m.susy | Supersymmetry (Golfand-Likhtman; Wess-Zumino) | 1974 | Golfand and Likhtman 1971, JETP Lett. 13, 323; Wess and Zumino 1974, Nucl. Phys. B 70, 39 | theory
+M m.peccei_quinn | Peccei-Quinn symmetry and the axion | 1977 | Peccei and Quinn 1977, PRL 38, 1440; Weinberg 1978, PRL 40, 223; Wilczek 1978, PRL 40, 279 | model
+M m.wimp | Thermal-relic weakly interacting massive particles | 1977 | Lee and Weinberg 1977, PRL 39, 165; Goodman and Witten 1985, PRD 31, 3059 | model
+M m.chiral_pt | Chiral perturbation theory | 1979 | Weinberg 1979, Physica A 96, 327; Gasser and Leutwyler 1984, Ann. Phys. 158, 142 | eff
+M m.mssm | Minimal supersymmetric Standard Model | 1981 | Dimopoulos and Georgi 1981, Nucl. Phys. B 193, 150 | theory
+M m.nu_oscillation | Neutrino mixing and oscillation (Pontecorvo; Maki-Nakagawa-Sakata; MSW) | 1962 | Pontecorvo 1958, Sov. Phys. JETP 7, 172; Maki, Nakagawa and Sakata 1962, Prog. Theor. Phys. 28, 870; Wolfenstein 1978, PRD 17, 2369 | theory
+S s.dirac_spinor | Four-component Dirac spinor field (with negative-energy solutions) | 1928 | Dirac 1928 | space
+S s.dirac_sea | Filled negative-energy sea with holes | 1931 | Dirac 1930 | space
+S s.fock_space | Fock space of quantized fields (particle creation and annihilation) | 1927 | Dirac 1927; Jordan and Klein 1927, Z. Phys. 45, 751; Fock 1932, Z. Phys. 75, 622 | space
+S s.renormalized_fields | Renormalized interacting fields; asymptotic in/out states (S-matrix) | 1949 | Dyson 1949 | space
+S s.strangeness_states | Hadrons labelled by isospin and strangeness | 1953 | Gell-Mann 1953 | space
+S s.gauge_connections | Non-abelian gauge-field configurations (connections) | 1954 | Yang and Mills 1954 | space
+S s.su3_multiplets | SU(3) flavour octets and decuplets | 1961 | Gell-Mann 1961 | space
+S s.quark_states | Hadrons as quark-antiquark and three-quark states | 1964 | Gell-Mann 1964 | space
+S s.higgs_vacuum | Degenerate vacuum manifold with a broken-phase vacuum | 1964 | Higgs 1964 | space
+S s.ew_fields | SU(2)xU(1) gauge, lepton and Higgs field content (broken phase) | 1967 | Weinberg 1967 | space
+S s.parton_distributions | Parton momentum distributions f(x) | 1969 | Feynman 1969 | space
+S s.colour_singlets | Colour-singlet bound states of quarks and gluons | 1973 | Gross and Wilczek 1973 | space
+S s.lattice_links | Link variables on a spacetime lattice | 1974 | Wilson 1974 | space
+S s.sm_fields | Three generations of chiral fermions, gauge bosons and a Higgs doublet | 1973~ | Kobayashi and Maskawa 1973, Prog. Theor. Phys. 49, 652 | space
+S s.gut_multiplets | SU(5) multiplets (5-bar plus 10) | 1974 | Georgi and Glashow 1974 | space
+S s.supermultiplets | Supermultiplets pairing bosons and fermions | 1974 | Wess and Zumino 1974 | space
+S s.nu_mass_flavour | Neutrino flavour states as superpositions of mass eigenstates | 1962 | Maki, Nakagawa and Sakata 1962 | space
+S s.axion_field | Pseudoscalar axion field relaxing theta | 1977 | Peccei and Quinn 1977 | space
+def m.dirac_eq > s.dirac_spinor NEW
+bld s.spinors,s.minkowski > m.dirac_eq
+def m.dirac_hole > s.dirac_sea RESTRICT
+bld s.dirac_spinor > m.dirac_hole
+bld s.em_field,s.dirac_spinor > m.dirac_monopole
+def m.qft_early > s.fock_space NEW
+bld s.hilbert_space,s.em_field > m.qft_early
+def m.qed > s.renormalized_fields REFINE
+bld s.fock_space,s.dirac_sea > m.qed
+def m.strangeness > s.strangeness_states RELABEL
+bld s.pn_isospin > m.strangeness
+def m.yang_mills > s.gauge_connections NEW
+bld s.em_field,s.pn_isospin > m.yang_mills
+bld s.beta_fock > m.p_conserving_weak
+bld s.beta_fock > m.lee_yang_pv
+bld s.beta_fock > m.v_minus_a
+def m.eightfold_way > s.su3_multiplets EXTEND
+bld s.strangeness_states > m.eightfold_way
+bld s.beta_fock > m.cabibbo
+def m.quark_model > s.quark_states REPLACE
+bld s.su3_multiplets > m.quark_model
+bld s.quark_states > m.colour
+def m.higgs_mechanism > s.higgs_vacuum NEW
+bld s.gauge_connections,s.order_parameter > m.higgs_mechanism
+bld s.beta_fock > m.cp_conserving
+def m.electroweak > s.ew_fields MERGE
+bld s.gauge_connections,s.higgs_vacuum,s.renormalized_fields > m.electroweak
+def m.parton_model > s.parton_distributions NEW
+bld s.quark_states > m.parton_model
+bld s.renormalized_fields > m.abj_anomaly
+bld s.quark_states > m.gim
+bld s.quark_states > m.km
+def m.qcd > s.colour_singlets MERGE
+bld s.gauge_connections,s.quark_states,s.parton_distributions > m.qcd
+def m.lattice_qcd > s.lattice_links RELABEL
+bld s.gauge_connections > m.lattice_qcd
+def m.standard_model > s.sm_fields MERGE
+bld s.ew_fields,s.colour_singlets > m.standard_model
+def m.gut_su5 > s.gut_multiplets MERGE
+bld s.sm_fields > m.gut_su5
+def m.susy > s.supermultiplets EXTEND
+bld s.fock_space > m.susy
+bld s.supermultiplets,s.sm_fields > m.mssm
+def m.peccei_quinn > s.axion_field EXTEND
+bld s.sm_fields > m.peccei_quinn
+bld s.sm_fields > m.wimp
+bld s.colour_singlets > m.chiral_pt
+def m.nu_oscillation > s.nu_mass_flavour EXTEND
+bld s.beta_fock > m.nu_oscillation
+mot o.fine_structure > m.dirac_eq :data
+mot o.lamb_shift,o.electron_g2 > m.qed :anomaly
+mot o.strange_particles > m.strangeness :unsolved
+mot o.tau_theta > m.lee_yang_pv :anomaly
+mot o.parity_violation,o.neutrino_helicity > m.v_minus_a :anomaly
+mot o.hadron_resonances > m.eightfold_way :unsolved
+mot o.hadron_resonances,o.omega_minus > m.quark_model :unsolved
+mot o.omega_minus > m.colour :anomaly
+mot o.dis_scaling > m.parton_model :unsolved
+mot o.pi0_gg > m.abj_anomaly :unsolved
+mot o.cp_violation_k > m.km :anomaly
+mot o.dis_scaling,o.no_free_quarks > m.qcd :unify
+mot o.neutron_edm_null > m.peccei_quinn :anomaly
+mot o.charge_quantization > m.dirac_monopole :unsolved
+mot o.charge_quantization > m.gut_su5 :unsolved
+acc m.dirac_eq > o.fine_structure + @1928
+acc m.dirac_eq > o.thomas_half +
+acc m.dirac_eq > o.stern_gerlach +
+acc m.dirac_eq > o.lamb_shift x
+acc m.dirac_eq > o.electron_g2 x
+acc m.dirac_hole > o.positron + ! @1931
+acc m.dirac_hole > o.pair_production + ! @1931
+acc m.dirac_hole > o.antiproton + ! @1931
+acc m.qft_early > o.pair_production + @1934 | Bethe and Heitler 1934, Proc. R. Soc. A 146, 83
+acc m.qft_early > o.lamb_shift x
+acc m.qed > o.lamb_shift + @1949 | relativistic calculation (Kroll and Lamb 1949, Phys. Rev. 75, 388; French and Weisskopf 1949, Phys. Rev. 75, 1240); non-relativistic estimate Bethe 1947, Phys. Rev. 72, 339
+acc m.qed > o.electron_g2 + @1948
+acc m.qed > o.casimir_force + ! @1948 | Casimir 1948, Proc. K. Ned. Akad. Wet. 51, 793
+acc m.qed > o.positron +
+acc m.qed > o.pair_production +
+acc m.qed > o.muon_g2 ~
+acc m.yukawa > o.pion + ! @1935
+acc m.yukawa > o.muon ~ @1937
+acc m.yukawa > o.muon_weak x @1947
+acc m.strangeness > o.strange_particles +
+acc m.p_conserving_weak > o.tau_theta x @1956
+acc m.p_conserving_weak > o.parity_violation x @1957
+acc m.lee_yang_pv > o.tau_theta +
+acc m.lee_yang_pv > o.parity_violation + ! @1956
+acc m.v_minus_a > o.parity_violation +
+acc m.v_minus_a > o.neutrino_helicity +
+acc m.pauli_neutrino > o.reactor_neutrinos + ! @1930
+acc m.fermi_beta > o.reactor_neutrinos + ! @1934
+acc m.eightfold_way > o.hadron_resonances +
+acc m.eightfold_way > o.omega_minus + ! @1962 | Gell-Mann 1962 (Proc. Int. Conf. High-Energy Physics, CERN)
+acc m.quark_model > o.hadron_resonances +
+acc m.quark_model > o.omega_minus +
+acc m.quark_model > o.no_free_quarks ~
+acc m.colour > o.omega_minus +
+acc m.colour > o.r_ratio + ! @1965
+acc m.abj_anomaly > o.pi0_gg + @1969 | rate requires three colours
+acc m.cp_conserving > o.cp_violation_k x
+acc m.km > o.cp_violation_k +
+acc m.km > o.upsilon + ! @1973
+acc m.km > o.top_quark + ! @1973
+acc m.km > o.b_cp_violation + ! @1981 | Carter and Sanda 1980, PRL 45, 952; Bigi and Sanda 1981, Nucl. Phys. B 193, 85
+acc m.gim > o.kl_mumu +
+acc m.gim > o.j_psi + ! @1970
+acc m.electroweak > o.neutral_currents + ! @1967
+acc m.electroweak > o.w_z_bosons + ! @1967
+acc m.electroweak > o.parity_violation +
+acc m.electroweak > o.n_nu_three +
+acc m.parton_model > o.dis_scaling + ! @1968 | Bjorken scaling predicted before the SLAC data
+acc m.qcd > o.dis_scaling +
+acc m.qcd > o.three_jets + ! @1976 | Ellis, Gaillard and Ross 1976, Nucl. Phys. B 111, 253
+acc m.qcd > o.r_ratio +
+acc m.qcd > o.no_free_quarks ~
+acc m.qcd > o.qgp +
+acc m.qcd > o.pentaquark +
+acc m.qcd > o.hadron_resonances ~
+acc m.lattice_qcd > o.hadron_resonances + @2008
+acc m.lattice_qcd > o.no_free_quarks + @1974 | area law at strong coupling (not a proof in the continuum)
+acc m.lattice_qcd > o.qgp +
+acc m.higgs_mechanism > o.higgs_boson + ! @1964
+acc m.higgs_mechanism > o.w_z_bosons + ! @1967
+acc m.standard_model > o.higgs_boson + ! @1975
+acc m.standard_model > o.top_quark + ! @1975
+acc m.standard_model > o.tau_neutrino + ! @1975
+acc m.standard_model > o.n_nu_three + ! @1975
+acc m.standard_model > o.b_cp_violation +
+acc m.standard_model > o.electron_g2 +
+acc m.standard_model > o.muon_g2 ~ | 2021-2023 tension with the data-driven prediction; lattice HVP agrees (see text)
+acc m.standard_model > o.proton_stability +
+acc m.standard_model > o.neutron_edm_null ~ | requires theta < 10^-10 (strong CP problem)
+acc m.standard_model > o.atm_oscillation x
+acc m.standard_model > o.homestake_deficit x
+acc m.standard_model > o.sno_nc x
+acc m.standard_model > o.kamland x
+acc m.standard_model > o.gauge_couplings x
+acc m.standard_model > o.tau_lepton +
+acc m.qed > o.proton_radius ~ @2010 | muonic and electronic determinations disagreed
+acc m.qed > o.proton_radius + @2019 | new electronic measurements agree with the muonic value
+acc m.nu_oscillation > o.homestake_deficit + ! @1967 | reduced solar-neutrino flux predicted (Pontecorvo 1967, Zh. Eksp. Teor. Fiz. 53, 1717)
+acc m.nu_oscillation > o.atm_oscillation + ! @1962
+acc m.nu_oscillation > o.sno_nc + ! @1985 | Mikheyev and Smirnov 1985, Sov. J. Nucl. Phys. 42, 913
+acc m.nu_oscillation > o.kamland + !
+acc m.nu_oscillation > o.theta13 +
+acc m.gut_su5 > o.charge_quantization +
+acc m.gut_su5 > o.proton_stability x ! @1974
+acc m.gut_su5 > o.gauge_couplings x
+acc m.mssm > o.gauge_couplings ~ ! @1981 | unification near 10^16 GeV predicted (Dimopoulos, Raby and Wilczek 1981, PRD 24, 1681)
+acc m.mssm > o.no_susy_lhc x ! @1981 | natural low-scale spectra disfavoured
+acc m.susy > o.no_susy_lhc ~
+acc m.peccei_quinn > o.neutron_edm_null +
+acc m.peccei_quinn > o.axion_haloscope_null ~ ! @1978
+acc m.wimp > o.dm_direct_null ~ ! @1985
+acc m.dirac_monopole > o.charge_quantization +
+acc m.dirac_monopole > o.monopole_null ~ ! @1931
+acc m.chiral_pt > o.pion +
+acc m.chiral_pt > o.hadron_resonances ~
+conf m.qft_early ~ m.qft_early @1930 | resolved=m.qed@1949 | ultraviolet divergences of perturbative QED
+conf m.v_minus_a ~ m.v_minus_a @1958 | resolved=m.electroweak@1971 | four-fermion theory violates unitarity near 300 GeV and is not renormalizable ('t Hooft 1971, Nucl. Phys. B 35, 167)
+conf m.quark_model ~ m.spin_statistics @1964 | resolved=m.colour@1965 | Delta++ and Omega- need symmetric quark wave functions
+conf m.dirac_eq ~ m.dirac_eq @1928 | resolved=m.dirac_hole@1931 | negative-energy solutions
+conf m.standard_model ~ m.standard_model @1979 | hierarchy (naturalness) problem of the Higgs mass (Susskind 1979, PRD 20, 2619)
+conf m.qcd ~ m.qcd @1976 | strong CP problem: theta term allowed but unobserved
+red m.dirac_eq > m.pauli_spin @1928 | non-relativistic limit
+red m.qed > m.dirac_eq @1949 | single particle, tree level
+red m.qed > m.maxwell_lorentz @1949 | hbar -> 0, coherent states with large photon numbers
+ext m.qed > m.qft_early @1949
+ext m.dirac_hole > m.dirac_eq @1931
+sup m.lee_yang_pv > m.p_conserving_weak @1957 | retire | parity violation
+ext m.v_minus_a > m.lee_yang_pv @1958
+uni m.electroweak > m.qed,m.v_minus_a @1967
+eft m.v_minus_a > m.electroweak @1973 | energies << M_W
+eft m.fermi_beta > m.electroweak @1973 | energies << M_W
+red m.quark_model > m.eightfold_way @1964 | flavour SU(3) multiplets
+sup m.km > m.cp_conserving @1973 | retire | CP violation in kaon decays
+uni m.qcd > m.quark_model,m.colour,m.parton_model @1973
+red m.qcd > m.parton_model @1973 | large momentum transfer (asymptotic freedom)
+eqv m.lattice_qcd = m.qcd @1974 | non-perturbative regularization (continuum limit)
+eft m.chiral_pt > m.qcd @1979 | energies << 4 pi f_pi
+eft m.chiral_eft_nuclear > m.qcd @1990 | nucleon momenta << chiral symmetry-breaking scale
+eft m.yukawa > m.chiral_pt @1979 | one-pion exchange at long range
+uni m.standard_model > m.qcd,m.electroweak,m.km,m.higgs_mechanism @1975
+ext m.nu_oscillation > m.standard_model @1998
+uni m.gut_su5 > m.standard_model @1974
+ret m.gut_su5 @1998 | minimal SU(5) proton lifetime excluded
+ext m.mssm > m.standard_model @1981
+ext m.peccei_quinn > m.qcd @1977
+ext m.electroweak > m.yang_mills @1967
+ext m.qcd > m.yang_mills @1973
+ext m.km > m.cabibbo @1973
+ext m.gim > m.cabibbo @1970
+# accounts added 2026-12-06
+acc m.standard_model > o.two_neutrinos + | separate electron and muon lepton doublets
+acc m.standard_model > o.muon_weak + | the muon is a lepton (no strong interaction)
+acc m.standard_model > o.no_susy_lhc + | no superpartners in the Standard Model
+red m.dirac_eq > m.bohr_sommerfeld @1928 | Sommerfeld fine-structure formula recovered exactly (Darwin 1928, Proc. R. Soc. A 118, 654; Gordon 1928, Z. Phys. 48, 11)
+red m.dirac_eq > m.spin_hypothesis @1928 | non-relativistic limit: Pauli spin with g = 2 and the Thomas term (Dirac 1928)
+# status update 2026-12-06 (final Fermilab result and Theory Initiative 2025; W mass)
+acc m.standard_model > o.muon_g2 + @2025 | Standard Model value with lattice-QCD hadronic vacuum polarization (Aliberti et al. 2025, Phys. Rep. 1143, 1) agrees with the final measurement; e+e- data-driven evaluations remain discrepant
+O o.w_mass | W boson mass: CDF value about 7 sigma above the Standard Model; CMS value consistent with it | 2022 | CDF Collaboration 2022, Science 376, 170; CMS Collaboration 2024, CMS-PAS-SMP-23-002 | const
+acc m.standard_model > o.w_mass ~ @2022 | CDF 80433.5 +- 9.4 MeV versus the SM 80357 +- 6 MeV
+acc m.standard_model > o.w_mass + @2024 | CMS 80360.2 +- 9.9 MeV agrees with the SM; other measurements (LEP, ATLAS, LHCb) agree as well

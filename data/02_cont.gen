@@ -1,0 +1,155 @@
+@BR CONT | Continuum mechanics: fluids, elasticity, acoustics
+O o.buoyancy | Buoyancy: upthrust equals weight of displaced fluid | -250~ | Archimedes c.250 BCE, On Floating Bodies | reg
+O o.string_modes | Mersenne's laws of vibrating strings | 1636 | Mersenne 1636, Harmonie universelle | reg
+O o.barometer | Atmospheric pressure supports ~76 cm of mercury | 1644 | Torricelli 1644 (letter to Ricci, 11 June 1644) | phen
+O o.efflux | Torricelli's law of efflux v = sqrt(2gh) | 1644 | Torricelli 1644, Opera geometrica | reg
+O o.puy_de_dome | Barometric height decreases with altitude | 1648 | Perier and Pascal 1648, Recit de la grande experience de l'equilibre des liqueurs | phen
+O o.pascal_law | Pressure in a fluid at rest is transmitted equally | 1663 | Pascal 1663, Traite de l'equilibre des liqueurs | reg
+O o.hooke_law | Elastic extension proportional to force | 1678 | Hooke 1678, De Potentia Restitutiva | reg
+O o.fluid_drag | Finite drag on bodies moving through fluids | 1687 | Newton 1687, Principia Book II (pendulum and fall experiments) | phen
+O o.jurin | Capillary rise inversely proportional to tube radius | 1718 | Jurin 1718, Phil. Trans. 30, 739 | reg
+O o.sound_speed | Speed of sound in air ~ 330-340 m/s | 1738 | Paris Academie measurements 1738 (Cassini de Thury et al.) ? | const
+O o.chladni | Nodal patterns of vibrating plates | 1787 | Chladni 1787, Entdeckungen uber die Theorie des Klanges | phen
+O o.venturi | Pressure drop in a pipe constriction (Venturi effect) | 1797 | Venturi 1797, Recherches experimentales sur le principe de la communication laterale du mouvement dans les fluides | phen
+O o.poiseuille | Hagen-Poiseuille law of pipe flow (Q proportional to r^4) | 1839 | Hagen 1839, Ann. Phys. 122, 423; Poiseuille 1840, C. R. Acad. Sci. 11, 961 | reg
+O o.doppler_acoustic | Acoustic Doppler shift (moving trumpeters) | 1845 | Buys Ballot 1845, Ann. Phys. 142, 321 | phen
+O o.vortex_shedding | Periodic vortex shedding and aeolian tones behind cylinders | 1878 | Strouhal 1878, Ann. Phys. 241, 216; Benard 1908, C. R. Acad. Sci. 147, 839 | phen
+O o.reynolds_transition | Laminar-turbulent transition in pipes near Re ~ 2000 | 1883 | Reynolds 1883, Phil. Trans. 174, 935 | phen
+O o.shock_waves | Shock waves around supersonic projectiles | 1887 | Mach and Salcher 1887, Sitzungsber. Akad. Wiss. Wien 95, 764 | phen
+O o.wing_lift | Lift on cambered wings | 1889 | Lilienthal 1889, Der Vogelflug als Grundlage der Fliegekunst | phen
+O o.benard_cells | Hexagonal convection cells in thin heated layers | 1900 | Benard 1900, Rev. Gen. Sci. Pures Appl. 11, 1261 | phen
+O o.taylor_vortices | Taylor vortices in rotating Couette flow at a critical Taylor number | 1923 | Taylor 1923, Phil. Trans. A 223, 289 | phen
+O o.rb_onset | Onset of buoyant convection at critical Rayleigh number (~1708) | 1935 | Schmidt and Milverton 1935, Proc. R. Soc. A 152, 586 | phen
+O o.k41_spectrum | Turbulent energy spectrum E(k) ~ k^(-5/3) | 1962 | Grant, Stewart and Moilliet 1962, J. Fluid Mech. 12, 241 | reg
+O o.anomalous_scaling | Anomalous scaling of high-order structure functions (intermittency) | 1984 | Anselmet, Gagne, Hopfinger and Antonia 1984, J. Fluid Mech. 140, 63 | reg
+# models
+M m.horror_vacui | Horror vacui (suction explained by nature's abhorrence of a void) | -350~ | Aristotle c.350 BCE, Physics IV | model
+M m.hydrostatics | Hydrostatics (Stevin; Pascal) | 1586 | Stevin 1586, De Beghinselen des Waterwichts; Pascal 1663 | theory
+M m.air_pressure | Atmospheric-pressure ('sea of air') model | 1644 | Torricelli 1644 (letter to Ricci); Pascal 1648 | model
+M m.newton_sound | Newton's isothermal sound-speed model | 1687 | Newton 1687, Principia Book II Props. 48-50 | model
+M m.bernoulli_hydro | Bernoulli's hydrodynamics (energy balance along flow) | 1738 | D. Bernoulli 1738, Hydrodynamica | theory
+M m.wave_equation | Wave equation for strings and sound | 1747 | d'Alembert 1747, Hist. Acad. R. Sci. Belles Lettres Berlin 3, 214 ? | theory
+M m.euler_ideal | Euler equations of ideal (inviscid) flow | 1757 | Euler 1757, Mem. Acad. Sci. Berlin 11, 274 | theory
+M m.young_laplace | Young-Laplace theory of capillarity | 1805 | Young 1805, Phil. Trans. 95, 65; Laplace 1806, Traite de mecanique celeste, supplement | model
+M m.laplace_sound | Laplace's adiabatic sound speed c = sqrt(gamma p / rho) | 1816 | Laplace 1816, Ann. Chim. Phys. 3, 238 | model
+M m.elasticity | Linear elasticity (Cauchy stress; Navier-Cauchy equations) | 1822 | Cauchy 1823, Bull. Soc. Philomath. 1823, 9 ?; Navier 1827 ? | theory
+M m.doppler_principle | Doppler's frequency-shift principle | 1842 | Doppler 1842, Abh. K. Bohm. Ges. Wiss. 2, 465 | principle
+M m.navier_stokes | Navier-Stokes equations (viscous fluid) | 1845 | Navier 1823, Mem. Acad. Sci. Inst. France 6, 389; Stokes 1845, Trans. Camb. Phil. Soc. 8, 287 | theory
+M m.plate_theory | Kirchhoff plate theory | 1850 | Kirchhoff 1850, J. Reine Angew. Math. 40, 51 | model
+M m.stokes_flow | Creeping (Stokes) flow; Stokes drag 6 pi eta a v | 1851 | Stokes 1851, Trans. Camb. Phil. Soc. 9, 8 | eff
+M m.rankine_hugoniot | Shock jump conditions (Rankine-Hugoniot) | 1870 | Rankine 1870, Phil. Trans. 160, 277; Hugoniot 1887 | model
+M m.linear_stability | Linear hydrodynamic stability (Rayleigh; Orr-Sommerfeld) | 1880 | Rayleigh 1880, Proc. London Math. Soc. 11, 57; Orr 1907; Sommerfeld 1908 | model
+M m.kutta_joukowski | Circulation theory of lift (Kutta-Joukowski) | 1902 | Kutta 1902, Illustr. Aeronaut. Mitt. 6, 133; Joukowski 1906 | model
+M m.prandtl_bl | Boundary-layer theory | 1904 | Prandtl 1904, Verh. III Int. Math.-Kongr. Heidelberg, 484 | eff
+M m.rayleigh_convection | Buoyancy-driven (Rayleigh) convection theory | 1916 | Rayleigh 1916, Phil. Mag. 32, 529 | model
+M m.k41 | Kolmogorov theory of locally isotropic turbulence | 1941 | Kolmogorov 1941, Dokl. Akad. Nauk SSSR 30, 301 | model
+M m.marangoni_convection | Surface-tension-driven (Marangoni) convection theory | 1958 | Pearson 1958, J. Fluid Mech. 4, 489 | model
+M m.intermittency | Intermittency / multifractal turbulence models (K62; She-Leveque) | 1962 | Kolmogorov 1962, J. Fluid Mech. 13, 82; She and Leveque 1994, PRL 72, 336 | model
+# states
+S s.void_tension | Qualitative resistance of the void | -350~ | Aristotle c.350 BCE | space
+S s.fluid_static | Pressure field of a fluid at rest (incl. the air column) | 1586 | Stevin 1586 | space
+S s.bernoulli_flow | Streamline velocities, heights and pressures (energy balance) | 1738 | Bernoulli 1738 | space
+S s.wave_field | Small-amplitude displacement and pressure waves | 1747 | d'Alembert 1747 | space
+S s.ideal_fluid | Velocity, pressure and density fields of an ideal fluid (Eulerian) | 1757 | Euler 1757 | space
+S s.capillary_surface | Liquid interfaces with surface tension and contact angle | 1805 | Young 1805 | space
+S s.elastic_field | Displacement, strain and stress fields of an elastic solid | 1822 | Cauchy 1823 | space
+S s.viscous_fluid | Velocity and pressure fields with viscous stresses | 1845 | Stokes 1845 | space
+S s.boundary_layer | Thin viscous boundary layer matched to an outer ideal flow | 1904 | Prandtl 1904 | space
+S s.turb_ensemble | Statistical ensemble of turbulent velocity fields (structure functions) | 1941 | Kolmogorov 1941 | space
+def m.horror_vacui > s.void_tension NEW
+def m.hydrostatics > s.fluid_static NEW
+bld s.statics_cfg > m.hydrostatics
+bld s.fluid_static > m.air_pressure
+bld s.newton_qv > m.newton_sound
+def m.bernoulli_hydro > s.bernoulli_flow NEW
+bld s.fluid_static,s.newton_qv > m.bernoulli_hydro
+def m.wave_equation > s.wave_field NEW
+bld s.newton_qv > m.wave_equation
+def m.euler_ideal > s.ideal_fluid EXTEND
+bld s.bernoulli_flow > m.euler_ideal
+def m.young_laplace > s.capillary_surface NEW
+bld s.fluid_static > m.young_laplace
+bld s.wave_field > m.laplace_sound
+def m.elasticity > s.elastic_field NEW
+bld s.newton_qv > m.elasticity
+bld s.wave_field > m.doppler_principle
+def m.navier_stokes > s.viscous_fluid EXTEND
+bld s.ideal_fluid > m.navier_stokes
+bld s.elastic_field > m.plate_theory
+bld s.viscous_fluid > m.stokes_flow
+bld s.ideal_fluid > m.rankine_hugoniot
+bld s.viscous_fluid > m.linear_stability
+bld s.ideal_fluid > m.kutta_joukowski
+def m.prandtl_bl > s.boundary_layer SPLIT
+bld s.viscous_fluid > m.prandtl_bl
+bld s.viscous_fluid > m.rayleigh_convection
+def m.k41 > s.turb_ensemble NEW
+bld s.viscous_fluid > m.k41
+bld s.viscous_fluid,s.capillary_surface > m.marangoni_convection
+bld s.turb_ensemble > m.intermittency
+mot o.barometer > m.air_pressure :unsolved
+mot o.buoyancy > m.hydrostatics :data
+mot o.efflux > m.bernoulli_hydro :unsolved
+mot o.string_modes > m.wave_equation :data
+mot o.fluid_drag > m.navier_stokes :anomaly
+mot o.jurin > m.young_laplace :unsolved
+mot o.sound_speed > m.laplace_sound :anomaly
+mot o.hooke_law > m.elasticity :data
+mot o.chladni > m.plate_theory :unsolved
+mot o.fluid_drag > m.prandtl_bl :anomaly
+mot o.benard_cells > m.rayleigh_convection :unsolved
+mot o.reynolds_transition > m.k41 :unsolved
+mot o.benard_cells > m.marangoni_convection :anomaly
+mot o.wing_lift > m.kutta_joukowski :anomaly
+acc m.horror_vacui > o.barometer ~
+acc m.horror_vacui > o.puy_de_dome x
+acc m.air_pressure [s.fluid_static] > o.barometer +
+acc m.air_pressure [s.fluid_static] > o.puy_de_dome + ! @1647 | Pascal's letter to Perier, 15 Nov 1647
+acc m.hydrostatics > o.buoyancy +
+acc m.hydrostatics > o.pascal_law +
+acc m.newton_sound > o.sound_speed x
+acc m.laplace_sound > o.sound_speed +
+acc m.bernoulli_hydro > o.efflux +
+acc m.bernoulli_hydro > o.venturi +
+acc m.euler_ideal > o.efflux +
+acc m.euler_ideal > o.venturi +
+acc m.euler_ideal > o.fluid_drag x @1757 | d'Alembert 1752, Essai d'une nouvelle theorie de la resistance des fluides
+acc m.euler_ideal > o.wing_lift x
+acc m.wave_equation > o.string_modes +
+acc m.young_laplace > o.jurin +
+acc m.elasticity > o.hooke_law +
+acc m.plate_theory > o.chladni +
+acc m.doppler_principle > o.doppler_acoustic + ! @1842
+acc m.navier_stokes > o.poiseuille +
+acc m.navier_stokes > o.fluid_drag ~
+acc m.navier_stokes > o.reynolds_transition ~
+acc m.navier_stokes > o.reynolds_transition + @2011 | Avila et al. 2011, Science 333, 192
+acc m.navier_stokes > o.vortex_shedding ~ @1911 | von Karman 1911, Nachr. Ges. Wiss. Gottingen 1911, 509
+acc m.stokes_flow > o.fluid_drag ~
+acc m.rankine_hugoniot > o.shock_waves + ! @1870
+acc m.linear_stability > o.reynolds_transition x @1908
+acc m.linear_stability > o.taylor_vortices +
+acc m.kutta_joukowski > o.wing_lift + @1906
+acc m.prandtl_bl > o.fluid_drag +
+acc m.rayleigh_convection > o.rb_onset + ! @1916
+acc m.rayleigh_convection > o.benard_cells ~
+acc m.marangoni_convection > o.benard_cells +
+acc m.k41 [s.turb_ensemble] > o.k41_spectrum + ! @1941
+acc m.k41 > o.anomalous_scaling x
+acc m.intermittency > o.k41_spectrum ~
+acc m.intermittency > o.anomalous_scaling + @1994
+sup m.air_pressure > m.horror_vacui @1648 | retire | barometric height falls with altitude
+red m.hydrostatics > m.archimedes_statics @1586 | floating and submerged bodies
+red m.euler_ideal > m.bernoulli_hydro @1757 | steady flow along streamlines
+red m.euler_ideal > m.hydrostatics @1757 | fluid at rest
+eft m.wave_equation > m.euler_ideal @1757 | small-amplitude linearization
+red m.laplace_sound > m.newton_sound @1816 | isothermal limit gamma -> 1
+ext m.navier_stokes > m.euler_ideal @1845
+red m.navier_stokes > m.euler_ideal @1845 | viscosity -> 0 away from boundaries (Re -> infinity)
+eft m.stokes_flow > m.navier_stokes @1851 | Re -> 0
+eft m.prandtl_bl > m.navier_stokes @1904 | Re -> infinity near walls (matched asymptotics)
+eft m.plate_theory > m.elasticity @1850 | thin-plate limit
+ext m.kutta_joukowski > m.euler_ideal @1906
+eft m.k41 > m.navier_stokes @1941 | inertial-range statistics (similarity hypothesis)
+ext m.intermittency > m.k41 @1962
+conf m.k41 ~ m.k41 @1942 | resolved=m.intermittency@1962 | Landau's objection: fluctuating dissipation rate

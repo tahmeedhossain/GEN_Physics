@@ -1,0 +1,912 @@
+@BR ABS | Abstraction tiers: clusters, cross-layer concepts, meta-frameworks
+# =====================================================================
+# Tier 1, observable layer: WITNESSES (functionals with a bound set by a reference model)
+O1 w.fringe_visibility | Fringe visibility (zero for classical particles; incoherent superposition) | 1802 | Young 1802; Michelson 1890 | witness
+O1 w.equipartition_deficit | Deficit from equipartition heat capacities and spectra | 1900 | Planck 1900; Einstein 1907 | witness
+O1 w.half_integer_g | Anomalous g-factors and half-integer magnetic quantum numbers | 1923 | Lande 1923 | witness
+O1 w.subbarrier_transmission | Transmission through classically forbidden barriers | 1928 | Gamow 1928 | witness
+O1 w.lorentz_factor | Time-dilation and mass-energy factor gamma(v) | 1905 | Einstein 1905 | witness
+O1 w.clock_rate_ratio | Fractional clock-rate shift g h / c^2 | 1907 | Einstein 1907 | witness
+O1 w.ppn | Parametrized post-Newtonian parameters (gamma, beta) | 1972 | Nordtvedt 1968, Phys. Rev. 169, 1017; Will and Nordtvedt 1972, ApJ 177, 757 | witness
+O1 w.chsh | CHSH inequality (S <= 2 local; 2 sqrt 2 quantum) | 1969 | Clauser, Horne, Shimony and Holt 1969, PRL 23, 880 | witness
+O1 w.mermin_ghz | Mermin inequality for GHZ correlations | 1990 | Mermin 1990, PRL 65, 1838 | witness
+O1 w.kcbs | KCBS noncontextuality inequality (bound 2; quantum sqrt 5) | 2008 | Klyachko, Can, Binicioglu and Shumovsky 2008, PRL 101, 020403 | witness
+O1 w.peres_mermin | Peres-Mermin square (bound 4; quantum 6) | 1990 | Peres 1990, Phys. Lett. A 151, 107; Mermin 1990, PRL 65, 3373 | witness
+O1 w.spekkens_ineq | Preparation-noncontextuality inequalities (parity-oblivious multiplexing) | 2009 | Spekkens, Buzacott, Keehn, Toner and Pryde 2009, PRL 102, 010401 | witness
+O1 w.steering_ineq | Steering inequalities | 2009 | Cavalcanti, Jones, Wiseman and Reid 2009, PRA 80, 032112 | witness
+O1 w.lgi | Leggett-Garg inequality (K3 <= 1; quantum 1.5) | 1985 | Leggett and Garg 1985, PRL 54, 857 | witness
+O1 w.entanglement_witness | Entanglement witnesses (Tr W rho < 0) | 1996 | Horodecki, Horodecki and Horodecki 1996, Phys. Lett. A 223, 1; Terhal 2000, Phys. Lett. A 271, 319 | witness
+O1 w.ppt | Partial-transpose (Peres) criterion | 1996 | Peres 1996, PRL 77, 1413 | witness
+O1 w.g2_antibunching | Second-order coherence g2(0) < 1 | 1963 | Glauber 1963, Phys. Rev. 130, 2529 | witness
+O1 w.mandel_q | Mandel Q parameter < 0 | 1979 | Mandel 1979, Opt. Lett. 4, 205 | witness
+O1 w.squeezing_variance | Quadrature variance below the vacuum level | 1976 | Yuen 1976, PRA 13, 2226 | witness
+O1 w.wigner_negative_value | Negative values of the Wigner function | 1974 | Hudson 1974, Rep. Math. Phys. 6, 249 | witness
+O1 w.pseudoscalar_correlation | Pseudoscalar correlations (spin . momentum) | 1956 | Lee and Yang 1956, Phys. Rev. 104, 254 | witness
+O1 w.cp_asymmetry | CP asymmetries (epsilon_K; sin 2 beta) | 1964 | Christenson et al. 1964 | witness
+O1 w.le_dependence | Flavour survival probability versus L/E | 1998 | Fukuda et al. 1998 | witness
+O1 w.zero_r_meissner | Zero resistance together with flux expulsion | 1935 | London and London 1935 | witness
+O1 w.quantized_circulation | Circulation quantized in units h/m | 1949 | Onsager 1949 | witness
+O1 w.hall_plateau | Hall conductance plateaus at nu e^2 / h | 1980 | von Klitzing, Dorda and Pepper 1980 | witness
+O1 w.topological_invariant | Topological invariants (Chern number, Z2 index) read from boundary spectra or transport | 1982 | Thouless et al. 1982; Kane and Mele 2005 | witness
+O1 w.critical_exponents | Critical exponents (beta, nu, gamma, alpha) | 1945 | Guggenheim 1945 | witness
+O1 w.anomalous_moment | Anomalous magnetic moment a = (g - 2)/2 | 1947 | Kusch and Foley 1947 | witness
+O1 w.mass_to_light | Dynamical mass to luminous mass ratio | 1933 | Zwicky 1933 | witness
+O1 w.deceleration_q0 | Deceleration parameter q0 | 1998 | Riess et al. 1998 | witness
+O1 w.lyapunov | Largest Lyapunov exponent | 1968 | Oseledets 1968, Trans. Moscow Math. Soc. 19, 197 | witness
+O1 w.jarzynski | Jarzynski equality <exp(-beta W)> = exp(-beta Delta F) | 1997 | Jarzynski 1997, PRL 78, 2690 | witness
+O1 w.magnetization | Spontaneous or induced magnetization (zero in classical equilibrium) | 1911 | Bohr 1911; van Leeuwen 1921 | witness
+O1 w.memory_initial_state | Memory of initial conditions at long times | 2006 | Kinoshita et al. 2006 | witness
+O1 w.real_network_ineq | Network Bell inequality separating real and complex quantum theory | 2021 | Renou et al. 2021, Nature 600, 625 | witness
+O1 w.lf_ineq | Local-friendliness inequalities | 2020 | Bong et al. 2020 | witness
+O1 w.causal_witness | Causal-nonseparability witnesses | 2015 | Araujo et al. 2015, New J. Phys. 17, 102001 | witness
+O1 w.pbr_measurement | Entangled measurement excluding psi-epistemic overlaps | 2012 | Pusey, Barrett and Rudolph 2012 | witness
+nogo m.corpuscular > w.fringe_visibility @1818
+nogo m.newton_laws > w.fringe_visibility @1924
+nogo m.equipartition > w.equipartition_deficit @1900
+nogo m.bohr_sommerfeld > w.half_integer_g @1925
+nogo m.newton_laws > w.subbarrier_transmission @1928
+nogo m.newton_laws > w.lorentz_factor @1905
+nogo m.newton_laws > w.clock_rate_ratio @1907
+nogo m.newton_gravity > w.ppn @1972
+nogo m.lhv > w.chsh @1969
+nogo m.lhv > w.mermin_ghz @1990
+nogo m.nchv > w.kcbs @2008
+nogo m.nchv > w.peres_mermin @1990
+nogo m.spekkens_nc > w.spekkens_ineq @2009
+nogo m.lhs > w.steering_ineq @2009
+nogo m.macrorealism > w.lgi @1985
+nogo m.separable_models > w.entanglement_witness @1996
+nogo m.separable_models > w.ppt @1996
+nogo m.semiclassical_radiation > w.g2_antibunching @1964
+nogo m.semiclassical_radiation > w.mandel_q @1979
+nogo m.semiclassical_radiation > w.squeezing_variance @1976
+nogo m.positive_phase_space > w.wigner_negative_value @1974
+nogo m.p_conserving_weak > w.pseudoscalar_correlation @1956
+nogo m.cp_conserving > w.cp_asymmetry @1964
+nogo m.standard_model > w.le_dependence @1998
+nogo m.sommerfeld > w.zero_r_meissner @1935
+nogo m.navier_stokes > w.quantized_circulation @1949
+nogo m.drude > w.hall_plateau @1980
+nogo m.mean_field > w.topological_invariant @1990 | Wen 1990
+nogo m.mean_field > w.critical_exponents @1945
+nogo m.dirac_eq > w.anomalous_moment @1947
+nogo m.visible_matter_dynamics > w.mass_to_light @1933
+nogo m.eds > w.deceleration_q0 @1998
+nogo m.landau_turbulence > w.lyapunov @1971
+nogo m.classical_thermo > w.jarzynski @1997
+nogo m.gibbs_ensembles > w.magnetization @1911
+nogo m.eth > w.memory_initial_state @2006
+nogo m.real_qm > w.real_network_ineq @2021
+nogo m.local_friendliness > w.lf_ineq @2020
+nogo m.causal_order > w.causal_witness @2015
+nogo m.psi_epistemic > w.pbr_measurement @2012
+mem o.young_interference,o.electron_double_slit,o.c60_interference,o.neutron_interferometry > w.fringe_visibility
+mem o.low_t_specific_heat,o.gas_specific_heats,o.blackbody_spectrum > w.equipartition_deficit
+mem o.lande_g,o.zeeman_anomalous,o.stern_gerlach > w.half_integer_g
+mem o.geiger_nuttall,o.field_emission > w.subbarrier_transmission
+mem o.ives_stilwell,o.muon_dilation,o.bertozzi,o.mass_energy_nuclear > w.lorentz_factor
+mem o.pound_rebka,o.gravity_probe_a,o.optical_clock_height,o.s2_redshift > w.clock_rate_ratio
+mem o.light_deflection,o.shapiro_delay,o.cassini_gamma,o.llr_nordtvedt,o.mercury_perihelion > w.ppn
+mem o.bell_freedman_clauser,o.bell_aspect,o.bell_weihs,o.bell_hensen,o.bell_giustina,o.bell_shalm,o.bell_rosenfeld,o.bell_bigbell,o.bell_storz,o.tsirelson_approach > w.chsh
+mem o.ghz_pan > w.mermin_ghz
+mem o.ctx_lapkiewicz > w.kcbs
+mem o.ctx_kirchmair,o.ctx_amselem,o.ctx_bartosik,o.ctx_leupold > w.peres_mermin
+mem o.ctx_mazurek > w.spekkens_ineq
+mem o.steer_saunders,o.steer_wittmann,o.steer_handchen > w.steering_ineq
+mem o.lgi_palacios > w.lgi
+mem o.ew_bourennane,o.top_entanglement > w.entanglement_witness
+mem o.antibunching,o.single_photon_gra > w.g2_antibunching
+mem o.sub_poissonian > w.mandel_q
+mem o.squeezed_light > w.squeezing_variance
+mem o.wneg_leibfried,o.wneg_lvovsky,o.wneg_cat > w.wigner_negative_value
+mem o.parity_violation > w.pseudoscalar_correlation
+mem o.cp_violation_k,o.b_cp_violation > w.cp_asymmetry
+mem o.atm_oscillation,o.kamland > w.le_dependence
+mem o.superconductivity,o.meissner > w.zero_r_meissner
+mem o.quantized_vortices > w.quantized_circulation
+mem o.iqhe,o.fqhe,o.qahe,o.graphene_qhe > w.hall_plateau
+mem o.qshe,o.ti_arpes > w.topological_invariant
+mem o.critical_exponent_fluid,o.critical_exponent_magnet,o.lambda_alpha,o.ising2d_exp > w.critical_exponents
+mem o.electron_g2,o.muon_g2 > w.anomalous_moment
+mem o.coma_dispersion,o.flat_rotation > w.mass_to_light
+mem o.sn_acceleration > w.deceleration_q0
+mem o.lorenz_sensitivity > w.lyapunov
+mem o.jarzynski_exp,o.crooks_exp > w.jarzynski
+mem o.curie_law,o.afm_neutrons > w.magnetization
+mem o.newton_cradle,o.mbl_exp > w.memory_initial_state
+mem o.real_qm_test > w.real_network_ineq
+mem o.lf_test > w.lf_ineq
+mem o.causal_witness > w.causal_witness
+mem o.pbr_test > w.pbr_measurement
+# =====================================================================
+# Tier 1, observable layer: EFFECTS (data that a reference model cannot produce; three legs: no-go, test, members)
+O1 e.wave_optics | Interference and diffraction of light | 1802 | Young 1802; Fresnel 1818 | effect
+O1 e.quantization | Energy quantization (beyond equipartition and classical electrodynamics) | 1900 | Planck 1900; Einstein 1905; Einstein 1907; Bohr 1913 | effect
+O1 e.quantum_magnetism | Magnetism as a quantum effect | 1911 | Bohr 1911; van Leeuwen 1921 | effect
+O1 e.spin_two_valuedness | Two-valued (spin) splittings | 1925 | Uhlenbeck and Goudsmit 1925; Pauli 1927 | effect
+O1 e.matter_waves | Matter-wave interference | 1924 | de Broglie 1924 | effect
+O1 e.tunneling | Quantum tunnelling | 1928 | Gamow 1928; Gurney and Condon 1928 | effect
+O1 e.relativistic_kinematics | Relativistic kinematic effects | 1905 | Einstein 1905 | effect
+O1 e.gravitational_redshift | Gravitational time dilation and redshift | 1907 | Einstein 1907 | effect
+O1 e.post_newtonian | Post-Newtonian gravitational effects | 1915 | Einstein 1915 | effect
+O1 e.dark_matter_gravity | Gravitational evidence for unseen mass | 1933 | Zwicky 1933 | effect
+O1 e.superconductivity | Superconducting response (zero resistance, flux expulsion, flux quanta, Josephson) | 1935 | London and London 1935 | effect
+O1 e.superfluidity | Superfluidity and macroscopic phase coherence of neutral quantum fluids | 1938 | Kapitza 1938; London 1938, Nature 141, 643 | effect
+O1 e.non_mean_field | Non-mean-field critical behaviour | 1945 | Guggenheim 1945 | effect
+O1 e.radiative_corrections | QED radiative corrections | 1947 | Lamb and Retherford 1947; Kusch and Foley 1947 | effect
+O1 e.parity_violation | Parity violation | 1956 | Lee and Yang 1956 | effect
+O1 e.nonclassical_light | Nonclassical light (beyond classical stochastic fields) | 1963 | Glauber 1963; Sudarshan 1963 | effect
+O1 e.chaos | Deterministic chaos | 1963 | Lorenz 1963 | effect
+O1 e.bell_nonlocality | Bell nonlocality | 1964 | Bell 1964, Physics 1, 195 | effect
+O1 e.cp_violation | CP violation | 1964 | Christenson et al. 1964 | effect
+O1 e.contextuality | Kochen-Specker contextuality | 1967 | Kochen and Specker 1967, J. Math. Mech. 17, 59 | effect
+O1 e.wigner_negativity | Wigner negativity | 1974 | Hudson 1974 | effect
+O1 e.quantum_hall | Quantized Hall conductance | 1980 | von Klitzing et al. 1980 | effect
+O1 e.macrorealism_violation | Violation of macrorealism | 1985 | Leggett and Garg 1985 | effect
+O1 e.entanglement_detected | Detected entanglement | 1989 | Werner 1989; Horodecki et al. 1996 | effect
+O1 e.fluctuation_relations | Second-law-violating fluctuations obeying fluctuation theorems | 1993 | Evans, Cohen and Morriss 1993 | effect
+O1 e.neutrino_flavour | Neutrino flavour change | 1998 | Fukuda et al. 1998 | effect
+O1 e.cosmic_acceleration | Accelerating cosmic expansion | 1998 | Riess et al. 1998; Perlmutter et al. 1999 | effect
+O1 e.generalized_contextuality | Preparation and measurement contextuality | 2005 | Spekkens 2005 | effect
+O1 e.topological_boundary | Protected boundary states of topological phases | 2005 | Kane and Mele 2005 | effect
+O1 e.nonthermalization | Absence of thermalization in isolated quantum systems | 2006 | Kinoshita et al. 2006 | effect
+O1 e.steering | EPR steering | 2007 | Wiseman, Jones and Doherty 2007 | effect
+O1 e.psi_ontic_evidence | Evidence against psi-epistemic models | 2012 | Pusey, Barrett and Rudolph 2012 | effect
+O1 e.causal_nonseparability | Indefinite causal order | 2015 | Araujo et al. 2015 | effect
+O1 e.lf_violation | Violation of local friendliness | 2020 | Bong et al. 2020 | effect
+O1 e.complex_amplitudes | Necessity of complex amplitudes in composite quantum systems | 2021 | Renou et al. 2021 | effect
+nogo m.corpuscular > e.wave_optics @1818
+test w.fringe_visibility > e.wave_optics
+mem o.young_interference,o.diffraction_grimaldi,o.newton_rings,o.arago_spot > e.wave_optics
+nogo m.equipartition > e.quantization @1900
+nogo m.maxwell_lorentz > e.quantization @1905
+test w.equipartition_deficit > e.quantization
+mem o.blackbody_spectrum,o.photoelectric_lenard,o.low_t_specific_heat,o.gas_specific_heats,o.franck_hertz,o.balmer,o.atom_stability > e.quantization
+nogo m.gibbs_ensembles > e.quantum_magnetism @1911
+crit m.bohr_van_leeuwen > e.quantum_magnetism
+test w.magnetization > e.quantum_magnetism
+mem o.curie_law,o.metal_paramagnetism,o.afm_neutrons,o.dhva > e.quantum_magnetism
+nogo m.bohr_sommerfeld > e.spin_two_valuedness @1925
+test w.half_integer_g > e.spin_two_valuedness
+mem o.zeeman_anomalous,o.stern_gerlach,o.lande_g,o.fine_structure,o.thomas_half > e.spin_two_valuedness
+nogo m.newton_laws > e.matter_waves @1924
+test w.fringe_visibility > e.matter_waves
+mem o.davisson_germer,o.electron_double_slit,o.neutron_interferometry,o.c60_interference,o.shull_slit > e.matter_waves
+nogo m.newton_laws > e.tunneling @1928
+test w.subbarrier_transmission > e.tunneling
+mem o.geiger_nuttall,o.field_emission,o.josephson_effect > e.tunneling
+nogo m.newton_laws > e.relativistic_kinematics @1905
+nogo m.aether_theory > e.relativistic_kinematics @1905
+test w.lorentz_factor > e.relativistic_kinematics
+mem o.michelson_morley,o.trouton_noble,o.kennedy_thorndike,o.ives_stilwell,o.muon_dilation,o.bertozzi,o.mass_energy_nuclear,o.kaufmann_bucherer > e.relativistic_kinematics
+nogo m.newton_laws > e.gravitational_redshift @1907
+test w.clock_rate_ratio > e.gravitational_redshift
+mem o.pound_rebka,o.gravity_probe_a,o.optical_clock_height,o.s2_redshift,o.hafele_keating > e.gravitational_redshift
+nogo m.newton_gravity > e.post_newtonian @1915
+test w.ppn > e.post_newtonian
+mem o.mercury_perihelion,o.light_deflection,o.shapiro_delay,o.binary_pulsar,o.gw150914,o.gw170817,o.gp_b,o.eht_m87,o.cassini_gamma,o.lensed_quasar > e.post_newtonian
+nogo m.visible_matter_dynamics > e.dark_matter_gravity @1933
+test w.mass_to_light > e.dark_matter_gravity
+mem o.coma_dispersion,o.flat_rotation,o.bullet_cluster,o.cosmic_web > e.dark_matter_gravity
+cut o.cmb_peaks > e.dark_matter_gravity
+nogo m.sommerfeld > e.superconductivity @1935
+test w.zero_r_meissner > e.superconductivity
+mem o.superconductivity,o.meissner,o.flux_quantization,o.josephson_effect,o.sc_gap,o.isotope_effect,o.high_tc,o.h3s,o.iron_pnictide,o.vortex_lattice > e.superconductivity
+nogo m.navier_stokes > e.superfluidity @1938
+test w.quantized_circulation > e.superfluidity
+mem o.superfluid_he4,o.second_sound,o.quantized_vortices,o.he3_superfluid,o.bec_gas,o.fermi_condensate,o.bkt_jump > e.superfluidity
+nogo m.mean_field > e.non_mean_field @1945
+nogo m.van_der_waals > e.non_mean_field @1945
+test w.critical_exponents > e.non_mean_field
+mem o.critical_exponent_fluid,o.critical_exponent_magnet,o.ising2d_exp,o.lambda_alpha,o.polymer_scaling > e.non_mean_field
+nogo m.dirac_eq > e.radiative_corrections @1947
+test w.anomalous_moment > e.radiative_corrections
+mem o.lamb_shift,o.electron_g2,o.muon_g2,o.casimir_force > e.radiative_corrections
+nogo m.p_conserving_weak > e.parity_violation @1956
+test w.pseudoscalar_correlation > e.parity_violation
+mem o.parity_violation,o.tau_theta,o.neutrino_helicity > e.parity_violation
+nogo m.semiclassical_radiation > e.nonclassical_light @1964
+test w.g2_antibunching,w.mandel_q,w.squeezing_variance > e.nonclassical_light
+mem o.antibunching,o.sub_poissonian,o.squeezed_light,o.single_photon_gra,o.hom_dip > e.nonclassical_light
+nogo m.landau_turbulence > e.chaos @1971
+test w.lyapunov > e.chaos
+mem o.lorenz_sensitivity,o.henon_heiles,o.gollub_swinney,o.logistic_chaos,o.period_doubling_exp,o.feigenbaum_delta > e.chaos
+nogo m.lhv > e.bell_nonlocality @1964 | Bell 1964
+test w.chsh,w.mermin_ghz > e.bell_nonlocality
+mem o.bell_freedman_clauser,o.bell_aspect,o.bell_weihs,o.ghz_pan,o.bell_hensen,o.bell_giustina,o.bell_shalm,o.bell_rosenfeld,o.bell_bigbell,o.bell_storz > e.bell_nonlocality
+nogo m.cp_conserving > e.cp_violation @1964
+test w.cp_asymmetry > e.cp_violation
+mem o.cp_violation_k,o.b_cp_violation > e.cp_violation
+nogo m.nchv > e.contextuality @1967 | Kochen and Specker 1967
+test w.kcbs,w.peres_mermin > e.contextuality
+mem o.ctx_hasegawa,o.ctx_kirchmair,o.ctx_amselem,o.ctx_bartosik,o.ctx_lapkiewicz,o.ctx_leupold > e.contextuality
+nogo m.positive_phase_space > e.wigner_negativity @1974
+test w.wigner_negative_value > e.wigner_negativity
+mem o.wneg_leibfried,o.wneg_lvovsky,o.wneg_cat > e.wigner_negativity
+nogo m.drude > e.quantum_hall @1980
+test w.hall_plateau > e.quantum_hall
+mem o.iqhe,o.fqhe,o.qahe,o.graphene_qhe,o.qhe_universality > e.quantum_hall
+nogo m.macrorealism > e.macrorealism_violation @1985
+test w.lgi > e.macrorealism_violation
+mem o.lgi_palacios > e.macrorealism_violation
+nogo m.separable_models > e.entanglement_detected @1989
+test w.entanglement_witness,w.ppt > e.entanglement_detected
+mem o.ew_bourennane,o.top_entanglement > e.entanglement_detected
+nogo m.classical_thermo > e.fluctuation_relations @1993
+test w.jarzynski > e.fluctuation_relations
+mem o.entropy_consuming_traj,o.jarzynski_exp,o.crooks_exp,o.szilard_exp,o.landauer_exp > e.fluctuation_relations
+nogo m.standard_model > e.neutrino_flavour @1998
+test w.le_dependence > e.neutrino_flavour
+mem o.homestake_deficit,o.atm_oscillation,o.sno_nc,o.kamland,o.theta13 > e.neutrino_flavour
+nogo m.eds > e.cosmic_acceleration @1998
+test w.deceleration_q0 > e.cosmic_acceleration
+mem o.sn_acceleration > e.cosmic_acceleration
+cut o.bao,o.cmb_peaks > e.cosmic_acceleration
+nogo m.spekkens_nc > e.generalized_contextuality @2005
+test w.spekkens_ineq > e.generalized_contextuality
+mem o.ctx_mazurek > e.generalized_contextuality
+nogo m.mean_field > e.topological_boundary @2005
+test w.topological_invariant > e.topological_boundary
+mem o.qshe,o.ti_arpes,o.weyl_arcs,o.fractional_charge > e.topological_boundary
+cut o.majorana_zbp > e.topological_boundary
+nogo m.eth > e.nonthermalization @2006
+test w.memory_initial_state > e.nonthermalization
+mem o.newton_cradle,o.mbl_exp,o.time_crystal_exp > e.nonthermalization
+nogo m.lhs > e.steering @2007
+test w.steering_ineq > e.steering
+mem o.steer_saunders,o.steer_wittmann,o.steer_handchen > e.steering
+nogo m.psi_epistemic > e.psi_ontic_evidence @2012
+test w.pbr_measurement > e.psi_ontic_evidence
+mem o.pbr_test > e.psi_ontic_evidence
+nogo m.causal_order > e.causal_nonseparability @2015
+test w.causal_witness > e.causal_nonseparability
+mem o.causal_witness > e.causal_nonseparability
+nogo m.local_friendliness > e.lf_violation @2020
+test w.lf_ineq > e.lf_violation
+mem o.lf_test > e.lf_violation
+nogo m.real_qm > e.complex_amplitudes @2021
+test w.real_network_ineq > e.complex_amplitudes
+mem o.real_qm_test > e.complex_amplitudes
+sub e.bell_nonlocality < e.entanglement_detected @1989 | Werner 1989 (separable states obey all Bell inequalities)
+sub e.steering < e.entanglement_detected @2007 | Wiseman, Jones and Doherty 2007
+sub e.bell_nonlocality < e.contextuality @2011 | Abramsky and Brandenburger 2011, New J. Phys. 13, 113036
+sub e.quantum_hall < e.topological_boundary @2005 | chiral edge states (Halperin 1982, PRB 25, 2185)
+# =====================================================================
+# Tier 1, observable layer: QUANTIFIERS (monotones of resource theories)
+O1 q.ent_entropy | Entanglement entropy of pure states | 1996 | Bennett, Bernstein, Popescu and Schumacher 1996, PRA 53, 2046 | quantifier
+O1 q.ent_formation | Entanglement of formation | 1996 | Bennett, DiVincenzo, Smolin and Wootters 1996, PRA 54, 3824 | quantifier
+O1 q.distillable_ent | Distillable entanglement | 1996 | Bennett, DiVincenzo, Smolin and Wootters 1996 | quantifier
+O1 q.rel_ent_entanglement | Relative entropy of entanglement | 1997 | Vedral, Plenio, Rippin and Knight 1997, PRL 78, 2275 | quantifier
+O1 q.negativity | Negativity and logarithmic negativity | 2002 | Vidal and Werner 2002, PRA 65, 032314 | quantifier
+O1 q.squashed | Squashed entanglement | 2004 | Christandl and Winter 2004, J. Math. Phys. 45, 829 | quantifier
+O1 q.l1_coherence | l1-norm of coherence | 2014 | Baumgratz, Cramer and Plenio 2014, PRL 113, 140401 | quantifier
+O1 q.rel_ent_coherence | Relative entropy of coherence | 2014 | Baumgratz, Cramer and Plenio 2014 | quantifier
+O1 q.noneq_free_energy | Non-equilibrium free energies (Renyi divergences to the Gibbs state) | 2015 | Brandao et al. 2013, PRL 111, 250404; Brandao et al. 2015, PNAS 112, 3275 | quantifier
+O1 q.purity_monotones | Purity monotones (majorization; Renyi entropies) | 2015 | Gour et al. 2015, Phys. Rep. 583, 1 | quantifier
+O1 q.holevo_asymmetry | Holevo asymmetry measure | 2008 | Vaccaro, Anselmi, Wiseman and Jacobs 2008, PRA 77, 032114; Gour, Marvian and Spekkens 2009, PRA 80, 012307 | quantifier
+O1 q.wigner_yanase | Wigner-Yanase skew information as asymmetry monotone | 2014 | Wigner and Yanase 1963, PNAS 49, 910; Marvian and Spekkens 2014, Nat. Commun. 5, 3821 | quantifier
+O1 q.mana | Mana (Wigner negativity of qudit stabilizer theory) | 2014 | Veitch, Mousavian, Gottesman and Emerson 2014, New J. Phys. 16, 013009 | quantifier
+O1 q.robustness_magic | Robustness of magic | 2017 | Howard and Campbell 2017, PRL 118, 090501 | quantifier
+O1 q.nonlocal_fraction | Nonlocal fraction | 1992 | Elitzur, Popescu and Rohrlich 1992, Phys. Lett. A 162, 25 | quantifier
+O1 q.steerable_weight | Steerable weight | 2014 | Skrzypczyk, Navascues and Cavalcanti 2014, PRL 112, 180404 | quantifier
+O1 q.steering_robustness | Steering robustness | 2015 | Piani and Watrous 2015, PRL 114, 060404 | quantifier
+O1 q.contextual_fraction | Contextual fraction | 2017 | Abramsky, Barbosa and Mansfield 2017, PRL 119, 050504 | quantifier
+O1 q.rel_ent_contextuality | Relative entropy of contextuality | 2014 | Grudka et al. 2014, PRL 112, 120401 | quantifier
+O1 q.robustness_imaginarity | Robustness of imaginarity | 2021 | Wu et al. 2021, PRL 126, 090401 | quantifier
+O1 q.wigner_log_negativity | Wigner logarithmic negativity (continuous variables) | 2018 | Albarelli, Genoni, Paris and Ferraro 2018, PRA 98, 052350; Takagi and Zhuang 2018, PRA 97, 062337 | quantifier
+O1 q.incompatibility_robustness | Incompatibility robustness | 2015 | Uola, Budroni, Guhne and Pellonpaa 2015, PRL 115, 230402 | quantifier
+O1 q.cv_nonclassicality | Continuous-variable nonclassicality monotones | 2018 | Yadin et al. 2018, PRX 8, 041038 | quantifier
+# =====================================================================
+# Tier 1, observable layer: other classes (conserved quantities, exponent sets, measurement classes)
+O1 k.energy_conservation | Observations of energy conservation | 1847 | Helmholtz 1847; Joule 1850 | class
+O1 k.momentum_conservation | Observations of momentum conservation | 1668 | Wallis 1668; Huygens 1669 | class
+O1 k.angular_momentum_conservation | Observations of angular-momentum conservation | 1609 | Kepler 1609 (equal areas) | class
+O1 k.charge_conservation | Observations of charge conservation and quantization | 1747 | Franklin 1751; Faraday 1834 | class
+O1 k.baryon_conservation | Observations of baryon-number conservation | 1998 | Shiozawa et al. 1998 | class
+O1 k.ising3d_exponents | 3D Ising critical exponents (beta ~ 0.326, nu ~ 0.630) | 1945 | Guggenheim 1945; Kos et al. 2016 | class
+O1 k.xy3d_exponents | 3D XY critical exponents (alpha ~ -0.01) | 1996 | Lipa et al. 1996 | class
+O1 k.bkt_universal_jump | Universal superfluid-density jump 2/pi | 1977 | Nelson and Kosterlitz 1977, PRL 39, 1201 | class
+O1 k.polymer_exponent | Self-avoiding-walk exponent nu ~ 0.588 | 1974 | Cotton et al. 1974 | class
+O1 k.feigenbaum_constants | Feigenbaum constants delta and alpha | 1978 | Feigenbaum 1978 | class
+O1 k.order_parameters | Measured order parameters (magnetization, Bragg peaks, sublattice order, condensate fraction) | 1937 | Landau 1937 | class
+O1 k.quantized_transport | Exactly quantized transport constants (2e/h, h/e^2, h/2e) | 1983 | Josephson 1962; von Klitzing et al. 1980 | class
+O1 k.jointly_measurable | Jointly measurable sets of measurements | 1986 | Busch 1986, PRD 33, 2253 | class
+O1 k.incompatible | Incompatible sets of measurements | 1986 | Busch 1986 | class
+crit m.energy_conservation > k.energy_conservation
+mem o.joule_equivalent,o.vis_viva,o.mass_energy_nuclear,o.beta_continuous,o.bothe_geiger > k.energy_conservation
+crit m.newton_laws > k.momentum_conservation
+mem o.momentum_collisions,o.compton,o.bothe_geiger > k.momentum_conservation
+crit m.newton_gravity > k.angular_momentum_conservation
+mem o.kepler_12 > k.angular_momentum_conservation
+crit m.maxwell_em > k.charge_conservation
+mem o.charge_conservation,o.charge_quantization,o.electrolysis_laws > k.charge_conservation
+crit m.standard_model > k.baryon_conservation
+mem o.proton_stability > k.baryon_conservation
+crit m.rg_wilson > k.ising3d_exponents
+mem o.critical_exponent_fluid,o.critical_exponent_magnet > k.ising3d_exponents
+crit m.rg_wilson > k.xy3d_exponents
+mem o.lambda_alpha > k.xy3d_exponents
+crit m.bkt > k.bkt_universal_jump
+mem o.bkt_jump > k.bkt_universal_jump
+crit m.de_gennes_polymer > k.polymer_exponent
+mem o.polymer_scaling > k.polymer_exponent
+crit m.feigenbaum_rg > k.feigenbaum_constants
+mem o.feigenbaum_delta,o.period_doubling_exp > k.feigenbaum_constants
+crit m.mean_field > k.order_parameters
+mem o.curie_law,o.xray_diffraction,o.afm_neutrons,o.liquid_crystals,o.superfluid_he4 > k.order_parameters
+crit m.tknn > k.quantized_transport
+crit m.josephson_theory > k.quantized_transport
+mem o.josephson_universality,o.qhe_universality,o.flux_quantization,o.h_consistency > k.quantized_transport
+crit m.classical_probability > k.jointly_measurable
+mem o.unsharp_xz > k.jointly_measurable
+crit m.qm > k.incompatible
+mem o.pauli_xz > k.incompatible
+comp k.jointly_measurable ~ k.incompatible
+# =====================================================================
+# Tier 1, state layer: STATE CLASSES (criterion from a model, test from an observable functional, members)
+S1 c.separable | Separable states | 1989 | Werner 1989 | class
+S1 c.entangled | Entangled states | 1935 | Schrodinger 1935, Proc. Camb. Phil. Soc. 31, 555; Werner 1989 | class
+S1 c.steerable | Steerable states | 2007 | Wiseman, Jones and Doherty 2007 | class
+S1 c.bell_nonlocal | Bell-nonlocal states | 1964 | Bell 1964 | class
+S1 c.ppt | States with positive partial transpose | 1996 | Peres 1996 | class
+S1 c.incoherent | Incoherent states (diagonal in a fixed basis) | 2014 | Baumgratz, Cramer and Plenio 2014 | class
+S1 c.coherent | Coherent superpositions (basis-dependent resource) | 2014 | Baumgratz, Cramer and Plenio 2014 | class
+S1 c.gibbs | Gibbs (thermal) states | 1902 | Gibbs 1902; von Neumann 1927 | class
+S1 c.athermal | Athermal states | 2013 | Brandao et al. 2013 | class
+S1 c.purity_free | Maximally mixed state (free state of purity) | 2003 | Horodecki, Horodecki and Oppenheim 2003 | class
+S1 c.nonuniform | Non-uniform (impure-resource) states | 2003 | Horodecki, Horodecki and Oppenheim 2003 | class
+S1 c.symmetric | Group-symmetric states | 2008 | Gour and Spekkens 2008 | class
+S1 c.asymmetric | Asymmetric (reference-frame) states | 2008 | Gour and Spekkens 2008 | class
+S1 c.real_states | Real density matrices | 2018 | Hickey and Gour 2018 | class
+S1 c.imaginary | States with imaginary coherence | 2018 | Hickey and Gour 2018 | class
+S1 c.stabilizer | Stabilizer states and their mixtures | 1997 | Gottesman 1997 (PhD thesis, Caltech) | class
+S1 c.magic | Non-stabilizer (magic) states | 2005 | Bravyi and Kitaev 2005 | class
+S1 c.gaussian | Gaussian states | 1963 | Glauber 1963 | class
+S1 c.nongaussian | Non-Gaussian states | 1963 | Glauber 1963 | class
+S1 c.wigner_positive | States with non-negative Wigner function | 1974 | Hudson 1974 | class
+S1 c.wigner_negative | Wigner-negative states | 1974 | Hudson 1974 | class
+S1 c.p_classical | Classical states (non-negative Glauber-Sudarshan P-function) | 1963 | Sudarshan 1963; Glauber 1963 | class
+S1 c.p_nonclassical | Nonclassical states (P not a probability density) | 1963 | Sudarshan 1963; Glauber 1963 | class
+S1 c.local_behaviours | Local (Bell-local) behaviours | 1964 | Bell 1964 | class
+S1 c.nonlocal_behaviours | Nonlocal behaviours | 1964 | Bell 1964; Popescu and Rohrlich 1994 | class
+S1 c.nc_models | Noncontextual empirical models | 1967 | Kochen and Specker 1967; Abramsky and Brandenburger 2011 | class
+S1 c.contextual_models | Contextual empirical models | 1967 | Kochen and Specker 1967 | class
+S1 c.unsteerable_assemblages | Unsteerable assemblages | 2007 | Wiseman, Jones and Doherty 2007 | class
+S1 c.steerable_assemblages | Steerable assemblages | 2007 | Wiseman, Jones and Doherty 2007 | class
+S1 c.stationary_states | Stationary (time-translation-invariant) states | 1913 | Bohr 1913; Gibbs 1902 | class
+S1 c.momentum_eigenstates | Momentum eigenstates (plane waves) | 1926 | Schrodinger 1926 | class
+S1 c.angular_momentum_multiplets | Angular-momentum multiplets | 1927 | Wigner 1931, Gruppentheorie; Pauli 1927 | class
+S1 c.charge_sectors | Charge superselection sectors | 1952 | Wick, Wightman and Wigner 1952, Phys. Rev. 88, 101 | class
+S1 c.baryon_sectors | Baryon-number sectors | 1975 | Standard Model (accidental symmetry) | class
+S1 c.symmetry_broken | Symmetry-broken ordered states | 1937 | Landau 1937 | class
+S1 c.condensates | States with off-diagonal long-range order (condensates) | 1956 | Penrose and Onsager 1956, Phys. Rev. 104, 576; Yang 1962, Rev. Mod. Phys. 34, 694 | class
+S1 c.sc_states | Superconducting states | 1957 | Bardeen, Cooper and Schrieffer 1957 | class
+S1 c.superfluid_states | Superfluid states | 1941 | Landau 1941 | class
+S1 c.topological_phases | Topological phases (topological order and topological band insulators) | 1989 | Thouless et al. 1982; Wen 1989; Kane and Mele 2005 | class
+S1 c.critical_states | Scale-invariant critical states | 1966 | Kadanoff 1966; Wilson 1971 | class
+S1 c.ising3d_critical | 3D Ising critical states (liquid-gas, uniaxial magnets, binary mixtures) | 1972 | Wilson and Fisher 1972 | class
+S1 c.xy3d_critical | 3D XY critical states (superfluid lambda point) | 1972 | Wilson and Fisher 1972 | class
+S1 c.bkt_phase | BKT critical phase (quasi-long-range order in 2D) | 1973 | Kosterlitz and Thouless 1973 | class
+S1 c.polymer_saw | Self-avoiding polymer coils | 1972 | de Gennes 1972 | class
+S1 c.feigenbaum_critical | Period-doubling accumulation points | 1978 | Feigenbaum 1978 | class
+S1 c.equilibrium_states | Thermal-equilibrium ensembles | 1902 | Gibbs 1902 | class
+S1 c.nonequilibrium | Driven and non-equilibrium states | 1993 | Evans, Cohen and Morriss 1993 | class
+S1 c.degenerate_matter | Degenerate Fermi matter | 1926 | Fermi 1926; Fowler 1926 | class
+S1 c.plasmas | Plasma states | 1928 | Langmuir 1928 | class
+S1 c.black_holes | Stationary black holes (Kerr-Newman family; no-hair) | 1967 | Israel 1967, Phys. Rev. 164, 1776; Carter 1971, PRL 26, 331; Robinson 1975, PRL 34, 905 | class
+S1 c.flrw_universes | Homogeneous isotropic universes | 1935 | Robertson 1935; Walker 1937, Proc. London Math. Soc. 42, 90 | class
+S1 c.attractors | Attractors of dissipative dynamics (incl. strange attractors) | 1963 | Lorenz 1963; Ruelle and Takens 1971 | class
+crit m.separable_models > c.separable
+mem s.product_state,s.max_mixed > c.separable
+cut s.werner,s.gibbs_state > c.separable
+crit m.qm > c.entangled
+test w.entanglement_witness,w.ppt,q.negativity > c.entangled
+mem s.singlet,s.ghz,s.w_state,s.cluster_state,s.bound_entangled > c.entangled
+cut s.werner > c.entangled
+comp c.separable ~ c.entangled
+crit m.lhs > c.steerable
+test w.steering_ineq > c.steerable
+mem s.singlet > c.steerable
+cut s.werner > c.steerable
+crit m.lhv > c.bell_nonlocal
+test w.chsh > c.bell_nonlocal
+mem s.singlet,s.ghz > c.bell_nonlocal
+cut s.werner > c.bell_nonlocal
+sub c.bell_nonlocal < c.steerable @2007 | Wiseman, Jones and Doherty 2007
+sub c.steerable < c.entangled @2007 | Wiseman, Jones and Doherty 2007
+crit m.qm > c.ppt
+test w.ppt > c.ppt
+mem s.product_state,s.bound_entangled,s.max_mixed > c.ppt
+sub c.separable < c.ppt @1996 | Peres 1996
+crit m.proc_dephasing > c.incoherent
+mem s.zero_state,s.max_mixed > c.incoherent
+crit m.proc_dephasing > c.coherent
+test q.l1_coherence > c.coherent
+mem s.plus_state,s.plus_i_state,s.cat_state > c.coherent
+comp c.incoherent ~ c.coherent
+crit m.quantum_stat > c.gibbs
+mem s.gibbs_state,s.cavity_radiation,s.max_mixed > c.gibbs
+crit m.quantum_stat > c.athermal
+test q.noneq_free_energy > c.athermal
+mem s.singlet,s.plus_state > c.athermal
+comp c.gibbs ~ c.athermal
+crit m.quantum_stat > c.purity_free
+mem s.max_mixed > c.purity_free
+crit m.quantum_stat > c.nonuniform
+test q.purity_monotones > c.nonuniform
+mem s.zero_state,s.singlet,s.plus_state > c.nonuniform
+comp c.purity_free ~ c.nonuniform
+crit m.proc_covariant > c.symmetric
+mem s.max_mixed,s.gibbs_state,s.zero_state > c.symmetric
+crit m.proc_covariant > c.asymmetric
+test q.holevo_asymmetry,q.wigner_yanase > c.asymmetric
+mem s.plus_state,s.coherent_state,s.cat_state > c.asymmetric
+comp c.symmetric ~ c.asymmetric
+crit m.real_qm > c.real_states
+mem s.zero_state,s.plus_state,s.singlet,s.max_mixed > c.real_states
+crit m.real_qm > c.imaginary
+test q.robustness_imaginarity > c.imaginary
+mem s.plus_i_state > c.imaginary
+comp c.real_states ~ c.imaginary
+crit m.proc_clifford > c.stabilizer
+mem s.zero_state,s.plus_state,s.plus_i_state,s.singlet,s.ghz,s.cluster_state,s.max_mixed > c.stabilizer
+crit m.proc_clifford > c.magic
+test q.robustness_magic,q.mana > c.magic
+mem s.t_state,s.w_state > c.magic
+comp c.stabilizer ~ c.magic
+crit m.glauber_qo > c.gaussian
+mem s.coherent_state,s.squeezed_state > c.gaussian
+cut s.cavity_radiation > c.gaussian
+crit m.glauber_qo > c.nongaussian
+mem s.fock_n,s.cat_state > c.nongaussian
+comp c.gaussian ~ c.nongaussian
+crit m.positive_phase_space > c.wigner_positive
+mem s.coherent_state,s.squeezed_state > c.wigner_positive
+cut s.cavity_radiation > c.wigner_positive
+crit m.positive_phase_space > c.wigner_negative
+test w.wigner_negative_value,q.wigner_log_negativity > c.wigner_negative
+mem s.fock_n,s.cat_state > c.wigner_negative
+comp c.wigner_positive ~ c.wigner_negative
+sub c.gaussian < c.wigner_positive @1974 | Hudson 1974
+crit m.semiclassical_radiation > c.p_classical
+mem s.coherent_state > c.p_classical
+cut s.cavity_radiation > c.p_classical
+crit m.semiclassical_radiation > c.p_nonclassical
+test w.g2_antibunching,w.mandel_q,w.squeezing_variance,q.cv_nonclassicality > c.p_nonclassical
+mem s.squeezed_state,s.fock_n,s.cat_state > c.p_nonclassical
+comp c.p_classical ~ c.p_nonclassical
+sub c.p_classical < c.wigner_positive @1974 | Cahill and Glauber 1969, Phys. Rev. 177, 1882
+crit m.lhv > c.local_behaviours
+mem s.local_box > c.local_behaviours
+crit m.lhv > c.nonlocal_behaviours
+test w.chsh,q.nonlocal_fraction > c.nonlocal_behaviours
+mem s.pr_box > c.nonlocal_behaviours
+comp c.local_behaviours ~ c.nonlocal_behaviours
+crit m.nchv > c.nc_models
+mem s.local_box > c.nc_models
+crit m.nchv > c.contextual_models
+test w.kcbs,w.peres_mermin,q.contextual_fraction > c.contextual_models
+mem s.kcbs_behaviour,s.pr_box > c.contextual_models
+comp c.nc_models ~ c.contextual_models
+sub c.local_behaviours < c.nc_models @2011 | Abramsky and Brandenburger 2011
+crit m.lhs > c.unsteerable_assemblages
+mem s.lhs_assemblage > c.unsteerable_assemblages
+crit m.lhs > c.steerable_assemblages
+test w.steering_ineq,q.steerable_weight > c.steerable_assemblages
+mem s.steerable_assemblage > c.steerable_assemblages
+comp c.unsteerable_assemblages ~ c.steerable_assemblages
+crit m.noether > c.stationary_states
+mem s.bohr_stationary,s.gibbs_state,s.zero_state,s.cavity_radiation,s.energy_eigenstates > c.stationary_states
+sub c.gibbs < c.stationary_states @1927 | Gibbs states commute with the Hamiltonian
+sub c.gibbs < c.symmetric @2008 | time-translation symmetric (Gour and Spekkens 2008)
+crit m.noether > c.momentum_eigenstates
+mem s.matter_wave > c.momentum_eigenstates
+crit m.noether > c.angular_momentum_multiplets
+mem s.bs_orbits,s.shell_configurations,s.spin_orbit_states > c.angular_momentum_multiplets
+crit m.weyl_1929 > c.charge_sectors
+cut s.fock_space,s.renormalized_fields > c.charge_sectors
+crit m.standard_model > c.baryon_sectors
+mem s.pn_isospin,s.quark_states > c.baryon_sectors
+crit m.mean_field > c.symmetry_broken
+test k.order_parameters > c.symmetry_broken
+mem s.molecular_field,s.neel_state,s.bcs_ground,s.gl_order,s.condensate_wf,s.two_fluid_he,s.crystal_lattice,s.nematic_director,s.higgs_vacuum > c.symmetry_broken
+crit m.quantum_stat > c.condensates
+test w.quantized_circulation > c.condensates
+mem s.condensate_wf,s.two_fluid_he,s.bcs_ground,s.p_wave_condensate,s.crossover_pairs,s.london_superfluid > c.condensates
+crit m.bcs > c.sc_states
+test w.zero_r_meissner > c.sc_states
+mem s.bcs_ground,s.gl_order,s.london_superfluid,s.abrikosov_lattice > c.sc_states
+crit m.two_fluid > c.superfluid_states
+test w.quantized_circulation > c.superfluid_states
+mem s.two_fluid_he,s.condensate_wf,s.quantized_vortex,s.p_wave_condensate,s.crossover_pairs > c.superfluid_states
+sub c.sc_states < c.condensates @1957
+sub c.superfluid_states < c.condensates @1956
+crit m.tknn > c.topological_phases
+crit m.wen_order > c.topological_phases
+test w.topological_invariant,w.hall_plateau > c.topological_phases
+mem s.chern_bands,s.laughlin_states,s.topologically_ordered,s.z2_states > c.topological_phases
+cut s.majorana_modes,s.weyl_nodes > c.topological_phases
+crit m.rg_wilson > c.critical_states
+test w.critical_exponents > c.critical_states
+mem s.fluctuating_density,s.cft_data,s.vortex_gas > c.critical_states
+crit m.rg_wilson > c.ising3d_critical
+test k.ising3d_exponents > c.ising3d_critical
+mem s.fluctuating_density,s.cft_data > c.ising3d_critical
+crit m.rg_wilson > c.xy3d_critical
+test k.xy3d_exponents > c.xy3d_critical
+cut s.two_fluid_he > c.xy3d_critical
+crit m.bkt > c.bkt_phase
+test k.bkt_universal_jump > c.bkt_phase
+mem s.vortex_gas > c.bkt_phase
+crit m.de_gennes_polymer > c.polymer_saw
+test k.polymer_exponent > c.polymer_saw
+mem s.swollen_coil > c.polymer_saw
+crit m.feigenbaum_rg > c.feigenbaum_critical
+test k.feigenbaum_constants > c.feigenbaum_critical
+mem s.map_space > c.feigenbaum_critical
+cut s.interval_map > c.feigenbaum_critical
+sub c.ising3d_critical < c.critical_states @1972
+sub c.xy3d_critical < c.critical_states @1972
+sub c.bkt_phase < c.critical_states @1973
+sub c.polymer_saw < c.critical_states @1972 | de Gennes 1972
+crit m.gibbs_ensembles > c.equilibrium_states
+mem s.gibbs_ensemble,s.density_matrix,s.gibbs_state,s.cavity_radiation,s.thermo_state > c.equilibrium_states
+crit m.fluct_theorems > c.nonequilibrium
+mem s.trajectory_ensemble,s.floquet_states,s.langevin_traj,s.brownian_density > c.nonequilibrium
+cut s.lbit_states > c.nonequilibrium
+crit m.fermi_dirac > c.degenerate_matter
+mem s.fermi_sea,s.degenerate_star,s.neutron_star,s.fermi_liquid_qp > c.degenerate_matter
+crit m.langmuir_plasma > c.plasmas
+mem s.plasma_fluid,s.vlasov_f,s.mhd_fields,s.flux_surfaces,s.magnetoionic_medium > c.plasmas
+cut s.hot_early_universe > c.plasmas
+crit m.gr > c.black_holes
+mem s.schwarzschild,s.kerr,s.bh_thermo_state > c.black_holes
+crit m.flrw > c.flrw_universes
+mem s.flrw_state,s.einstein_static_space,s.de_sitter_space,s.steady_cosmos,s.hot_early_universe,s.lcdm_state > c.flrw_universes
+crit m.poincare_dynamics > c.attractors
+test w.lyapunov > c.attractors
+mem s.strange_attractor,s.lorenz_xyz > c.attractors
+cut s.oscillator_phases > c.attractors
+# =====================================================================
+# Tier 1, model layer: FRAMEWORKS (model families sharing a structural property)
+M1 f.variational | Action-principle theories | 1744 | Maupertuis 1744; Euler 1744; Hamilton 1834 | framework
+M1 f.hamiltonian | Hamiltonian dynamical systems (symplectic) | 1834 | Hamilton 1834 | framework
+M1 f.continuum_fields | Classical continuum field theories | 1757 | Euler 1757 | framework
+M1 f.kinetic | Kinetic theories | 1872 | Boltzmann 1872 | framework
+M1 f.statistical_ensembles | Statistical-ensemble theories | 1902 | Gibbs 1902 | framework
+M1 f.mean_field | Mean-field theories | 1907 | Weiss 1907; Landau 1937 | framework
+M1 f.metric_gravity | Metric theories of gravity (Einstein equivalence principle) | 1915 | Einstein 1915; Will and Nordtvedt 1972 | framework
+M1 f.cosmological_models | Relativistic cosmological models | 1917 | Einstein 1917; de Sitter 1917 | framework
+M1 f.gauge | Gauge field theories (local symmetry) | 1929 | Weyl 1929; Yang and Mills 1954 | framework
+M1 f.qm_interpretations | Empirically equivalent interpretations of quantum mechanics | 1927 | Bohr 1928; Bohm 1952; Everett 1957 | framework
+M1 f.hidden_variables | Ontological (hidden-variable) models | 1935 | Einstein, Podolsky and Rosen 1935; Harrigan and Spekkens 2010 | framework
+M1 f.renormalizable_qft | Renormalizable quantum field theories | 1949 | Dyson 1949; 't Hooft and Veltman 1972, Nucl. Phys. B 44, 189 | framework
+M1 f.integrable | Integrable systems | 1967 | Gardner et al. 1967 | framework
+M1 f.quantum_gravity | Quantum-gravity programmes | 1967 | DeWitt 1967 | framework
+M1 f.bsm | Extensions of the Standard Model | 1974 | Georgi and Glashow 1974 | framework
+M1 f.eft | Effective field theories | 1979 | Weinberg 1979, Physica A 96, 327 | framework
+M1 f.topological_band_theory | Topological band theory | 1982 | Thouless et al. 1982 | framework
+M1 f.collapse_models | Spontaneous-collapse models | 1986 | Ghirardi, Rimini and Weber 1986 | framework
+M1 f.gpt | Generalized probabilistic theories | 2001 | Hardy 2001, arXiv:quant-ph/0101012; Barrett 2007, PRA 75, 032304 | framework
+M1 f.symmetry_time | Time-translation-invariant dynamics | 1918 | Noether 1918 | framework
+M1 f.symmetry_space | Space-translation-invariant dynamics | 1918 | Noether 1918 | framework
+M1 f.symmetry_rotation | Rotation-invariant dynamics | 1918 | Noether 1918 | framework
+M1 f.symmetry_u1 | U(1) phase-invariant dynamics | 1929 | Weyl 1929 | framework
+M1 f.baryon_conserving | Dynamics conserving baryon number | 1975 | Standard Model (accidental symmetry) | framework
+M1 f.ising_class_models | Models in the 3D Ising universality class | 1972 | Wilson and Fisher 1972 | framework
+M1 f.xy_class_models | Models in the 3D XY universality class | 1972 | Wilson and Fisher 1972 | framework
+M1 f.bkt_models | Models with BKT transitions | 1973 | Kosterlitz and Thouless 1973 | framework
+M1 f.saw_models | Self-avoiding-walk models of polymers | 1972 | de Gennes 1972 | framework
+M1 f.feigenbaum_models | Unimodal maps and flows with period doubling | 1978 | Feigenbaum 1978 | framework
+M1 f.sc_theories | Theories of superconductivity | 1935 | London and London 1935; Bardeen, Cooper and Schrieffer 1957 | framework
+M1 f.superfluid_theories | Theories of superfluidity | 1938 | Tisza 1938; Landau 1941 | framework
+crit m.least_action > f.variational
+mem m.fermat_least_time,m.lagrange_mech,m.hamilton_mech,m.gr,m.qed,m.standard_model,m.qcd,m.electroweak > f.variational
+crit m.hamilton_mech > f.hamiltonian
+mem m.hamilton_jacobi,m.kam,m.poincare_dynamics,m.adm > f.hamiltonian
+cut m.qm > f.hamiltonian
+crit m.euler_ideal > f.continuum_fields
+mem m.navier_stokes,m.elasticity,m.mhd,m.wave_equation,m.maxwell_em > f.continuum_fields
+crit m.boltzmann_eq > f.kinetic
+mem m.kinetic_theory,m.vlasov,m.landau_damping,m.langevin,m.einstein_brownian > f.kinetic
+crit m.gibbs_ensembles > f.statistical_ensembles
+mem m.quantum_stat,m.bose_einstein,m.fermi_dirac,m.maxent,m.gge > f.statistical_ensembles
+crit m.mean_field > f.mean_field
+mem m.van_der_waals,m.weiss,m.hartree_fock,m.gross_pitaevskii,m.maier_saupe,m.flory,m.debye_huckel,m.kuramoto > f.mean_field
+cut m.bcs > f.mean_field
+crit m.einstein_ep > f.metric_gravity
+mem m.gr,m.brans_dicke,m.horndeski > f.metric_gravity
+crit m.gr > f.cosmological_models
+mem m.einstein_static,m.de_sitter,m.flrw,m.eds,m.hot_big_bang,m.steady_state,m.inflation,m.lcdm,m.dynamical_de > f.cosmological_models
+crit m.weyl_1929 > f.gauge
+mem m.maxwell_em,m.qed,m.yang_mills,m.electroweak,m.qcd,m.standard_model,m.lattice_qcd > f.gauge
+cut m.gr > f.gauge
+crit m.qm > f.qm_interpretations
+mem m.copenhagen,m.bohmian,m.everett > f.qm_interpretations
+crit m.psi_epistemic > f.hidden_variables
+mem m.lhv,m.nchv,m.spekkens_nc,m.lhs,m.macrorealism,m.bohmian,m.psi_epistemic,m.positive_phase_space > f.hidden_variables
+crit m.qed > f.renormalizable_qft
+mem m.qed,m.electroweak,m.qcd,m.standard_model > f.renormalizable_qft
+crit m.inverse_scattering > f.integrable
+mem m.kdv,m.onsager_ising > f.integrable
+cut m.gge > f.integrable
+crit m.gr > f.quantum_gravity
+mem m.canonical_qg,m.perturbative_qg,m.string_theory,m.lqg,m.ads_cft,m.gr_eft > f.quantum_gravity
+crit m.standard_model > f.bsm
+mem m.gut_su5,m.susy,m.mssm,m.peccei_quinn,m.wimp,m.nu_oscillation,m.leptogenesis > f.bsm
+crit m.chiral_pt > f.eft
+mem m.fermi_beta,m.v_minus_a,m.chiral_pt,m.chiral_eft_nuclear,m.gr_eft,m.ginzburg_landau,m.landau_fermi_liquid > f.eft
+cut m.navier_stokes > f.eft
+crit m.tknn > f.topological_band_theory
+mem m.haldane_chern,m.z2_ti,m.ti_3d,m.weyl_theory,m.kitaev_chain > f.topological_band_theory
+crit m.grw > f.collapse_models
+mem m.grw,m.diosi_penrose > f.collapse_models
+crit m.boxworld > f.gpt
+mem m.qm,m.classical_probability,m.real_qm,m.boxworld,m.spekkens_toy > f.gpt
+crit m.noether > f.symmetry_time
+mem m.newton_laws,m.hamilton_mech,m.maxwell_em,m.qm,m.standard_model > f.symmetry_time
+crit m.noether > f.symmetry_space
+mem m.newton_laws,m.sr,m.qm,m.standard_model > f.symmetry_space
+crit m.noether > f.symmetry_rotation
+mem m.newton_gravity,m.coulomb_electrostatics,m.qm,m.bohr_model > f.symmetry_rotation
+crit m.weyl_1929 > f.symmetry_u1
+mem m.maxwell_em,m.qed,m.dirac_eq > f.symmetry_u1
+crit m.standard_model > f.baryon_conserving
+mem m.standard_model,m.qcd > f.baryon_conserving
+crit m.rg_wilson > f.ising_class_models
+mem m.ising,m.conformal_bootstrap > f.ising_class_models
+cut m.rg_wilson > f.ising_class_models
+crit m.rg_wilson > f.xy_class_models
+cut m.rg_wilson,m.two_fluid > f.xy_class_models
+crit m.bkt > f.bkt_models
+mem m.bkt > f.bkt_models
+crit m.de_gennes_polymer > f.saw_models
+mem m.de_gennes_polymer > f.saw_models
+cut m.flory > f.saw_models
+crit m.feigenbaum_rg > f.feigenbaum_models
+mem m.feigenbaum_rg,m.logistic_map > f.feigenbaum_models
+crit m.ginzburg_landau > f.sc_theories
+mem m.london,m.ginzburg_landau,m.bcs,m.eliashberg,m.josephson_theory,m.abrikosov > f.sc_theories
+crit m.two_fluid > f.superfluid_theories
+mem m.two_fluid,m.bogoliubov,m.gross_pitaevskii,m.onsager_feynman_vortices,m.p_wave_pairing > f.superfluid_theories
+# =====================================================================
+# Tier 1, model layer: PROCESS CLASSES (free operations), each preserving a state class
+M1 p.locc | Local operations and classical communication (LOCC) | 1996 | Bennett, DiVincenzo, Smolin and Wootters 1996, PRA 54, 3824 | procclass
+M1 p.incoherent_ops | Incoherent operations | 2014 | Baumgratz, Cramer and Plenio 2014 | procclass
+M1 p.thermal_ops | Thermal operations | 2000 | Janzing et al. 2000; Brandao et al. 2013 | procclass
+M1 p.unital | Unital (noisy) operations | 2003 | Horodecki, Horodecki and Oppenheim 2003 | procclass
+M1 p.covariant | Group-covariant operations | 2008 | Gour and Spekkens 2008 | procclass
+M1 p.stabilizer_ops | Stabilizer operations (Clifford gates, Pauli measurements, classical control) | 1998 | Gottesman 1998; Veitch et al. 2014 | procclass
+M1 p.real_ops | Real operations | 2018 | Hickey and Gour 2018 | procclass
+M1 p.gaussian_ops | Gaussian operations | 2012 | Weedbrook et al. 2012, Rev. Mod. Phys. 84, 621 | procclass
+M1 p.passive_linear_optics | Passive linear optics with displacements (classicality-preserving) | 2017 | Tan et al. 2017, PRL 119, 190405; Yadin et al. 2018 | procclass
+M1 p.losr | Local operations and shared randomness (wirings) | 2012 | Gallego et al. 2012, PRL 109, 070401; de Vicente 2014, J. Phys. A 47, 424017; Wolfe et al. 2020, Quantum 4, 280 | procclass
+M1 p.one_way_locc | One-way LOCC on assemblages | 2015 | Gallego and Aolita 2015 | procclass
+M1 p.nc_wirings | Noncontextual wirings | 2018 | Amaral et al. 2018 | procclass
+M1 p.classical_simulation | Classical simulation of measurements (pre- and post-processing) | 2020 | Buscemi, Chitambar and Zhou 2020 | procclass
+mem m.proc_local_unitary,m.teleportation,m.distillation > p.locc
+pres p.locc > c.separable @1996 | Bennett et al. 1996
+mem m.proc_dephasing > p.incoherent_ops
+pres p.incoherent_ops > c.incoherent @2014 | Baumgratz, Cramer and Plenio 2014
+mem m.proc_thermal_contact > p.thermal_ops
+pres p.thermal_ops > c.gibbs @2000 | Janzing et al. 2000
+mem m.proc_unital_noise,m.proc_dephasing > p.unital
+pres p.unital > c.purity_free @2003 | Horodecki, Horodecki and Oppenheim 2003
+mem m.proc_covariant,m.proc_thermal_contact > p.covariant
+pres p.covariant > c.symmetric @2008 | Gour and Spekkens 2008
+mem m.proc_clifford > p.stabilizer_ops
+pres p.stabilizer_ops > c.stabilizer @1998 | Gottesman 1998
+mem m.proc_real_ops > p.real_ops
+pres p.real_ops > c.real_states @2018 | Hickey and Gour 2018
+mem m.proc_beam_splitter,m.proc_squeezer > p.gaussian_ops
+pres p.gaussian_ops > c.gaussian @2012 | Weedbrook et al. 2012
+pres p.gaussian_ops > c.wigner_positive @2012 | Mari and Eisert 2012, PRL 109, 230503
+mem m.proc_beam_splitter > p.passive_linear_optics
+pres p.passive_linear_optics > c.p_classical @2017 | Tan et al. 2017
+mem m.proc_wiring > p.losr
+pres p.losr > c.local_behaviours @2012 | Gallego et al. 2012
+mem m.proc_one_way_locc > p.one_way_locc
+pres p.one_way_locc > c.unsteerable_assemblages @2015 | Gallego and Aolita 2015
+mem m.proc_nc_wiring > p.nc_wirings
+pres p.nc_wirings > c.nc_models @2018 | Amaral et al. 2018
+mem m.proc_postprocessing > p.classical_simulation
+pres p.classical_simulation > k.jointly_measurable @2020 | Buscemi, Chitambar and Zhou 2020
+mono q.ent_entropy,q.ent_formation,q.distillable_ent > p.locc @1996 | Bennett et al. 1996
+mono q.rel_ent_entanglement > p.locc @1997 | Vedral et al. 1997
+mono q.negativity > p.locc @2002 | Vidal and Werner 2002
+mono q.squashed > p.locc @2004 | Christandl and Winter 2004
+mono q.l1_coherence,q.rel_ent_coherence > p.incoherent_ops @2014
+mono q.noneq_free_energy > p.thermal_ops @2015 | Brandao et al. 2015
+mono q.purity_monotones > p.unital @2015 | Gour et al. 2015
+mono q.holevo_asymmetry > p.covariant @2009 | Gour, Marvian and Spekkens 2009
+mono q.wigner_yanase > p.covariant @2014 | Marvian and Spekkens 2014
+mono q.mana > p.stabilizer_ops @2014 | Veitch et al. 2014
+mono q.robustness_magic > p.stabilizer_ops @2017 | Howard and Campbell 2017
+mono q.robustness_imaginarity > p.real_ops @2021 | Wu et al. 2021
+mono q.wigner_log_negativity > p.gaussian_ops @2018 | Albarelli et al. 2018
+mono q.cv_nonclassicality > p.passive_linear_optics @2018 | Yadin et al. 2018
+mono q.nonlocal_fraction > p.losr @2014 | de Vicente 2014
+mono q.steerable_weight,q.steering_robustness > p.one_way_locc @2015 | Gallego and Aolita 2015
+mono q.contextual_fraction,q.rel_ent_contextuality > p.nc_wirings @2018 | Amaral et al. 2018
+mono q.incompatibility_robustness > p.classical_simulation @2020 | Buscemi, Chitambar and Zhou 2020
+# =====================================================================
+# Tier 2: CROSS-LAYER CONCEPTS (triads: free/invariant states, free operations or model family, quantifiers/witnesses/charges)
+M2 t.rt_entanglement | Resource theory of entanglement | 1996 | Bennett et al. 1996; Horodecki, Horodecki, Horodecki and Horodecki 2009, Rev. Mod. Phys. 81, 865 | triad
+M2 t.rt_coherence | Resource theory of coherence | 2014 | Baumgratz, Cramer and Plenio 2014; Streltsov, Adesso and Plenio 2017, Rev. Mod. Phys. 89, 041003 | triad
+M2 t.rt_athermality | Resource theory of athermality (quantum thermodynamics) | 2013 | Brandao et al. 2013; Horodecki and Oppenheim 2013, Nat. Commun. 4, 2059; Lostaglio 2019, Rep. Prog. Phys. 82, 114001 | triad
+M2 t.rt_purity | Resource theory of purity (noisy operations) | 2003 | Horodecki, Horodecki and Oppenheim 2003; Gour et al. 2015 | triad
+M2 t.rt_asymmetry | Resource theory of asymmetry (reference frames) | 2008 | Gour and Spekkens 2008; Marvian and Spekkens 2014 | triad
+M2 t.rt_magic | Resource theory of magic (non-stabilizerness) | 2014 | Veitch et al. 2014; Howard and Campbell 2017 | triad
+M2 t.rt_imaginarity | Resource theory of imaginarity | 2018 | Hickey and Gour 2018; Wu et al. 2021 | triad
+M2 t.rt_wigner_negativity | Resource theory of Wigner negativity (continuous variables) | 2018 | Albarelli et al. 2018; Takagi and Zhuang 2018 | triad
+M2 t.rt_cv_nonclassicality | Resource theory of optical (P-function) nonclassicality | 2017 | Tan et al. 2017; Yadin et al. 2018 | triad
+M2 t.rt_nonlocality | Resource theory of Bell nonlocality | 2012 | Gallego et al. 2012; de Vicente 2014; Wolfe et al. 2020 | triad
+M2 t.rt_steering | Resource theory of steering | 2015 | Gallego and Aolita 2015 | triad
+M2 t.rt_contextuality | Resource theory of contextuality | 2014 | Grudka et al. 2014; Abramsky, Barbosa and Mansfield 2017; Amaral et al. 2018 | triad
+M2 t.rt_incompatibility | Resource theory of measurement incompatibility | 2015 | Uola et al. 2015; Buscemi, Chitambar and Zhou 2020 | triad
+M2 t.noether_energy | Time-translation symmetry and energy conservation | 1918 | Noether 1918 | triad
+M2 t.noether_momentum | Space-translation symmetry and momentum conservation | 1918 | Noether 1918 | triad
+M2 t.noether_angular | Rotation symmetry and angular-momentum conservation | 1918 | Noether 1918 | triad
+M2 t.noether_charge | U(1) phase symmetry and charge conservation | 1929 | Weyl 1929; Noether 1918 | triad
+M2 t.noether_baryon | Accidental baryon-number symmetry and proton stability | 1975 | Standard Model | triad
+M2 t.univ_ising3d | 3D Ising universality class | 1972 | Wilson and Fisher 1972; Kos et al. 2016 | triad
+M2 t.univ_xy3d | 3D XY universality class | 1972 | Wilson and Fisher 1972; Lipa et al. 2003 | triad
+M2 t.univ_bkt | BKT universality class | 1973 | Kosterlitz and Thouless 1973; Nelson and Kosterlitz 1977 | triad
+M2 t.univ_saw | Self-avoiding-walk (polymer) universality class | 1972 | de Gennes 1972 | triad
+M2 t.univ_feigenbaum | Period-doubling (Feigenbaum) universality class | 1978 | Feigenbaum 1978 | triad
+M2 t.landau_paradigm | Landau symmetry-breaking classification of phases | 1937 | Landau 1937 | triad
+M2 t.superconducting_phase | Superconducting phase | 1957 | Bardeen, Cooper and Schrieffer 1957 | triad
+M2 t.superfluid_phase | Superfluid phase | 1941 | Landau 1941 | triad
+M2 t.topological_phases | Topological phases of matter | 1989 | Thouless et al. 1982; Wen 1989; Kane and Mele 2005 | triad
+M2 t.quantized_transport | Exact quantization of transport constants (gauge invariance and topology) | 1983 | Laughlin 1981; Thouless et al. 1982; Josephson 1962 | triad
+leg t.rt_entanglement > c.separable | free
+leg t.rt_entanglement > c.entangled | resource
+leg t.rt_entanglement > p.locc | freeops
+leg t.rt_entanglement > q.ent_entropy | quantifier
+leg t.rt_entanglement > q.ent_formation | quantifier
+leg t.rt_entanglement > q.distillable_ent | quantifier
+leg t.rt_entanglement > q.rel_ent_entanglement | quantifier
+leg t.rt_entanglement > q.negativity | quantifier
+leg t.rt_entanglement > q.squashed | quantifier
+leg t.rt_entanglement > w.entanglement_witness | detector
+leg t.rt_entanglement > w.ppt | detector
+leg t.rt_coherence > c.incoherent | free
+leg t.rt_coherence > c.coherent | resource
+leg t.rt_coherence > p.incoherent_ops | freeops
+leg t.rt_coherence > q.l1_coherence | quantifier
+leg t.rt_coherence > q.rel_ent_coherence | quantifier
+leg t.rt_athermality > c.gibbs | free
+leg t.rt_athermality > c.athermal | resource
+leg t.rt_athermality > p.thermal_ops | freeops
+leg t.rt_athermality > q.noneq_free_energy | quantifier
+leg t.rt_purity > c.purity_free | free
+leg t.rt_purity > c.nonuniform | resource
+leg t.rt_purity > p.unital | freeops
+leg t.rt_purity > q.purity_monotones | quantifier
+leg t.rt_asymmetry > c.symmetric | free
+leg t.rt_asymmetry > c.asymmetric | resource
+leg t.rt_asymmetry > p.covariant | freeops
+leg t.rt_asymmetry > q.holevo_asymmetry | quantifier
+leg t.rt_asymmetry > q.wigner_yanase | quantifier
+leg t.rt_magic > c.stabilizer | free
+leg t.rt_magic > c.magic | resource
+leg t.rt_magic > p.stabilizer_ops | freeops
+leg t.rt_magic > q.mana | quantifier
+leg t.rt_magic > q.robustness_magic | quantifier
+leg t.rt_imaginarity > c.real_states | free
+leg t.rt_imaginarity > c.imaginary | resource
+leg t.rt_imaginarity > p.real_ops | freeops
+leg t.rt_imaginarity > q.robustness_imaginarity | quantifier
+leg t.rt_wigner_negativity > c.wigner_positive | free
+leg t.rt_wigner_negativity > c.wigner_negative | resource
+leg t.rt_wigner_negativity > p.gaussian_ops | freeops
+leg t.rt_wigner_negativity > q.wigner_log_negativity | quantifier
+leg t.rt_wigner_negativity > w.wigner_negative_value | detector
+leg t.rt_cv_nonclassicality > c.p_classical | free
+leg t.rt_cv_nonclassicality > c.p_nonclassical | resource
+leg t.rt_cv_nonclassicality > p.passive_linear_optics | freeops
+leg t.rt_cv_nonclassicality > q.cv_nonclassicality | quantifier
+leg t.rt_cv_nonclassicality > w.squeezing_variance | detector
+leg t.rt_cv_nonclassicality > w.g2_antibunching | detector
+leg t.rt_nonlocality > c.local_behaviours | free
+leg t.rt_nonlocality > c.nonlocal_behaviours | resource
+leg t.rt_nonlocality > p.losr | freeops
+leg t.rt_nonlocality > q.nonlocal_fraction | quantifier
+leg t.rt_nonlocality > w.chsh | detector
+leg t.rt_steering > c.unsteerable_assemblages | free
+leg t.rt_steering > c.steerable_assemblages | resource
+leg t.rt_steering > p.one_way_locc | freeops
+leg t.rt_steering > q.steerable_weight | quantifier
+leg t.rt_steering > q.steering_robustness | quantifier
+leg t.rt_steering > w.steering_ineq | detector
+leg t.rt_contextuality > c.nc_models | free
+leg t.rt_contextuality > c.contextual_models | resource
+leg t.rt_contextuality > p.nc_wirings | freeops
+leg t.rt_contextuality > q.contextual_fraction | quantifier
+leg t.rt_contextuality > q.rel_ent_contextuality | quantifier
+leg t.rt_contextuality > w.kcbs | detector
+leg t.rt_contextuality > w.peres_mermin | detector
+leg t.rt_incompatibility > k.jointly_measurable | free
+leg t.rt_incompatibility > k.incompatible | resource
+leg t.rt_incompatibility > p.classical_simulation | freeops
+leg t.rt_incompatibility > q.incompatibility_robustness | quantifier
+leg t.noether_energy > f.symmetry_time | symmetry
+leg t.noether_energy > k.energy_conservation | charge
+leg t.noether_energy > c.stationary_states | invariant
+leg t.noether_momentum > f.symmetry_space | symmetry
+leg t.noether_momentum > k.momentum_conservation | charge
+leg t.noether_momentum > c.momentum_eigenstates | invariant
+leg t.noether_angular > f.symmetry_rotation | symmetry
+leg t.noether_angular > k.angular_momentum_conservation | charge
+leg t.noether_angular > c.angular_momentum_multiplets | invariant
+leg t.noether_charge > f.symmetry_u1 | symmetry
+leg t.noether_charge > k.charge_conservation | charge
+leg t.noether_charge > c.charge_sectors | invariant
+leg t.noether_baryon > f.baryon_conserving | symmetry
+leg t.noether_baryon > k.baryon_conservation | charge
+leg t.noether_baryon > c.baryon_sectors | invariant
+leg t.univ_ising3d > f.ising_class_models | fixedpoint
+leg t.univ_ising3d > k.ising3d_exponents | exponents
+leg t.univ_ising3d > c.ising3d_critical | critical
+leg t.univ_xy3d > f.xy_class_models | fixedpoint
+leg t.univ_xy3d > k.xy3d_exponents | exponents
+leg t.univ_xy3d > c.xy3d_critical | critical
+leg t.univ_bkt > f.bkt_models | fixedpoint
+leg t.univ_bkt > k.bkt_universal_jump | exponents
+leg t.univ_bkt > c.bkt_phase | critical
+leg t.univ_saw > f.saw_models | fixedpoint
+leg t.univ_saw > k.polymer_exponent | exponents
+leg t.univ_saw > c.polymer_saw | critical
+leg t.univ_feigenbaum > f.feigenbaum_models | fixedpoint
+leg t.univ_feigenbaum > k.feigenbaum_constants | exponents
+leg t.univ_feigenbaum > c.feigenbaum_critical | critical
+leg t.landau_paradigm > f.mean_field | models
+leg t.landau_paradigm > k.order_parameters | order
+leg t.landau_paradigm > c.symmetry_broken | phase
+leg t.superconducting_phase > f.sc_theories | models
+leg t.superconducting_phase > e.superconductivity | order
+leg t.superconducting_phase > c.sc_states | phase
+leg t.superfluid_phase > f.superfluid_theories | models
+leg t.superfluid_phase > e.superfluidity | order
+leg t.superfluid_phase > c.superfluid_states | phase
+leg t.topological_phases > f.topological_band_theory | models
+leg t.topological_phases > w.topological_invariant | order
+leg t.topological_phases > e.quantum_hall | order
+leg t.topological_phases > e.topological_boundary | order
+leg t.topological_phases > c.topological_phases | phase
+leg t.quantized_transport > f.gauge | models
+leg t.quantized_transport > f.topological_band_theory | models
+leg t.quantized_transport > k.quantized_transport | order
+leg t.quantized_transport > c.condensates | phase
+leg t.quantized_transport > c.topological_phases | phase
+rel t.rt_entanglement ~ m.teleportation | task: teleportation consumes one ebit
+rel t.rt_entanglement ~ m.distillation | task: distillation under LOCC
+rel t.rt_athermality ~ m.landauer | task: erasure cost; work extraction
+rel t.rt_magic ~ m.magic_distillation | task: universal fault-tolerant computation
+rel t.rt_contextuality ~ m.mbqc | contextuality as a resource for measurement-based computation | Raussendorf 2013, PRA 88, 022322
+rel t.rt_nonlocality ~ m.e91 | task: device-independent key distribution
+rel t.rt_steering ~ t.rt_incompatibility @2015 | one-to-one mapping between steering and joint measurability | Uola, Budroni, Guhne and Pellonpaa 2015, PRL 115, 230402
+rel t.rt_asymmetry ~ t.noether_energy @2014 | asymmetry monotones extend Noether's theorem to open dynamics | Marvian and Spekkens 2014, Nat. Commun. 5, 3821
+rel t.rt_coherence ~ t.rt_asymmetry @2016 | coherence in the energy basis as time-translation asymmetry | Marvian and Spekkens 2016, PRA 94, 052324
+rel t.rt_contextuality ~ t.rt_magic @2014 | contextuality is necessary for magic-state quantum computation | Howard, Wallman, Veitch and Emerson 2014, Nature 510, 351
+rel t.rt_contextuality ~ t.rt_nonlocality @2014 | nonlocality is contextuality with spacelike-separated contexts | Abramsky and Brandenburger 2011
+rel t.rt_athermality ~ t.noether_energy @2013 | thermal operations conserve energy; Gibbs states are stationary | Brandao et al. 2013
+rel t.rt_wigner_negativity ~ t.rt_magic @2018 | positive Wigner functions are efficiently simulable | Mari and Eisert 2012, PRL 109, 230503; Veitch et al. 2012, New J. Phys. 14, 113011
+rel t.rt_entanglement ~ t.rt_nonlocality @2012 | entanglement is necessary but not sufficient for nonlocality | Werner 1989
+rel t.landau_paradigm ~ t.topological_phases @1989 | topological order lies outside the Landau classification | Wen 1990
+rel t.superconducting_phase ~ t.landau_paradigm @1957 | Ginzburg-Landau theory as a Landau theory with a charged order parameter
+# =====================================================================
+# Tier 3: META-FRAMEWORKS (clusters of tier-2 concepts)
+M3 T.resource_theories | General framework of resource theories | 2015 | Brandao and Gour 2015, PRL 115, 070503; Coecke, Fritz and Spekkens 2016, Inf. Comput. 250, 59; Chitambar and Gour 2019, Rev. Mod. Phys. 91, 025001 | meta
+M3 T.noether | Symmetry-conservation correspondence | 1918 | Noether 1918 | meta
+M3 T.universality | Renormalization-group universality | 1971 | Wilson 1971; Wilson and Kogut 1974, Phys. Rep. 12, 75 | meta
+M3 T.phases_of_matter | Classification of phases of matter (Landau and beyond) | 1937 | Landau 1937; Wen 1990 | meta
+M3 T.nonclassicality | Nonclassicality as a family of operational resources | 2019 | Chitambar and Gour 2019; Budroni et al. 2022, Rev. Mod. Phys. 94, 045007 | meta
+mem t.rt_entanglement,t.rt_coherence,t.rt_athermality,t.rt_purity,t.rt_asymmetry,t.rt_magic,t.rt_imaginarity,t.rt_wigner_negativity,t.rt_cv_nonclassicality,t.rt_nonlocality,t.rt_steering,t.rt_contextuality,t.rt_incompatibility > T.resource_theories
+mem t.noether_energy,t.noether_momentum,t.noether_angular,t.noether_charge,t.noether_baryon > T.noether
+mem t.univ_ising3d,t.univ_xy3d,t.univ_bkt,t.univ_saw,t.univ_feigenbaum > T.universality
+mem t.landau_paradigm,t.superconducting_phase,t.superfluid_phase,t.topological_phases > T.phases_of_matter
+mem t.rt_entanglement,t.rt_nonlocality,t.rt_steering,t.rt_contextuality,t.rt_magic,t.rt_wigner_negativity,t.rt_cv_nonclassicality,t.rt_incompatibility,t.rt_coherence > T.nonclassicality
+crit m.noether > T.noether
+crit m.rg_wilson > T.universality
+crit m.mean_field > T.phases_of_matter
