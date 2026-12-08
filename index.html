@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Physics epistemic network</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: an explorer and report for researchers, graphics-desk restraint
+   IDEA a multi-track chart recorder: observables, models and state spaces run side by side under one time axis
+   PICTURE the layered board at the chosen year, every node a chip coloured by status, with a detail rail
+   COLOUR ice ground, deep ink, hot pink only for failures and anomalies; blue, orange, green tint the three layers
+   TYPE Space Grotesk for titles and figures, Inter for text
+   LAYOUT finding and figures, year bar, board of three layer columns x tier rows with sticky rail; charts; census; method. Phone: tabs, rail below */
+:root{color-scheme:light dark;--bg:light-dark(#dff1f7,#06222e);--panel:light-dark(#ffffff,#0b3242);--ink:light-dark(#06222e,#e6f4f9);--soft:light-dark(#46606b,#9fbcc7);--rule:light-dark(#b9d6e0,#1d4c5e);--pink:#ff2e7e;--O:light-dark(#1b6ca8,#6bb6ef);--M:light-dark(#c4561d,#f0995f);--S:light-dark(#2e8b57,#6fd29b);--A:light-dark(#5b5f97,#a9adef)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:15px/1.5 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.fig-num{font-family:"Space Grotesk",Inter,sans-serif;font-weight:700;letter-spacing:-.02em;line-height:1.08;margin:0}
+h1{font-size:clamp(32px,4.4vw,50px);text-wrap:balance}h2{font-size:26px;margin-bottom:10px}h3{font-size:17px;margin:0 0 6px}
+.band{padding:clamp(22px,3.4vw,52px) max(4vw,16px)}.wrap{max-width:1320px;margin:0 auto}
+a{color:inherit}button,select,input{font:inherit;color:inherit}
+.muted{color:var(--soft)}.small{font-size:13px}.num{font-variant-numeric:tabular-nums}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.head{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:28px;align-items:end}
+.lede{font-size:17px;max-width:62ch;margin:12px 0 0}
+.figs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--rule);border:1px solid var(--rule)}
+@media(max-width:480px){.figs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.figs div{background:var(--panel);padding:10px 12px}.fig-num{font-size:26px;display:block}.figs span{font-size:13px;color:var(--soft)}
+@media(max-width:820px){.head{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header class="band"><div class="wrap head">
+ <div><h1>Physics as one network of observables, models and state spaces</h1>
+ <p class="lede" id="lede">Loading the network&hellip;</p></div>
+ <div class="figs" id="figs" aria-label="Key figures"></div>
+</div></header>
+
+<style>
+.yearbar{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(6px);border-block:1px solid var(--rule);padding:10px max(4vw,16px)}
+.yb{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center}
+.yb .y{font:700 34px/1 "Space Grotesk",sans-serif;min-width:3.4em;font-variant-numeric:tabular-nums}
+.yb input[type=range]{flex:1 1 260px;accent-color:var(--pink);height:44px}
+.btn{min-height:40px;min-width:40px;padding:0 12px;border:1px solid var(--rule);background:var(--panel);border-radius:6px;cursor:pointer}
+.btn:focus-visible,input:focus-visible,select:focus-visible,.chip:focus-visible{outline:3px solid var(--pink);outline-offset:1px}
+.yb .ctx{font-size:13px;color:var(--soft);flex:1 1 100%}
+@media(max-width:900px){.yearbar{position:static}}
+</style>
+<div class="yearbar"><div class="wrap yb">
+ <span class="y num" id="yr">2026</span>
+ <button class="btn" id="prev" aria-label="Previous year with events">&larr;</button>
+ <button class="btn" id="play" aria-label="Play through history">Play</button>
+ <button class="btn" id="next" aria-label="Next year with events">&rarr;</button>
+ <input type="range" id="slider" min="0" max="1" value="1" aria-label="Year">
+ <span class="ctx" id="ctx"></span>
+</div></div>
+
+<style>
+.ctrl{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 12px}
+.ctrl input,.ctrl select{min-height:40px;padding:0 10px;border:1px solid var(--rule);background:var(--panel);border-radius:6px;font-size:16px}
+.ctrl input{flex:1 1 220px}
+.legend{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13px;color:var(--soft);margin:-2px 0 12px}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:2px;margin-right:5px;vertical-align:-1px;border:2px solid var(--ink)}
+.stage{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,330px);gap:18px;align-items:start}
+.board{display:grid;grid-template-columns:5.4em repeat(3,minmax(0,1fr));gap:8px 10px}
+.lh{font:700 17px/1.1 "Space Grotesk",sans-serif;padding:6px 4px 6px;border-bottom:4px solid var(--c);display:flex;justify-content:space-between;gap:8px;align-items:baseline}
+.lh span{font:500 13px Inter,sans-serif;color:var(--soft)}
+.tl{font-size:12px;color:var(--soft);padding-top:6px;line-height:1.25}.tl b{display:block;font:700 15px "Space Grotesk",sans-serif;color:var(--ink)}
+.cell{background:var(--panel);border:1px solid var(--rule);border-left:4px solid var(--c);border-radius:6px;display:flex;flex-direction:column}
+.cell h4{margin:0;padding:7px 10px 3px;font:600 13px Inter,sans-serif;color:var(--soft);display:flex;justify-content:space-between;gap:8px}
+.cell h4 .tn{display:none;color:var(--ink)}
+.cell.empty{background:transparent;border:1px dashed var(--rule);justify-content:center}.cell.empty p{margin:0;padding:8px 10px;font-size:12px;color:var(--soft)}
+.list{overflow-y:auto;padding:0 8px 8px}
+.cell[data-t="0"] .list{max-height:54vh}.cell[data-t="1"] .list{max-height:32vh}.cell[data-t="2"] .list{max-height:26vh}
+.bh{font-size:12px;font-weight:600;color:var(--soft);margin:10px 4px 4px;border-bottom:1px solid var(--rule);padding-bottom:2px}
+.chip{display:flex;gap:6px;align-items:baseline;width:100%;text-align:left;background:transparent;border:0;border-left:4px solid var(--ink);padding:4px 6px;margin:2px 0;cursor:pointer;border-radius:0 4px 4px 0;font-size:13px;line-height:1.3}
+.chip:hover{background:color-mix(in srgb,var(--c) 10%,transparent)}
+.chip b{font-weight:500;flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.chip em{font-style:normal;font-size:11px;color:var(--soft);white-space:nowrap}
+.chip.partial{border-left-style:dashed}.chip.none,.chip.proposed{border-left-color:transparent;box-shadow:inset 3px 0 0 -1px var(--soft)}
+.chip.fail{border-left-color:var(--pink)}.chip.fail b{color:var(--pink)}
+.chip.restricted{border-left-style:double;border-left-width:5px}.chip.retired b{text-decoration:line-through;color:var(--soft)}.chip.retired{border-left-color:var(--soft)}
+.chip.sel{background:color-mix(in srgb,var(--pink) 16%,transparent)}.chip.nb{background:color-mix(in srgb,var(--c) 18%,transparent)}
+.chip.new b::after{content:" new";color:var(--pink);font-size:11px;font-weight:600}
+.tabs{display:none;gap:6px;margin-bottom:10px;flex-wrap:wrap}
+@media(max-width:1100px){.stage{grid-template-columns:minmax(0,1fr)}.rail{position:static!important;max-height:none!important}}
+@media(max-width:760px){.tabs{display:flex}.board{grid-template-columns:minmax(0,1fr)}.tl,.lh{display:none}.cell{display:none}.cell.on{display:flex}.cell.empty.on{display:none}.cell h4 .tn{display:inline}}
+.rail{position:sticky;top:76px;background:var(--panel);border:1px solid var(--rule);border-radius:6px;padding:14px;max-height:calc(100vh - 96px);overflow-y:auto}
+.rail h3{font-size:20px;line-height:1.15}.meta{font-size:13px;color:var(--soft);margin:4px 0 10px}
+.tag{display:inline-block;font-size:12px;font-weight:600;border:1px solid var(--rule);border-radius:4px;padding:0 5px;margin-right:4px;white-space:nowrap}
+.tag.ok{border-color:var(--ink)}.tag.no{border-color:var(--pink);color:var(--pink)}
+.er{display:grid;grid-template-columns:3.6em minmax(0,1fr) auto;gap:4px 8px;font-size:13px;padding:4px 0;border-top:1px solid var(--rule)}
+.er a{cursor:pointer;text-decoration:underline;text-decoration-color:var(--rule)}.er .n{grid-column:2/4;color:var(--soft);font-size:12px}
+.refs{font-size:12.5px;color:var(--soft);margin:6px 0 10px;padding-left:16px}
+</style>
+<main class="band"><div class="wrap">
+ <h2 id="boardtitle">The network in 2026</h2>
+ <p class="muted small" style="margin:-4px 0 12px;max-width:80ch">Columns are the three layers: state spaces, models, observables. Rows are the tiers inside each layer: tier 0 holds the ground nodes, tier 1 the clusters of a layer's own nodes (state classes; frameworks and process classes; effects, witnesses, quantifiers and observable classes), tier 2 the concepts built from tier-1 clusters of all three layers (resource theories, Noether pairs, universality classes, phases), which sit in the model layer, and tier 3 the meta-frameworks over them. A model's chip shows its status in the chosen year (active, restricted to a limit, proposed, retired); an observable's chip shows its best account by a live model (full, partial, failing, none). Click a chip for its references, edges, rules and guards; the nodes it is joined to light up in every layer and tier. The branch filter applies to tier 0.</p>
+ <div class="ctrl"><input id="q" type="search" placeholder="Search titles and ids (e.g. Bell, m.qm, entanglement)" aria-label="Search">
+  <select id="br" aria-label="Branch"><option value="">All branches</option></select></div>
+ <div class="legend"><span><i></i>full account / active</span><span><i style="border-left-style:dashed"></i>partial</span><span><i style="border-color:var(--pink)"></i>fails (anomaly)</span><span><i style="border-color:var(--soft);border-style:dotted"></i>no account / proposed</span><span><i style="border-style:double"></i>restricted (limit of a successor)</span><span><i style="border-color:var(--soft)"></i>retired</span><span><b style="color:var(--pink)">new</b> arrived in the chosen year</span></div>
+ <div class="tabs" id="tabs"></div>
+ <div class="stage">
+  <div class="board" id="board"></div>
+  <aside class="rail" id="rail"><h3>Pick a node</h3><p class="muted small">Start with <a href="#" data-go="m.qm">Hilbert-space quantum mechanics</a>, <a href="#" data-go="e.bell_nonlocality">Bell nonlocality</a> or <a href="#" data-go="t.rt_entanglement">the resource theory of entanglement</a>.</p></aside>
+ </div>
+</div></main>
+
+<style>
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.card{background:var(--panel);border:1px solid var(--rule);border-radius:6px;padding:14px}
+.fig{position:relative;min-height:300px}.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+.tri{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}.fig.sm{min-height:250px}
+@media(max-width:600px){.tri{grid-template-columns:minmax(0,1fr)}}
+svg text{font:12px Inter,sans-serif;fill:var(--soft);paint-order:stroke;stroke:var(--panel);stroke-width:3px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:13px}th,td{padding:5px 6px;border-bottom:1px solid var(--rule);text-align:left;vertical-align:top}
+th{font-weight:600;color:var(--soft)}td.r,th.r{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.heat td{text-align:center;font-variant-numeric:tabular-nums;border:1px solid var(--panel);padding:4px 2px;min-width:30px}
+.bar{height:10px;background:var(--ink);border-radius:2px}.bar.g{background:var(--A)}
+@media(max-width:900px){.grid2{grid-template-columns:minmax(0,1fr)}}
+#method td,#census td{overflow-wrap:anywhere}
+@media(max-width:600px){table{font-size:12.5px}.stack thead{display:none}.stack tr{display:grid;padding-block:8px;border-bottom:1px solid var(--rule)}.stack td{display:flex;justify-content:space-between;gap:12px;border:0;padding:2px 0}.stack td::before{content:attr(data-l);color:var(--soft);font-weight:600}}
+</style>
+<section class="band" style="border-top:1px solid var(--rule)"><div class="wrap">
+ <h2 id="evtitle">How the network grew</h2>
+ <div class="grid2">
+  <div class="card"><h3>Nodes present in each layer, by tier (log scale)</h3><div class="tri"><div class="fig sm" id="g1s"><svg></svg></div><div class="fig sm" id="g1m"><svg></svg></div><div class="fig sm" id="g1o"><svg></svg></div></div></div>
+  <div class="card"><h3 id="cltitle">Share of observed phenomena with a full account</h3><div class="fig" id="g2"><svg></svg></div></div>
+  <div class="card"><h3>Events by phase of method, per 25-year period</h3><div class="scroll"><table class="heat" id="heat"></table></div><p class="muted small">Numbers are counts of node arrivals, edges and prediction tests attributed to each phase.</p></div>
+  <div class="card"><h3>Update rules: firings and guard compliance</h3><div class="scroll"><table id="rules"></table></div></div>
+ </div>
+ <div class="card" style="margin-top:18px"><h3 id="logtitle">Events in the chosen year</h3><div id="log" class="small"></div></div>
+</div></section>
+
+<section class="band" style="border-top:1px solid var(--rule)"><div class="wrap">
+ <h2>The 2026 census: what the network says is open</h2>
+ <p class="muted small" style="max-width:80ch;margin-top:-4px">Lists computed from the network as it stands in 2026. Each is a research or curation agenda: anomalies and partial accounts are open empirical problems; conflicts are open conceptual problems; correspondence gaps and models without recorded motivation are places where the curation is thinner than the literature.</p>
+ <div class="tabs" id="ctabs" style="display:flex"></div>
+ <div class="card scroll" id="census"></div>
+</div></section>
+
+<section class="band" style="border-top:1px solid var(--rule)"><div class="wrap grid2">
+ <div><h2>Mechanical discovery of effect clusters</h2>
+ <p class="small">For every historical effect cluster the engine looks for a group of observables that one model fails on and a later model accounts for. Lag is the year the effect was named minus the year the mechanical candidate became available; negative means history named the effect first.</p>
+ <div class="card scroll"><table id="disc"></table></div></div>
+ <div><h2>Method</h2>
+ <div class="small" id="method"></div></div>
+</div></section>
+
+<footer class="band small muted" style="border-top:1px solid var(--rule)"><div class="wrap">Built by an AI system from curated data (24 .gen files); not reviewed. References marked "?" in node records are unverified. Data, engine and outputs: gen_physics bundle (data/, src/engine.py, out/).</div></footer>
+
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=v=>String(v==null?'':v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fmtY=y=>y==null?'never':(y<0?(-y)+' BCE':String(y));
+let D=null,N={},byId={},EIN={},EOUT={},ACC={},YEARS=[],cur=2026,sel=null,timer=null,tab='S';
+const LAYERS=[['S','State spaces','var(--S)'],['M','Models','var(--M)'],['O','Observables','var(--O)']];
+const TIERS=[3,2,1,0],TNAME={0:'ground nodes',1:'clusters',2:'cross-layer concepts',3:'meta-frameworks'};
+const T1TYPE={c:'State classes',f:'Frameworks',p:'Process classes',e:'Effects',w:'Witnesses',q:'Quantifiers',k:'Observable classes',T:'Meta-frameworks'};
+const GORDER=['Effects','Witnesses','Quantifiers','Observable classes','State classes','Frameworks','Process classes','Resource theories','Noether pairs','Universality classes','Phases','Meta-frameworks','Other'];
+const KIND={mot:'motivates',acc:'accounts',def:'defines',bld:'builds on',cal:'calibrates',red:'reduces to',uni:'unifies',eft:'effective theory of',eqv:'equivalent to',ext:'generalizes',sup:'supersedes',ret:'retired',conf:'conflict',mem:'member of',cut:'partial member of',crit:'criterion for',test:'tests',nogo:'no-go for',pres:'preserves',mono:'monotone under',leg:'leg',sub:'subset of',rel:'related to',comp:'complement of',disj:'disjoint from'};
+function node(i){const n=byId[i];return n?{id:n[0],L:n[1],T:n[2],title:n[3],y:n[4],ap:n[5],br:n[6],kind:n[7],refs:n[8],rule:n[9],guard:n[10],det:n[11],act:n[12],res:n[13],ret:n[14]}:null}
+function mstat(n,t){if(n.y==null||t<n.y)return null;if(n.ret!=null&&n.ret<=t)return'retired';if(n.res!=null&&n.res<=t)return'restricted';if(n.act!=null&&n.act<=t)return'active';return'proposed'}
+function live(id,t){const n=node(id);if(!n)return false;const s=mstat(n,t);return s&&s!=='retired'}
+function ostat(id,t){const n=node(id);if(n.y==null||n.y>t)return null;let b='none',r={none:0,fail:1,partial:2,full:3};for(const e of ACC[id]||[]){if(e[10]==null||e[10]>t)continue;if(!live(e[1],t))continue;if(r[e[6]]>r[b])b=e[6]}return b}
+function status(n,t){if(n.L==='O'&&n.T===0)return ostat(n.id,t);if(n.L==='M'&&n.T===0)return mstat(n,t);return(n.y!=null&&n.y<=t)?'present':null}
+function colOf(n){return n.L}
+function ttype(id){const r=new Set((EOUT[id]||[]).filter(e=>e[0]==='leg').map(e=>e[6]));return(r.has('freeops')||r.has('free'))?'Resource theories':r.has('symmetry')?'Noether pairs':r.has('fixedpoint')?'Universality classes':(r.has('phase')||r.has('order'))?'Phases':'Other'}
+function gkey(n){if(n.T===0)return n.br;if(n.T===2)return ttype(n.id);return T1TYPE[n.id.split('.')[0]]||'Other'}
+fetch('data.json').then(async r=>{const tot=+r.headers.get('Content-Length')||0;const rd=r.body.getReader();let got=0,parts=[];for(;;){const{done,value}=await rd.read();if(done)break;parts.push(value);got+=value.length;$('#lede').textContent='Loading the network: '+Math.round(got/1024)+' KB'+(tot?' of '+Math.round(tot/1024)+' KB':'')}
+ const buf=new Uint8Array(got);let o=0;for(const p of parts){buf.set(p,o);o+=p.length}return JSON.parse(new TextDecoder().decode(buf))}).then(init).catch(e=>{$('#lede').textContent='The data file could not be loaded ('+e.message+').'});
+function init(d){D=d;for(const n of d.nodes)byId[n[0]]=n;
+ for(const e of d.edges){(EOUT[e[1]]=EOUT[e[1]]||[]).push(e);if(e[2]!=null&&e[2]!==e[1])(EIN[e[2]]=EIN[e[2]]||[]).push(e);if(e[0]==='acc')(ACC[e[2]]=ACC[e[2]]||[]).push(e)}
+ const ys=new Set();for(const n of d.nodes)if(n[4]!=null)ys.add(n[4]);for(const e of d.edges)if(e[3]!=null)ys.add(e[3]);for(const t of d.tests)ys.add(t[0]);
+ YEARS=[...ys].filter(y=>y<=2026).sort((a,b)=>a-b);const s=$('#slider');s.max=YEARS.length-1;s.value=YEARS.length-1;
+ const br=$('#br');br.innerHTML+=d.branches.map(b=>'<option value="'+esc(b[0])+'">'+esc(b[1].title||b[0])+'</option>').join('');
+ header();heat();rulesTable();census('anomalous');discTable();method();
+ $('#tabs').innerHTML=LAYERS.map(c=>'<button class="btn" data-tab="'+c[0]+'">'+esc(c[1])+'</button>').join('');
+ setYear(2026)}
+function header(){const m=D.metrics,i=m.year.length-1,c=D.census,L=D.meta.layers;
+ $('#lede').textContent=D.meta.nodes+' nodes and '+D.meta.edges+' edges, replayed from 350 BCE to 2026 under 24 update rules ('+D.meta.events+' events). In 2026 '+Math.round(100*m.closure[i])+'% of the '+m.observed[i]+' observed phenomena have a full account by a live model; '+c.anomalous.length+' are anomalous, '+c.partially_explained.length+' are only partly explained, and '+c.open_conflicts.length+' conceptual conflicts are open.';
+ const T=(a,t)=>L[a+t]||0;
+ const f=[[T('S',0)+T('S',1),'state layer','tier 0: '+T('S',0)+', tier 1: '+T('S',1)],[T('M',0)+T('M',1)+T('M',2)+T('M',3),'model layer','tiers 0-3: '+T('M',0)+', '+T('M',1)+', '+T('M',2)+', '+T('M',3)],[T('O',0)+T('O',1),'observable layer','tier 0: '+T('O',0)+', tier 1: '+T('O',1)],[D.meta.edges,'edges',''],[Math.round(100*m.closure[i])+'%','closure 2026',''],[c.open_conflicts.length,'open conflicts','']];
+ $('#figs').innerHTML=f.map(x=>'<div><b class="fig-num num">'+esc(x[0])+'</b><span>'+esc(x[1])+(x[2]?'<br>'+esc(x[2]):'')+'</span></div>').join('')}
+function setYear(y){cur=y;$('#yr').textContent=fmtY(y);const i=YEARS.indexOf(y);if(i>=0)$('#slider').value=i;
+ const m=D.metrics,k=m.year.indexOf(y);$('#ctx').textContent=k>=0?('Nodes by tier 0 + 1 + 2 + 3: state layer '+m.S0[k]+' + '+m.S1[k]+'; model layer '+m.M0[k]+' + '+m.M1[k]+' + '+m.M2[k]+' + '+m.M3[k]+' ('+m.models_active[k]+' active, '+m.models_restricted[k]+' restricted, '+m.models_retired[k]+' retired); observable layer '+m.O0[k]+' + '+m.O1[k]+'; closure '+(m.closure[k]==null?'n/a':m.closure[k].toFixed(2))+'; open conflicts '+m.open_conf[k]+'; open predictions '+m.open_pred[k]):'Year before 1550: counts are shown on the board.';
+ $('#boardtitle').textContent='The network in '+fmtY(y);board();rail();charts();log()}
+function board(){const q=$('#q').value.trim().toLowerCase(),b=$('#br').value;const G={},C={},LT={};const nb=new Set();
+ if(sel){for(const e of(EOUT[sel]||[]).concat(EIN[sel]||[])){nb.add(e[1]);nb.add(e[2])}}
+ for(const r of D.nodes){const n=node(r[0]),k=n.L+n.T;C[k]=C[k]||[0,0];C[k][1]++;LT[n.L]=LT[n.L]||[0,0];LT[n.L][1]++;const st=status(n,cur);if(st==null)continue;C[k][0]++;LT[n.L][0]++;
+  if(b&&n.T===0&&n.br!==b)continue;if(q&&!(n.title.toLowerCase().includes(q)||n.id.toLowerCase().includes(q)))continue;const g=gkey(n);G[k]=G[k]||{};(G[k][g]=G[k][g]||[]).push([n,st])}
+ const order=D.branches.map(x=>x[0]);
+ let h='<div></div>'+LAYERS.map(([L,t,c])=>'<div class="lh" style="--c:'+c+'">'+esc(t)+'<span>'+(LT[L]?LT[L][0]:0)+' of '+(LT[L]?LT[L][1]:0)+'</span></div>').join('');
+ for(const t of TIERS){h+='<div class="tl"><b>Tier '+t+'</b>'+esc(TNAME[t])+'</div>';
+  for(const[L,,c]of LAYERS){const k=L+t,on=L===tab?' on':'';
+   if(!C[k]){h+='<div class="cell empty'+on+'" style="--c:'+c+'"><p>No tier-'+t+' nodes in this layer'+(t===2&&L==='S'?'. Each tier-2 concept is a model-layer node built from tier-1 clusters of all three layers; select one and its legs light up here and in the observable layer.':'.')+'</p></div>';continue}
+   const g=G[k]||{},keys=t===0?order:GORDER;let body='';
+   for(const gk of keys){if(!g[gk])continue;const gt=t===0?((D.branches.find(x=>x[0]===gk)||[gk,{}])[1].title||gk):gk;
+    body+='<div class="bh">'+esc(gt)+'</div>'+g[gk].sort((x,y)=>(x[0].y??9999)-(y[0].y??9999)).map(([n,st])=>chip(n,st,nb)).join('')}
+   h+='<div class="cell'+on+'" data-t="'+t+'" style="--c:'+c+'"><h4><span><span class="tn">Tier '+t+': </span>'+esc(TNAME[t])+'</span><span>'+C[k][0]+' of '+C[k][1]+'</span></h4><div class="list">'+(body||'<p class="muted small" style="margin:6px 2px">Nothing matches.</p>')+'</div></div>'}}
+ $('#board').innerHTML=h}
+function chip(n,st,nb){return'<button class="chip '+st+(n.id===sel?' sel':'')+(nb.has(n.id)&&n.id!==sel?' nb':'')+(n.y===cur?' new':'')+'" data-id="'+esc(n.id)+'" title="'+esc(n.title)+'"><b>'+esc(n.title)+'</b><em>'+esc(fmtY(n.y))+'</em></button>'}
+function ename(e,me){const o=e[1]===me?e[2]:e[1];const n=node(o);return n?n.title:o}
+function rail(){if(!sel)return;const n=node(sel);if(!n)return;const st=status(n,cur);
+ const g=v=>v===true?'<span class="tag ok">guard true</span>':v===false?'<span class="tag no">guard false</span>':'';
+ const row=(e,me)=>{const o=e[1]===me?e[2]:e[1],dir=e[1]===me?'':'&larr; ';const ex=[e[6],e[7]?'prediction':''].filter(Boolean).join(', ');
+  return'<div class="er"><span class="muted">'+esc(e[3]==null?'':fmtY(e[3]))+'</span><span>'+dir+esc(KIND[e[0]]||e[0])+' <a data-go="'+esc(o)+'">'+esc(ename(e,me))+'</a>'+(ex?' <span class="muted">('+esc(ex)+')</span>':'')+'</span><span>'+(e[4]?'<span class="tag">'+esc(e[4])+'</span>':'')+g(e[5])+'</span>'+(e[8]?'<span class="n">'+esc(e[8])+'</span>':'')+'</div>'};
+ const out=(EOUT[sel]||[]).slice().sort((a,b)=>(a[3]??0)-(b[3]??0)),inn=(EIN[sel]||[]).slice().sort((a,b)=>(a[3]??0)-(b[3]??0));
+ const refs=(n.refs||'').split('; ').filter(Boolean);
+ $('#rail').innerHTML='<h3>'+esc(n.title)+'</h3><div class="meta">'+esc(n.id)+' &middot; '+esc({O:'observable',M:'model',S:'state space'}[n.L]||n.L)+(n.T?' &middot; tier '+n.T:'')+' &middot; '+esc(n.kind)+' &middot; '+esc(fmtY(n.y))+(n.ap?' (approx.)':'')+'</div>'+
+ '<p class="small"><b>In '+esc(fmtY(cur))+':</b> '+esc(st||'not yet present')+(n.L==='M'&&n.T===0?' &middot; active from '+esc(fmtY(n.act))+(n.res!=null?', restricted '+esc(fmtY(n.res)):'')+(n.ret!=null?', retired '+esc(fmtY(n.ret)):''):'')+'</p>'+
+ '<p class="small"><b>Arrival:</b> '+(n.rule?'<span class="tag">'+esc(n.rule)+'</span>'+g(n.guard)+' '+esc(n.det||''):'')+'</p>'+
+ (refs.length?'<b class="small">References</b><ul class="refs">'+refs.map(r=>'<li>'+esc(r)+'</li>').join('')+'</ul>':'')+
+ '<b class="small">Outgoing ('+out.length+')</b>'+out.map(e=>row(e,sel)).join('')+'<b class="small" style="display:block;margin-top:10px">Incoming ('+inn.length+')</b>'+inn.map(e=>row(e,sel)).join('')}
+function lineChart(el,series,o){const s=el.querySelector('svg');const W=el.clientWidth,H=el.clientHeight,ml=o.ml||40,mr=o.mr||(W<520?70:118),mt=o.title?26:10,mb=26;const x0=1600,x1=2026;const X=v=>ml+(v-x0)/(x1-x0)*(W-ml-mr);
+ let lo=o.lo,hi=o.hi;if(hi==null){hi=0;for(const sr of series)for(const v of sr.v)if(v!=null&&v>hi)hi=v;if(o.log)hi=Math.pow(10,Math.ceil(Math.log10(Math.max(hi,10))))}
+ const f=o.log?(v=>Math.log10(v)):(v=>v);const Y=v=>mt+(1-(f(v)-f(lo))/(f(hi)-f(lo)))*(H-mt-mb);
+ let h=o.title?'<text x="'+ml+'" y="15" style="fill:var(--ink);font-weight:600">'+esc(o.title)+'</text>':'';
+ const xt=W<300?[1700,2000]:W<520?[1600,1800,2000]:[1600,1700,1800,1900,2000];for(const t of xt)h+='<line x1="'+X(t)+'" x2="'+X(t)+'" y1="'+mt+'" y2="'+(H-mb)+'" stroke="var(--rule)"/><text x="'+X(t)+'" y="'+(H-8)+'" text-anchor="middle">'+t+'</text>';
+ const yt=o.log?[1,10,100,1000,10000].filter(v=>v>=lo&&v<=hi):[0,1,2,3,4].map(k=>lo+(hi-lo)*k/4);for(const v of yt)h+='<text x="'+(ml-6)+'" y="'+(Y(v)+4)+'" text-anchor="end">'+o.fmt(v)+'</text>';
+ const labs=[];
+ for(const sr of series){let p='',last=null;D.metrics.year.forEach((yy,i)=>{const v=sr.v[i];if(yy<x0||v==null||(o.log&&v<1))return;p+=(p?'L':'M')+X(yy).toFixed(1)+','+Y(v).toFixed(1);last=v});
+  if(p)h+='<path d="'+p+'" fill="none" stroke="'+sr.c+'" stroke-width="'+(sr.w||2)+'"'+(sr.d?' stroke-dasharray="'+sr.d+'"':'')+'/>';if(sr.n&&last!=null)labs.push({y:Y(last)+4,t:sr.n,c:sr.c})}
+ labs.sort((a,b)=>a.y-b.y);for(let i=1;i<labs.length;i++)if(labs[i].y-labs[i-1].y<13)labs[i].y=labs[i-1].y+13;
+ for(const l of labs)h+='<text x="'+(W-mr+5)+'" y="'+l.y.toFixed(1)+'" style="fill:'+l.c+'">'+esc(l.t)+'</text>';
+ if(cur>=x0)h+='<line x1="'+X(cur)+'" x2="'+X(cur)+'" y1="'+mt+'" y2="'+(H-mb)+'" stroke="var(--pink)" stroke-width="2"/>';s.innerHTML=h}
+let d1=null,d2=null;
+function charts(){const m=D.metrics;if(!d1){const dash=['','5 3','2 3','7 3 2 3'];
+  const mk=(L,ts,title)=>({title,s:ts.map(t=>({v:m[L+t],c:'var(--'+L+')',n:'tier '+t,d:dash[t],w:t===0?2.2:1.6}))});
+  const cfg=[mk('S',[0,1],'State spaces'),mk('M',[0,1,2,3],'Models'),mk('O',[0,1],'Observables')],els=[$('#g1s'),$('#g1m'),$('#g1o')];
+  d1=()=>cfg.forEach((c,i)=>lineChart(els[i],c.s,{log:true,lo:1,fmt:v=>String(v),title:c.title,mr:46,ml:34}));
+  d2=()=>lineChart($('#g2'),[{v:m.closure,c:'var(--ink)',n:''}],{lo:0.4,hi:1,fmt:v=>v.toFixed(1)});
+  const ro=new ResizeObserver(()=>{d1();d2()});els.forEach(e=>ro.observe(e));ro.observe($('#g2'))}
+ d1();d2()}
+function evOf(){const ev=[];for(const n of D.nodes)if(n[4]!=null&&n[9])ev.push([n[4],n[9],n[10],'node',n[0],null]);for(const e of D.edges)if(e[3]!=null&&e[4])ev.push([e[3],e[4],e[5],e[0],e[1],e[2]]);for(const t of D.tests)ev.push([t[0],t[1],t[2],'test',t[3],t[4]]);return ev}
+function heat(){const ev=evOf(),P=D.phases,bins=[];for(let y=1600;y<2026;y+=25)bins.push(y);const H={};for(const p of P)H[p]=bins.map(()=>0);const pre={};for(const p of P)pre[p]=0;
+ for(const e of ev){const p=D.phase_of[e[1]];if(!p)continue;if(e[0]<1600){pre[p]++;continue}const k=Math.min(bins.length-1,Math.floor((e[0]-1600)/25));H[p][k]++}
+ let mx=1;for(const p of P)for(const v of H[p])mx=Math.max(mx,v);
+ const cell=v=>{const a=Math.sqrt(v/mx);return'<td style="background:color-mix(in srgb,var(--A) '+Math.round(a*85)+'%,transparent);'+(a>0.6?'color:#fff':'')+'">'+v+'</td>'};
+ $('#heat').innerHTML='<tr><th>phase</th><th class="r">before 1600</th>'+bins.map(b=>'<th class="r">'+b+'</th>').join('')+'</tr>'+P.map(p=>'<tr><th>'+esc(p)+'</th><td>'+pre[p]+'</td>'+H[p].map(cell).join('')+'</tr>').join('')}
+function rulesTable(){const R=D.rules,mx=Math.max(...R.map(r=>r.events));
+ $('#rules').innerHTML='<thead><tr><th>rule</th><th>phase</th><th class="r">events</th><th style="width:28%"></th><th class="r">guard</th></tr></thead><tbody>'+R.map(r=>'<tr><td><b>'+esc(r.rule)+'</b> '+esc(r.name)+'</td><td>'+esc(r.phase)+'</td><td class="r">'+r.events+'</td><td><div class="bar" style="width:'+(100*r.events/mx).toFixed(1)+'%"></div></td><td class="r">'+(r.guard_rate==null?'n.d.':Math.round(100*r.guard_rate)+'%')+'</td></tr>').join('')+'</tbody>'}
+function log(){const ev=evOf().filter(e=>e[0]===cur);const P={};for(const e of ev)(P[D.phase_of[e[1]]]=P[D.phase_of[e[1]]]||[]).push(e);
+ $('#logtitle').textContent='Events in '+fmtY(cur)+' ('+ev.length+')';
+ $('#log').innerHTML=ev.length?D.phases.filter(p=>P[p]).map(p=>'<p style="margin:6px 0"><b>'+esc(p)+'</b>: '+P[p].map(e=>'<span class="tag'+(e[2]===false?' no':'')+'">'+esc(e[1])+'</span>'+(e[3]==='node'?'new ':esc(KIND[e[3]]||e[3])+' ')+'<a data-go="'+esc(e[4])+'" style="cursor:pointer;text-decoration:underline">'+esc((node(e[4])||{}).title||e[4])+'</a>'+(e[5]?' &rarr; <a data-go="'+esc(e[5])+'" style="cursor:pointer;text-decoration:underline">'+esc((node(e[5])||{}).title||e[5])+'</a>':'')).join('; ')+'</p>').join(''):'<p class="muted">No events in this year.</p>'}
+const CEN=[['anomalous','Anomalous'],['partially_explained','Partly explained'],['open_conflicts','Open conflicts'],['pending_predictions','Pending predictions'],['open_predictions','Open predictions'],['correspondence_gaps','Correspondence gaps'],['proposed_only_models','Proposed-only models'],['wellformedness_gaps','Well-formedness gaps'],['candidate_effects','Candidate effects'],['unification_targets','Unification targets'],['motivation','Models without recorded motivation']];
+function census(k){$('#ctabs').innerHTML=CEN.map(([c,t])=>'<button class="btn" data-cen="'+c+'"'+(c===k?' style="border-color:var(--pink)"':'')+'>'+esc(t)+' ('+(c==='motivation'?D.motivation_gaps.length:(D.census[c]||[]).length)+')</button>').join('');
+ let rows=k==='motivation'?D.motivation_gaps.map(m=>({model:m,title:(node(m)||{}).title,year:(node(m)||{}).y,branch:(node(m)||{}).br})):(D.census[k]||[]);
+ if(!rows.length){$('#census').innerHTML='<p class="muted">Empty.</p>';return}const cols=Object.keys(rows[0]).filter(c=>c!=='where');
+ $('#census').innerHTML='<table class="stack"><thead><tr>'+cols.map(c=>'<th>'+esc(c.replace(/_/g,' '))+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr>'+cols.map(c=>{const v=r[c];const isId=typeof v==='string'&&byId[v];return'<td data-l="'+esc(c.replace(/_/g,' '))+'">'+(isId?'<a data-go="'+esc(v)+'" style="cursor:pointer;text-decoration:underline">'+esc(node(v).title)+'</a>':esc(v===true?'yes':v===false?'no':v))+'</td>'}).join('')+'</tr>').join('')+'</tbody></table>'}
+function discTable(){const R=D.discovery.slice().sort((a,b)=>b.jaccard-a.jaccard);
+ $('#disc').innerHTML='<thead><tr><th>effect</th><th class="r">named</th><th class="r">overlap</th><th class="r">candidate</th><th class="r">lag</th><th>failing model</th></tr></thead><tbody>'+R.map(r=>'<tr><td><a data-go="'+esc(r.effect)+'" style="cursor:pointer;text-decoration:underline">'+esc((node(r.effect)||{}).title||r.effect)+'</a></td><td class="r">'+esc(r.effect_year)+'</td><td class="r">'+(r.jaccard?r.jaccard.toFixed(2):'0')+'</td><td class="r">'+esc(r.cand_year??'')+'</td><td class="r">'+esc(r.lag??'')+'</td><td>'+esc(r.fail_model?((node(r.fail_model)||{}).title||r.fail_model):'')+'</td></tr>').join('')+'</tbody>'}
+function method(){const I=D.invariants;
+ $('#method').innerHTML='<p><b>Layers and tiers.</b> Every node belongs to one of three layers, state spaces (S), models (M) or observables (O), and each layer is divided into tiers. Tier 0 holds the ground nodes. Tier 1 holds clusters of a layer\'s own tier-0 nodes, each with legs in the other layers (a criterion from a model, a test or witness from the observable layer, members): state classes in the state layer; frameworks and process classes in the model layer; effects, witnesses, quantifiers and observable classes in the observable layer. Tier 2 holds concepts built from tier-1 clusters of all three layers and sits in the model layer: resource theories (free and resource state classes, free operations, quantifiers, detectors), Noether pairs (symmetry, conserved charge, invariant states), universality classes (fixed point, exponents, critical states) and phases (models, order, phase states). Tier 3 holds model-layer meta-frameworks over tier-2 concepts. State spaces change only through models: every state space is defined by a model (def), and no edge joins a tier-0 observable to a tier-0 state space.</p>'+
+ '<p><b>Replay.</b> Every node and edge enters in its year; an undated edge takes the year of its later end (a motivation or a build edge takes its model\'s year, a prediction its model\'s). Each event is attributed to one of 24 rules by edge kind, layer and status, and the rule\'s guard is evaluated on the network as it stood just before the event. A prediction (acc with !) is dated when stated and tested when its observable is first observed.</p>'+
+ '<p><b>Invariants.</b> States without a defining model: '+I.I1_states_without_def+'. Tier-0 observable-state edges: '+I.I1_tier0_O_S_edges+'. Layer-discipline violations: '+I.I2_layer_discipline_violations+'. Filtration violations: '+I.I3_filtration_violations+'. Resource theories whose free operations preserve the free class: '+I.I5_golden_rule_ok+' of '+I.I5_golden_rule+'. Restrictions without a correspondence edge: '+I.I6_restrict_without_correspondence+'. Clusters not yet well-formed: '+I.I4_wellformedness_gaps+'.</p>'+
+ '<div class="scroll"><table class="stack"><thead><tr><th>rule</th><th>trigger</th><th>guard</th><th>methodological source</th></tr></thead><tbody>'+D.rules.map(r=>'<tr><td data-l="rule"><b>'+esc(r.rule)+'</b> '+esc(r.name)+' ('+esc(r.phase)+')</td><td data-l="trigger">'+esc(r.trigger)+'</td><td data-l="guard">'+esc(r.guard)+'</td><td data-l="source">'+esc(r.source)+'</td></tr>').join('')+'</tbody></table></div>'+
+ '<p><b>Caveats.</b> Years are dates of first publication or observation as curated; clusters are dated when first named. Guard compliance measures how well the curated history fits each rule, so a low rate can mean a curation gap (missing accounts or motivations) as much as a departure from the rule. Statuses follow the edges recorded, not every judgment in the literature.</p>'}
+$('#slider').addEventListener('input',e=>setYear(YEARS[+e.target.value]));
+$('#prev').addEventListener('click',()=>{const i=YEARS.indexOf(cur);if(i>0)setYear(YEARS[i-1])});
+$('#next').addEventListener('click',()=>{const i=YEARS.indexOf(cur);if(i<YEARS.length-1)setYear(YEARS[i+1])});
+$('#play').addEventListener('click',()=>{if(timer){clearInterval(timer);timer=null;$('#play').textContent='Play';return}
+ let i=YEARS.indexOf(cur);if(i>=YEARS.length-1)i=YEARS.indexOf(1600);$('#play').textContent='Pause';timer=setInterval(()=>{i++;if(i>=YEARS.length){clearInterval(timer);timer=null;$('#play').textContent='Play';return}setYear(YEARS[i])},140)});
+let qt=null;$('#q').addEventListener('input',()=>{clearTimeout(qt);qt=setTimeout(board,150)});$('#br').addEventListener('change',board);
+document.addEventListener('click',e=>{const c=e.target.closest('.chip');if(c){sel=c.dataset.id;board();rail();if(innerWidth<1100)$('#rail').scrollIntoView({behavior:'smooth',block:'start'});return}
+ const g=e.target.closest('[data-go]');if(g){e.preventDefault();const id=g.dataset.go;const n=node(id);if(!n)return;sel=id;tab=colOf(n);if(n.y!=null&&n.y>cur)setYear(2026);else{board();rail()}$('#rail').scrollIntoView({behavior:'smooth',block:'nearest'});return}
+ const t=e.target.closest('[data-tab]');if(t){tab=t.dataset.tab;board();return}
+ const k=e.target.closest('[data-cen]');if(k){census(k.dataset.cen)}});
+}
+</script>
+</body>
+</html>
