@@ -1,0 +1,628 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EM to QED update rules</title>
+<meta name="claude:search" content="An interactive replay of the history of electromagnetism, from Coulomb's law to quantum electrodynamics, as a growing three-layer concept graph of observables, models and state spaces. Step or play through the years to see which update rule fires at each step: every change is tagged with its rule and listed beside the graph. A rule-by-year dot raster and a table of the 24 rules follow. Similar to a network timeline or a history-of-science explorer.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#111214);--ink:light-dark(#16181b,#eceef0);--mut:light-dark(#5c6066,#a4a8ae);--hair:light-dark(#e3e4e8,#2b2d32);--plane:light-dark(#f4f5f7,#1a1b1e);--O:light-dark(#A86C12,#CA8E36);--M:light-dark(#6D45B8,#A088E6);--S:light-dark(#0A8A7A,#28B19D);--Of:light-dark(#fbf3e6,#2b2316);--Mf:light-dark(#f1ecfb,#241e36);--Sf:light-dark(#e5f4f1,#132a26);--halo:light-dark(#b8f5d0,#1f4a35);--bad:light-dark(#cf3434,#ef6a6a);--off:light-dark(#8f949b,#6f747b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Space Grotesk",Inter,system-ui,sans-serif;line-height:1.08;margin:0;font-weight:700}
+.band{padding-block:clamp(18px,3vw,36px);padding-left:max(3vw,16px,env(safe-area-inset-left,0px));padding-right:max(3vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1480px;margin:0 auto}
+button,select,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--M);outline-offset:2px}
+[hidden]{display:none!important}
+.scroll{overflow-x:auto}.mut{color:var(--mut)}
+a{color:var(--M)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{padding-bottom:8px}
+.top h1{font-size:clamp(30px,4vw,46px);max-width:22ch}
+.top p{margin:10px 0 0;max-width:74ch;color:var(--mut)}
+.figs{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px 24px;margin-top:16px;max-width:1240px}
+.figs div{display:grid;line-height:1.2}
+.figs b{font:700 28px/1.1 "Space Grotesk",Inter,sans-serif}
+.figs span{color:var(--mut);font-size:14px}
+</style>
+<header class="band top"><div class="wrap">
+<h1>Coulomb to QED, one update rule at a time</h1>
+<p>A replay of the electromagnetism-to-QED record in GEN_Physics, the project's complete network of physics. Every node and edge in it entered through one of 24 update rules, which the network's engine assigns and checks. Step or play through the years: the graph grows downward, and each change carries a tag naming the rule that made it.</p>
+<div class="figs" id="figs"><div><b>…</b><span>loading the record</span></div></div>
+</div></header>
+
+<style>
+.app{padding-top:0}
+.bar{position:sticky;top:0;z-index:6;background:var(--bg);display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;padding:10px 0;border-bottom:1px solid var(--hair)}
+.bar button{min-width:44px;height:44px;border:1px solid var(--hair);background:var(--plane);border-radius:10px;cursor:pointer;font-size:18px;padding:0 12px}
+.bar #play{min-width:96px;background:var(--ink);color:var(--bg);border-color:var(--ink);font-weight:600;font-size:16px}
+.bar #fit{font-size:16px}
+.bar #fit[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+#yr{font:700 34px/1 "Space Grotesk",Inter,sans-serif;min-width:4.4ch;text-align:center;font-variant-numeric:tabular-nums}
+#sl{flex:1 1 200px;accent-color:var(--M);height:44px;margin:0}
+#chap{height:44px;border:1px solid var(--hair);border-radius:10px;background:var(--plane);padding:0 10px;font-size:16px;flex:1 1 240px;max-width:430px}
+.grid{display:grid;grid-template-columns:minmax(0,1fr) 390px;gap:16px;margin-top:12px;align-items:start}
+@media(max-width:1000px){.grid{grid-template-columns:minmax(0,1fr)}}
+.stage{border:1px solid var(--hair);border-radius:14px;overflow:hidden}
+.view{height:min(76vh,880px);overflow:auto;position:relative;overscroll-behavior:contain;background:var(--bg)}
+.heads{position:sticky;top:0;z-index:3;height:42px;background:var(--plane);border-bottom:1px solid var(--hair)}
+.heads span{position:absolute;top:0;height:42px;display:flex;align-items:center;gap:8px;font:600 16px/1 "Space Grotesk",Inter,sans-serif;white-space:nowrap}
+.heads i{width:12px;height:12px;border-radius:3px;display:inline-block}
+.fit .heads{display:none}
+#load{padding:24px;color:var(--mut)}
+#g{display:block}
+svg text{font-family:Inter,system-ui,sans-serif}
+.yl{font-size:13px;fill:var(--mut);text-anchor:end}
+.yl.c{fill:var(--ink);font-weight:600}
+.yl.fut{opacity:.35}
+.fit .view{overflow:hidden}
+.fit #g{cursor:zoom-in}
+.fit #g text,.fit #g .bd{display:none}
+.fit #g .ed,.fit #g .box,.fit #g .ring,.fit #g .uw{vector-effect:non-scaling-stroke}
+.fit #g .ed{marker-end:none}
+.fit #g .uw{stroke-width:4}
+.bnow{fill:var(--halo);opacity:.6}
+.nd{cursor:pointer;transition:opacity .35s}
+.nd .box{stroke-width:1.5}
+.nd.O .box{fill:var(--Of);stroke:var(--O)}.nd.M .box{fill:var(--Mf);stroke:var(--M)}.nd.S .box{fill:var(--Sf);stroke:var(--S)}
+.nd .ring{fill:none;stroke-width:1}.nd.O .ring{stroke:var(--O)}.nd.M .ring{stroke:var(--M)}.nd.S .ring{stroke:var(--S)}
+.nd .lb{font-size:13px;fill:var(--ink)}
+.nd .gl{font-size:13px;font-weight:700}.nd.O .gl{fill:var(--O)}.nd.M .gl{fill:var(--M)}
+.nd .halo{fill:var(--halo);opacity:0;transition:opacity .3s}
+.nd.now .halo{opacity:1}
+.nd.hide{opacity:0;pointer-events:none}
+.nd.ghost{opacity:.62}.nd.ghost .box{fill:none;stroke-dasharray:2 3}
+.nd.open .box,.nd.proposed .box{stroke-dasharray:6 4}
+.nd.anom .box{stroke:var(--bad);stroke-width:2}.nd.anom .gl{fill:var(--bad)}
+.nd.retired .box{stroke:var(--off);fill:var(--plane)}.nd.retired .lb,.nd.retired .gl{fill:var(--mut)}
+.nd.restricted .box{stroke-dasharray:2 2}
+.nd.sel .box,.nd.hov .box{stroke-width:3.2}
+.ed{fill:none;stroke-width:1.4;opacity:.34;transition:opacity .35s}
+.ed.hide,.uw.hide,.hit.hide{display:none}
+.k-mot{stroke:var(--O);stroke-dasharray:5 4}.k-acc{stroke:var(--M)}.k-acc.partial{stroke-dasharray:3 3}.k-acc.fail{stroke:var(--bad)}.k-acc.pend{stroke-dasharray:1 4;stroke-linecap:round}
+.k-def{stroke:var(--M);stroke-width:2.6}.k-bld{stroke:var(--S);stroke-dasharray:5 4}.k-cal{stroke:var(--O);stroke-dasharray:1 3;stroke-linecap:round}
+.k-uni,.k-red,.k-ext,.k-eqv,.k-eft{stroke:var(--M);stroke-width:1.2}.k-sup{stroke:var(--off);stroke-width:1.2}.k-conf{stroke:var(--bad);stroke-dasharray:3 3}
+.k-mem,.k-crit,.k-cut,.k-test{stroke:var(--off);stroke-width:1}.k-nogo{stroke:var(--bad);stroke-width:1}
+.ed.now{opacity:1;stroke-width:2.4}.ed.lit,.ed.hov{opacity:.95}.ed.hov{stroke-width:3}
+.uw{fill:none;stroke:var(--halo);stroke-width:10;stroke-linecap:round;opacity:0}.uw.now{opacity:1}
+.hit{fill:none;stroke:transparent;stroke-width:12;cursor:pointer;pointer-events:stroke}
+svg.dim .nd:not(.lit):not(.hide):not(.sel){opacity:.2}svg.dim .ed:not(.lit){opacity:.07}
+.bd{cursor:pointer}.bd rect{fill:var(--ink)}.bd text{fill:var(--bg);font-size:13px;font-weight:600}
+.bd.gf rect{fill:var(--bad)}.bd.gf text{fill:#fff}
+.fO{fill:var(--O)}.fM{fill:var(--M)}.fS{fill:var(--S)}.fX{fill:var(--off)}.sR{stroke:var(--bad);stroke-width:2.2}.oM{fill:var(--bg);stroke:var(--M);stroke-width:1.6}
+.legend{display:flex;flex-wrap:wrap;gap:6px 18px;padding:10px 14px;border-top:1px solid var(--hair);font-size:14px;color:var(--mut);background:var(--plane)}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.legend svg{flex:none}.legend .ed{opacity:1}
+.legend .gq{font-weight:700;color:var(--O)}.legend .gm{font-weight:700;color:var(--M)}
+.tag{display:inline-block;padding:1px 7px;border-radius:6px;background:var(--ink);color:var(--bg);font-size:13px;font-weight:600}
+.tag.gf{background:var(--bad);color:#fff}
+.rail{position:relative;border:1px solid var(--hair);border-radius:14px;padding:14px;display:grid;gap:12px;align-content:start;max-height:calc(min(76vh,880px) + 96px);overflow:auto}
+@media(max-width:1000px){.rail{max-height:none}}
+.phs{display:flex;flex-wrap:wrap;align-items:center;gap:4px}
+.phs .ar{color:var(--mut);font-size:13px}
+.pp{border:1px solid var(--hair);background:var(--bg);border-radius:999px;padding:3px 10px;font-size:14px;min-height:34px;cursor:pointer;color:var(--mut)}
+.pp.on{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.pp b{margin-left:6px}
+.pp.lens{outline:3px solid var(--M);outline-offset:1px}
+.lensbar{display:flex;align-items:center;gap:8px;justify-content:space-between;background:var(--Mf);border-radius:10px;padding:6px 10px;font-size:14px}
+.lensbar button{border:0;background:var(--ink);color:var(--bg);border-radius:8px;min-height:36px;padding:0 12px;cursor:pointer;flex:none}
+.card .cy{font:700 44px/1 "Space Grotesk",Inter,sans-serif;font-variant-numeric:tabular-nums}
+.card h3{font-size:22px;margin-top:8px}
+.card p{margin:6px 0 0}
+.grp{border-top:1px solid var(--hair);padding-top:8px}
+.chip{display:flex;align-items:baseline;gap:8px;width:100%;text-align:left;border:0;background:none;padding:4px 0;cursor:pointer;font-size:15px;font-weight:600;min-height:36px}
+.chip b{display:inline-block;min-width:44px;padding:2px 7px;border-radius:7px;background:var(--ink);color:var(--bg);font-size:13px;text-align:center;flex:none}
+.chip[aria-pressed=true] b{background:var(--M)}
+.chip .ph{margin-left:auto;font-weight:400;font-size:13px;color:var(--mut)}
+.grp ul{list-style:none;margin:2px 0 0;padding:0}
+.ev{padding:5px 8px;border-radius:8px;cursor:pointer;font-size:15px;line-height:1.4}
+.ev:hover,.ev:focus-visible{background:var(--plane)}
+.gf{color:var(--bad);font-style:normal;font-weight:600;font-size:13px;margin-left:4px;white-space:nowrap}
+.det{border-top:2px solid var(--ink);padding-top:10px;font-size:15px}
+.det h3{font-size:19px}
+.det dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:3px 12px;margin:8px 0}
+.det dt{color:var(--mut)}.det dd{margin:0}
+.det ol{margin:6px 0 0;padding-left:20px}
+.det li{cursor:pointer;margin:3px 0}
+.det li:hover{text-decoration:underline}
+#tip{position:fixed;z-index:9;pointer-events:none;background:var(--ink);color:var(--bg);font-size:14px;line-height:1.35;padding:6px 9px;border-radius:8px;max-width:320px;opacity:0;transition:opacity .12s;left:0;top:0}
+</style>
+<section class="band app"><div class="wrap">
+<div class="bar" role="toolbar" aria-label="Replay controls">
+<button id="first" aria-label="First year">«</button>
+<button id="prev" aria-label="Previous year">‹</button>
+<button id="play" aria-label="Play">Play</button>
+<button id="next" aria-label="Next year">›</button>
+<button id="last" aria-label="Last year">»</button>
+<output id="yr">…</output>
+<input id="sl" type="range" min="0" max="100" value="0" aria-label="Year">
+<select id="chap" aria-label="Jump to a chapter"></select>
+<button id="fit" aria-pressed="false" title="Show the whole graph squeezed into the frame; select a place in it to go there">Overview</button>
+</div>
+<div class="grid">
+<div class="stage">
+<div class="view" id="view"><div class="heads" id="heads"></div><div id="load">Loading the record…</div><svg id="g" role="img" aria-label="Concept graph of observables, models and state spaces, growing year by year"></svg></div>
+<div class="legend">
+<span><svg width="30" height="10" aria-hidden="true"><path d="M1 5H29" class="ed k-mot"/></svg>motivates</span>
+<span><svg width="30" height="10" aria-hidden="true"><path d="M1 5H29" class="ed k-acc"/></svg>accounts for</span>
+<span><svg width="30" height="10" aria-hidden="true"><path d="M1 5H29" class="ed k-acc partial"/></svg>partly</span>
+<span><svg width="30" height="10" aria-hidden="true"><path d="M1 5H29" class="ed k-acc fail"/></svg>fails on</span>
+<span><svg width="30" height="10" aria-hidden="true"><path d="M1 5H29" class="ed k-acc pend"/></svg>predicted, not yet observed</span>
+<span><svg width="30" height="10" aria-hidden="true"><path d="M1 5H29" class="ed k-def"/></svg>defines a state space</span>
+<span><svg width="30" height="10" aria-hidden="true"><path d="M1 5H29" class="ed k-bld"/></svg>builds on</span>
+<span><svg width="30" height="10" aria-hidden="true"><path d="M1 5H29" class="ed k-uni"/></svg>model to model</span>
+<span><svg width="30" height="10" aria-hidden="true"><path d="M1 5H29" class="ed k-mem"/></svg>cluster membership</span>
+<span><b class="gq">✓</b>explained <b class="gq">≈</b>partly <b class="gq">○</b>open <b class="gq" style="color:var(--bad)">✕</b>anomaly <b class="gq">?</b>predicted, not yet observed</span>
+<span><b class="gm">◆</b>active <b class="gm">◇</b>proposed <b class="gm">⊖</b>restricted <b class="gm">⊘</b>retired</span>
+<span><b class="tag">U5</b>rule that fired in the shown year</span>
+<span><b class="tag gf">U18</b>its guard is not met</span>
+</div>
+</div>
+<aside class="rail" aria-label="Rule events of the shown year">
+<div class="phs" id="ph"></div>
+<div class="lensbar" id="lensbar" hidden></div>
+<article class="card" id="card"></article>
+<div id="list"></div>
+<section class="det" id="det"></section>
+</aside>
+</div>
+</div></section>
+<div id="tip" role="tooltip"></div>
+
+<style>
+.rs text{font-size:13px;fill:var(--ink)}
+.rs .pl,.rs .tk{fill:var(--mut)}
+.rs .dot{fill:var(--ink);cursor:pointer}
+.rs .dot.gf{fill:var(--bad)}
+.rs .bgr{fill:transparent}
+.rs .row:hover .bgr{fill:var(--plane)}
+.rs .row.on .bgr{fill:var(--Mf)}
+.rs .cur{fill:var(--halo)}
+.rs .sep{stroke:var(--hair)}
+.rs .lab{cursor:pointer}
+.sec h2{font-size:clamp(24px,3vw,32px)}
+.sec>.wrap>p{max-width:80ch;margin:8px 0 14px}
+</style>
+<section class="band sec"><div class="wrap">
+<h2>Where each rule acts</h2>
+<p class="mut">Each row is a rule, each column a year with at least one rule event, in order. Dot size is the number of events; a red dot has at least one event whose guard is not met. Select a dot to jump to that year with the rule lit, or a rule's name to light it in the graph.</p>
+<div class="scroll" id="rs"></div>
+</div></section>
+
+<style>
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;vertical-align:top;padding:8px 10px;border-bottom:1px solid var(--hair);overflow-wrap:anywhere}
+footer a{overflow-wrap:anywhere}
+th{font-weight:600;font-size:14px;color:var(--mut)}
+td.n{font-variant-numeric:tabular-nums;text-align:right}
+tr.zero td{color:var(--mut)}
+@media(max-width:700px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td.n{text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mut)}.stack td:empty{display:none}}
+</style>
+<section class="band sec"><div class="wrap">
+<h2>The 24 update rules</h2>
+<p class="mut">Rules, triggers, guards and sources as GEN_Physics records them. "Here" counts the events in this replay; "All of physics" counts them in the full network.</p>
+<table id="rt" class="stack"></table>
+</div></section>
+
+<footer class="band"><div class="wrap mut" style="font-size:15px;max-width:1480px">
+<p><b>Record.</b> GEN_Physics (network built 6 December 2026), the complete observable–model–state network of the Great Epistemic Network project. Its engine assigns each node and edge one of 24 update rules and evaluates the rule's guard; this page replays those labels and changes none. <code>src/export_story_em_qed.py</code> writes the page's data from the repository's <code>out/page/data.json</code>. Repository: <a href="https://github.com/tahmeedhossain/GEN_Physics">github.com/tahmeedhossain/GEN_Physics</a>. Explorer of the whole network: <a href="https://tahmeedhossain.github.io/GEN_Physics/">tahmeedhossain.github.io/GEN_Physics</a>.</p>
+<p><b>Selection.</b> The 18 models of the electromagnetism-to-QED story and every node joined to one of them by an edge, with all edges among these nodes: <span id="selnum">…</span>.</p>
+<p><b>Limits.</b> The record was built by an AI system and has not been reviewed. Years are those of first publication or observation as curated; account verdicts (full, partial, fails) are curation judgments. A guard that is not met marks a gap between a rule and the record, not a claim about physics. Graph data, page and text were generated with an AI assistant (Claude, Anthropic) under the direction of Tahmeed Hossain, Department of Theoretical Physics, University of Dhaka.</p>
+</div></footer>
+
+<script>
+{
+const NS='http://www.w3.org/2000/svg';
+const $=s=>document.querySelector(s);
+const mk=(t,a,p)=>{const e=document.createElementNS(NS,t);if(a)for(const k in a)e.setAttribute(k,a[k]);if(p)p.appendChild(e);return e;};
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
+const fy=y=>y<0?(-y)+' BCE':String(y);
+const KIND={mot:'motivates',cal:'calibrates',uni:'unifies',ext:'generalizes',eqv:'is equivalent to',eft:'is an effective theory of',mem:'joins the cluster',nogo:'cannot produce',crit:'gives the criterion of',cut:'falls partly in',test:'tests'};
+const LAYER={O:'Observable',M:'Model',S:'State space'};
+const ST={ok:'explained: a live model gives a full account',part:'partly explained',anom:'anomaly: live models fail on it',open:'open: no account yet',ghost:'predicted, not yet observed',cluster:'cluster node (tier 1)',state:'state space',active:'active model',proposed:'proposed, no full account yet',restricted:'restricted to a domain',retired:'retired',hide:'not yet in the record'};
+const GL={ok:'✓',part:'≈',anom:'✕',open:'○',ghost:'?',proposed:'◇',active:'◆',restricted:'⊖',retired:'⊘'};
+const view=$('#view'),svg=$('#g'),heads=$('#heads'),tip=$('#tip');
+const RM=matchMedia('(prefers-reduced-motion: reduce)');
+const cv=document.createElement('canvas').getContext('2d');
+let D=null,G=null,G2=null,step=0,timer=null,lens=null,sel=null,fit=false;
+
+fetch('data.json').then(r=>{if(!r.ok)throw new Error('HTTP '+r.status);return r.json();}).then(boot).catch(e=>{const l=$('#load');if(l)l.textContent='The record could not be loaded ('+e.message+').';});
+
+function boot(recs){
+  const by=t=>recs.filter(r=>r._===t);
+  const meta=by('meta')[0];
+  const phases=by('phase').sort((a,b)=>a.i-b.i).map(r=>r.id);
+  const R={};by('rule').forEach(r=>{R[r.id]=r;});
+  const rn=u=>+String(u).slice(1);
+  const ruleOrder=Object.keys(R).sort((a,b)=>phases.indexOf(R[a].ph)-phases.indexOf(R[b].ph)||rn(a)-rn(b));
+  const br={};by('branch').forEach(b=>{br[b.id]=b.t;});
+  const nodes=by('node');const N={};nodes.forEach(n=>{N[n.id]=n;});
+  const edges=by('edge').sort((a,b)=>a.i-b.i);
+  const events=by('event');
+  const chapters=by('chapter').sort((a,b)=>a.y-b.y);const CH={};chapters.forEach(c=>{CH[c.y]=c;});
+  const steps=[...new Set(events.map(e=>e.y))].sort((a,b)=>a-b);
+  const si={};steps.forEach((y,i)=>{si[y]=i;});
+  const evY={},evEl={};events.forEach(e=>{(evY[e.y]=evY[e.y]||[]).push(e);(evEl[e.el]=evEl[e.el]||[]).push(e);});
+  const accIn={},nE={},ghost={};
+  edges.forEach(e=>{
+    if(e.k==='acc'&&e.t){(accIn[e.t]=accIn[e.t]||[]).push(e);if(e.p&&(ghost[e.t]==null||e.y<ghost[e.t]))ghost[e.t]=e.y;}
+    (nE[e.s]=nE[e.s]||[]).push(e);if(e.t&&e.t!==e.s)(nE[e.t]=nE[e.t]||[]).push(e);
+  });
+  D={meta,phases,R,rn,ruleOrder,br,nodes,N,edges,events,chapters,CH,steps,si,evY,evEl,accIn,nE,ghost};
+  figures();controls();table();
+  const l=$('#load');if(l)l.remove();
+  const go=()=>{layout();raster();setStep(si[1865]!=null?si[1865]:0,true);};
+  (document.fonts&&document.fonts.ready?document.fonts.ready:Promise.resolve()).then(go,go);
+  let w=view.clientWidth;
+  const ro=new ResizeObserver(()=>{if(!G)return;if(Math.abs(view.clientWidth-w)>4){w=view.clientWidth;layout();render(false);}else if(fit){applyFit();}});
+  ro.observe(view);
+}
+
+function figures(){
+  const c=u=>D.events.filter(e=>e.u===u).length;
+  const used=new Set(D.events.map(e=>e.u)).size;
+  const F=[[D.steps.length,'years with a rule event'],[D.events.length,'rule events'],[used+' of 24','rules occur'],[c('U16'),'refutations (U16)'],[c('U15'),'predictions corroborated (U15)'],[c('U20'),'models retired (U20)'],[D.events.filter(e=>e.g===false).length,'events whose guard is not met']];
+  $('#figs').innerHTML=F.map(([v,l])=>`<div><b>${esc(v)}</b><span>${esc(l)}</span></div>`).join('');
+  const tests=D.events.filter(e=>(e.u==='U15'||e.u==='U16')&&/ is observed: /.test(e.txt)).length;
+  $('#selnum').textContent=`${D.nodes.length} nodes, ${D.edges.length} edges and ${D.events.length} rule events (node arrivals, edges, and ${tests} later corroborations or refutations of predictions)`;
+}
+
+function controls(){
+  const sl=$('#sl');sl.max=D.steps.length-1;
+  sl.addEventListener('input',()=>{stop();setStep(+sl.value,true);});
+  $('#chap').innerHTML='<option value="">Chapters</option>'+D.chapters.map(c=>`<option value="${D.si[c.y]}">${esc(fy(c.y)+' · '+c.t)}</option>`).join('');
+  $('#chap').addEventListener('change',e=>{if(e.target.value!==''){stop();setStep(+e.target.value,true);}});
+  $('#first').onclick=()=>{stop();setStep(0,true);};
+  $('#prev').onclick=()=>{stop();setStep(step-1,true);};
+  $('#next').onclick=()=>{stop();setStep(step+1,true);};
+  $('#last').onclick=()=>{stop();setStep(D.steps.length-1,true);};
+  $('#play').onclick=()=>{if(timer)stop();else play();};
+  $('#fit').onclick=()=>{fit=!fit;$('#fit').setAttribute('aria-pressed',String(fit));applyFit();if(!fit)goBand(step);};
+  document.addEventListener('keydown',e=>{
+    const t=e.target.tagName;if(t==='INPUT'||t==='SELECT'||t==='TEXTAREA')return;
+    if(e.key==='ArrowRight'){e.preventDefault();$('#next').click();}
+    else if(e.key==='ArrowLeft'){e.preventDefault();$('#prev').click();}
+    else if(e.key===' '&&t!=='BUTTON'){e.preventDefault();$('#play').click();}
+    else if(e.key==='Escape'){lens=null;sel=null;render(false);renderRasterLens();}
+  });
+  $('#ph').addEventListener('click',e=>{const b=e.target.closest('.pp');if(b)setLens({type:'phase',id:b.dataset.p});});
+  $('#list').addEventListener('click',e=>{const c=e.target.closest('.chip');if(c){setLens({type:'rule',id:c.dataset.u});return;}const li=e.target.closest('.ev');if(li)select(li.dataset.el,true);});
+  $('#list').addEventListener('keydown',e=>{const li=e.target.closest('.ev');if(li&&(e.key==='Enter'||e.key===' ')){e.preventDefault();e.stopPropagation();select(li.dataset.el,true);}});
+  $('#list').addEventListener('pointerover',e=>{const li=e.target.closest('.ev');if(li)hover(li.dataset.el,true);});
+  $('#list').addEventListener('pointerout',e=>{const li=e.target.closest('.ev');if(li)hover(li.dataset.el,false);});
+  $('#det').addEventListener('click',e=>{const li=e.target.closest('li[data-el]');if(!li)return;stop();sel=li.dataset.el;setStep(D.si[+li.dataset.y],false);goEl(sel);});
+  svg.addEventListener('click',ev=>{
+    if(!fit||!G)return;
+    const r=svg.getBoundingClientRect(),gy=(ev.clientY-r.top)*G.H/r.height;
+    let i=G.bandY.findIndex((y,k)=>gy<y+G.bandH[k]);if(i<0)i=D.steps.length-1;
+    fit=false;$('#fit').setAttribute('aria-pressed','false');applyFit();stop();setStep(i,true);
+  });
+}
+function play(){if(step>=D.steps.length-1)setStep(0,true);const b=$('#play');b.textContent='Pause';b.setAttribute('aria-label','Pause');timer=setInterval(()=>{if(step>=D.steps.length-1){stop();return;}setStep(step+1,true);},1300);}
+function stop(){if(timer){clearInterval(timer);timer=null;}const b=$('#play');b.textContent='Play';b.setAttribute('aria-label','Play');}
+
+function wrap(s,max){
+  cv.font='13px Inter, system-ui, sans-serif';
+  const fits=t=>cv.measureText(t).width<=max;
+  const clip=t=>{let x=t;while(x.length>1&&!fits(x+'…'))x=x.slice(0,-1);return x.trimEnd()+'…';};
+  const out=[];let cur='';
+  for(const w of s.split(' ')){const t=cur?cur+' '+w:w;if(fits(t)||!cur)cur=t;else{out.push(cur);cur=w;}}
+  if(cur)out.push(cur);
+  if(out.length>2)out.splice(1,out.length-1,clip(out.slice(1).join(' ')));
+  return out.map(l=>fits(l)?l:clip(l));
+}
+
+function layout(){
+  const W=Math.max(780,view.clientWidth);
+  const gut=62,gOM=78,gMS=78,pad=12,laneO=20,laneM=28,laneS=14;
+  const av=W-gut-gOM-gMS-pad;
+  const cw={O:av*.4,M:av*.31,S:av*.29};
+  const cx={O:gut};cx.M=cx.O+cw.O+gOM;cx.S=cx.M+cw.M+gMS;
+  const inner={O:[cx.O+laneO,cw.O-laneO],M:[cx.M,cw.M-laneM],S:[cx.S,cw.S-laneS]};
+  const gx=8,gy=8,nh=44,minW={O:136,M:1e9,S:150};
+  const k={},nw={};
+  for(const c of ['O','M','S']){const w=inner[c][1];k[c]=Math.max(1,Math.min(3,Math.floor((w+gx)/(Math.min(minW[c],w)+gx))));nw[c]=(w-(k[c]-1)*gx)/k[c];}
+  const B=D.steps.map(()=>({O:[],M:[],S:[]}));
+  D.nodes.forEach(n=>{B[D.si[n.y]][n.L].push(n);});
+  const bandY=[],bandH=[];let y=8;
+  D.steps.forEach((s,i)=>{
+    const b=B[i];let rows=0;
+    for(const c of ['O','M','S']){b[c].sort((p,q)=>p.t-q.t||p.s.localeCompare(q.s));rows=Math.max(rows,Math.ceil(b[c].length/k[c]));}
+    const h=rows?rows*(nh+gy)+8:14;
+    for(const c of ['O','M','S'])b[c].forEach((n,j)=>{const r=Math.floor(j/k[c]),q=j%k[c];n.x=inner[c][0]+q*(nw[c]+gx);n.yy=y+5+r*(nh+gy);n.w=nw[c];n.h=nh;});
+    bandY[i]=y;bandH[i]=h;y+=h;
+  });
+  G={W,H:y+16,gut,cx,cw,inner,laneO,laneM,laneS,bandY,bandH};
+  build();
+}
+
+function geom(e){
+  const a=D.N[e.s],b=e.t?D.N[e.t]:null;if(!a||!b)return null;
+  const col={O:0,M:1,S:2},ca=col[a.L],cb=col[b.L];
+  const ya=a.yy+a.h/2,yb=b.yy+b.h/2;
+  let p0,p1,p2,p3;
+  if(a===b){const x=a.x+a.w;p0=[x,ya-9];p3=[x,ya+9];p1=[x+26,ya-24];p2=[x+26,ya+24];}
+  else if(ca!==cb){
+    const r=ca<cb;p0=[r?a.x+a.w:a.x,ya];p3=[r?b.x:b.x+b.w,yb];
+    const dx=(p3[0]-p0[0])*.5;p1=[p0[0]+dx,ya];p2=[p3[0]-dx,yb];
+  } else {
+    const left=a.L==='O';const xa=left?a.x:a.x+a.w,xb=left?b.x:b.x+b.w;
+    const bul=8+Math.abs(yb-ya)*.05;
+    const bx=left?Math.min(xa,xb)-Math.min(G.laneO-2,bul):Math.max(xa,xb)+Math.min((a.L==='M'?G.laneM:G.laneS)-4,bul);
+    p0=[xa,ya];p3=[xb,yb];p1=[bx,ya];p2=[bx,yb];
+  }
+  e._mid=[(p0[0]+3*p1[0]+3*p2[0]+p3[0])/8,(p0[1]+3*p1[1]+3*p2[1]+p3[1])/8];
+  const f=p=>p[0].toFixed(1)+','+p[1].toFixed(1);
+  return `M${f(p0)} C${f(p1)} ${f(p2)} ${f(p3)}`;
+}
+
+function build(){
+  const {W,H}=G;
+  svg.setAttribute('viewBox',`0 0 ${W} ${H}`);
+  svg.innerHTML='';
+  heads.style.width=W+'px';
+  heads.innerHTML=[['O','Observables'],['M','Models'],['S','State spaces']].map(([c,t])=>`<span style="left:${G.cx[c]}px;width:${G.cw[c]}px"><i style="background:var(--${c})"></i>${t}</span>`).join('');
+  const defs=mk('defs',null,svg);
+  const tri=(id,cls)=>{const m=mk('marker',{id,viewBox:'0 0 10 10',refX:9,refY:5,markerWidth:8,markerHeight:8,markerUnits:'userSpaceOnUse',orient:'auto'},defs);mk('path',{d:'M0,1 L10,5 L0,9 z',class:cls},m);};
+  tri('aO','fO');tri('aM','fM');tri('aS','fS');tri('aX','fX');
+  {const m=mk('marker',{id:'bR',viewBox:'0 0 6 12',refX:5,refY:6,markerWidth:6,markerHeight:12,markerUnits:'userSpaceOnUse',orient:'auto'},defs);mk('path',{d:'M4,0 L4,12',class:'sR'},m);}
+  {const m=mk('marker',{id:'cM',viewBox:'0 0 10 10',refX:8,refY:5,markerWidth:9,markerHeight:9,markerUnits:'userSpaceOnUse',orient:'auto'},defs);mk('circle',{cx:5,cy:5,r:3.4,class:'oM'},m);}
+  const gB=mk('g',null,svg);
+  G.bnow=mk('rect',{x:0,y:0,width:W,height:14,class:'bnow'},gB);
+  const hasNode=new Set(D.nodes.map(n=>n.y));G.yl=[];
+  D.steps.forEach((y,i)=>{const ch=!!D.CH[y];if(!hasNode.has(y)&&!ch)return;
+    const t=mk('text',{x:G.gut-12,y:G.bandY[i]+(G.bandH[i]>20?22:11),class:'yl'+(ch?' c':'')},gB);t.textContent=fy(y);G.yl.push([t,y]);});
+  const gE=mk('g',null,svg);G.gN=mk('g',null,svg);G.gT=mk('g',null,svg);
+  const gU=mk('g',null,gE),gP=mk('g',null,gE),gH=mk('g',null,gE);
+  D.edges.forEach(e=>{
+    const d=geom(e);if(!d){e._p=null;return;}
+    e._u=mk('path',{d,class:'uw'},gU);e._p=mk('path',{d,class:'ed k-'+e.k},gP);e._h=mk('path',{d,class:'hit'},gH);
+    e._h.addEventListener('click',()=>select('e:'+e.i,false));
+    e._h.addEventListener('pointerenter',ev=>showTip(ev,edgeTip(e)));e._h.addEventListener('pointermove',moveTip);e._h.addEventListener('pointerleave',hideTip);
+  });
+  D.nodes.forEach(n=>{
+    const g=mk('g',{class:'nd '+n.L,transform:`translate(${n.x.toFixed(1)},${n.yy.toFixed(1)})`,tabindex:'0',role:'button','aria-label':n.f},G.gN);
+    mk('rect',{x:-5,y:-5,width:n.w+10,height:n.h+10,rx:11,class:'halo'},g);
+    if(n.t>0)mk('rect',{x:-3.5,y:-3.5,width:n.w+7,height:n.h+7,rx:9,class:'ring'},g);
+    mk('rect',{width:n.w,height:n.h,rx:7,class:'box'},g);
+    const gl=n.L!=='S'&&n.t===0;
+    n._gl=gl?mk('text',{x:8,y:18,class:'gl'},g):null;
+    const lines=wrap(n.s,n.w-(gl?32:18));
+    const tx=mk('text',{class:'lb'},g);
+    lines.forEach((l,j)=>{const ts=mk('tspan',{x:gl?24:9,y:lines.length===1?27:19+j*16},tx);ts.textContent=l;});
+    n._g=g;
+    g.addEventListener('click',()=>select('n:'+n.id,false));
+    g.addEventListener('keydown',ev=>{if(ev.key==='Enter'||ev.key===' '){ev.preventDefault();ev.stopPropagation();select('n:'+n.id,false);}});
+    g.addEventListener('pointerenter',ev=>showTip(ev,nodeTip(n)));g.addEventListener('pointermove',moveTip);g.addEventListener('pointerleave',hideTip);
+  });
+  applyFit();
+}
+
+function mStat(n,T){if(n.xy!=null&&T>=n.xy)return'retired';if(n.ry!=null&&T>=n.ry)return'restricted';if(n.ay!=null&&T>=n.ay)return'active';return'proposed';}
+function visN(n,T){return n.y<=T||(n.L==='O'&&D.ghost[n.id]!=null&&D.ghost[n.id]<=T);}
+function oStat(n,T){
+  if(n.y>T)return visN(n,T)?'ghost':'hide';
+  if(n.t>0)return'cluster';
+  let f=0,p=0,x=0;
+  for(const e of D.accIn[n.id]||[]){
+    if(e.y>T)continue;
+    if(e.p&&Math.max(e.o!=null?e.o:n.y,n.y)>T)continue;
+    const m=D.N[e.s];if(m&&m.xy!=null&&T>=m.xy)continue;
+    if(e.x==='full')f++;else if(e.x==='partial')p++;else if(e.x==='fail')x++;
+  }
+  return f?'ok':p?'part':x?'anom':'open';
+}
+function nStat(n,T){if(n.L==='O')return oStat(n,T);if(!visN(n,T))return'hide';if(n.t>0)return'cluster';return n.L==='M'?mStat(n,T):'state';}
+function eStat(e,T){
+  if(e.y>T)return'hide';const a=D.N[e.s],b=e.t?D.N[e.t]:null;
+  if(!a||!b||!visN(a,T)||!visN(b,T))return'hide';
+  if(e.k==='acc'&&e.p&&Math.max(e.o!=null?e.o:b.y,b.y)>T)return'pend';
+  return'on';
+}
+function markerFor(e,st){
+  switch(e.k){
+    case'acc':return st==='pend'?'cM':e.x==='fail'?'bR':'aM';
+    case'mot':case'cal':return'aO';
+    case'def':case'uni':case'red':case'ext':case'eqv':case'eft':return'aM';
+    case'bld':return'aS';
+    case'nogo':return'bR';
+    case'conf':return'';
+    default:return'aX';
+  }
+}
+function edgeText(e){
+  const a=D.N[e.s]?D.N[e.s].s:e.s,b=e.t?(D.N[e.t]?D.N[e.t].s:e.t):'';
+  switch(e.k){
+    case'acc':return e.x==='fail'?`${a} fails on ${b}`:e.p?`${a} predicts ${b}`:`${a} accounts for ${b}${e.x==='partial'?' (partly)':''}`;
+    case'bld':return`${b} builds on ${a}`;
+    case'red':return`${a} recovers ${b} as a limit`;
+    case'sup':return e.x==='retire'?`${a} retires ${b}`:`${a} restricts ${b} to a domain`;
+    case'conf':return e.s===e.t?`Conceptual problem within ${a}`:`Conceptual conflict: ${a} against ${b}`;
+    case'def':return`${a} defines ${b}${e.x?' ('+e.x+')':''}`;
+    default:return`${a} ${KIND[e.k]||e.k} ${b}`;
+  }
+}
+const named=s=>String(s||'').replace(/\b[a-zA-Z]\.[a-z0-9_]+/g,id=>D.N[id]?D.N[id].s:id);
+
+function setStep(i,scroll){step=Math.max(0,Math.min(D.steps.length-1,i));render(scroll);}
+function render(scroll){
+  if(!G)return;
+  const T=D.steps[step];
+  const now=new Set((D.evY[T]||[]).map(e=>e.el));
+  const lit=lensSet(T);
+  const selE=sel&&sel[0]==='n'?new Set((D.nE[sel.slice(2)]||[]).map(e=>'e:'+e.i)):null;
+  svg.classList.toggle('dim',!!lit);
+  D.nodes.forEach(n=>{
+    const st=nStat(n,T),id='n:'+n.id;
+    n._g.setAttribute('class','nd '+n.L+' '+st+(now.has(id)?' now':'')+(sel===id?' sel':'')+(lit&&lit.has(id)?' lit':''));
+    if(n._gl)n._gl.textContent=GL[st]||'';
+  });
+  D.edges.forEach(e=>{
+    if(!e._p)return;
+    const st=eStat(e,T),id='e:'+e.i,hide=st==='hide';
+    const on=(lit&&lit.has(id))||sel===id||(selE&&selE.has(id));
+    e._p.setAttribute('class','ed k-'+e.k+(hide?' hide':'')+(st==='pend'?' pend':'')+(e.k==='acc'&&st==='on'?' '+e.x:'')+(now.has(id)?' now':'')+(on?' lit':''));
+    e._u.setAttribute('class','uw'+(hide?' hide':'')+(now.has(id)?' now':''));
+    e._h.setAttribute('class','hit'+(hide?' hide':''));
+    const m=hide?'':markerFor(e,st);
+    if(m)e._p.setAttribute('marker-end',`url(#${m})`);else e._p.removeAttribute('marker-end');
+  });
+  G.bnow.setAttribute('y',G.bandY[step]);G.bnow.setAttribute('height',Math.max(14,G.bandH[step]));
+  G.yl.forEach(([t,y])=>t.classList.toggle('fut',y>T));
+  badges(T);rail(T);rasterCursor();
+  $('#yr').textContent=fy(T);$('#sl').value=step;
+  $('#chap').value=D.CH[T]?String(step):'';
+  if(scroll)goBand(step);
+}
+
+function badges(T){
+  G.gT.innerHTML='';
+  const by={};(D.evY[T]||[]).forEach(e=>{(by[e.el]=by[e.el]||[]).push(e);});
+  cv.font='600 13px Inter, system-ui, sans-serif';
+  for(const el in by){
+    const evs=by[el],kind=el[0],id=el.slice(2);
+    let label=[...new Set(evs.map(v=>v.u))].join(' ');
+    let x,y;
+    if(kind==='n'){const n=D.N[id];if(!n)continue;const w=cv.measureText(label).width+12;x=n.x+n.w-w+5;y=n.yy-10;}
+    else{const e=D.edges[+id];if(!e||!e._mid)continue;if(e.k==='def'&&e.x)label+=' '+e.x;const w=cv.measureText(label).width+12;x=e._mid[0]-w/2;y=e._mid[1]-9;}
+    const w=cv.measureText(label).width+12;
+    const g=mk('g',{class:'bd'+(evs.some(v=>v.g===false)?' gf':'')},G.gT);
+    mk('rect',{x:x.toFixed(1),y:y.toFixed(1),width:w.toFixed(1),height:18,rx:5},g);
+    const t=mk('text',{x:(x+6).toFixed(1),y:(y+13.5).toFixed(1)},g);t.textContent=label;
+    g.addEventListener('click',()=>select(el,false));
+  }
+}
+
+function lensMatch(e){return lens.type==='rule'?e.u===lens.id:(D.R[e.u]&&D.R[e.u].ph===lens.id);}
+function lensSet(T){
+  if(!lens)return null;const s=new Set();
+  D.events.forEach(e=>{if(e.y>T||!lensMatch(e))return;s.add(e.el);
+    if(e.el[0]==='e'){const d=D.edges[+e.el.slice(2)];if(d){s.add('n:'+d.s);if(d.t)s.add('n:'+d.t);}}});
+  return s;
+}
+function setLens(l){if(l&&lens&&l.type===lens.type&&l.id===lens.id)l=null;lens=l;render(false);renderRasterLens();}
+
+function rail(T){
+  const evs=D.evY[T]||[];
+  const cnt={};evs.forEach(e=>{const p=D.R[e.u].ph;cnt[p]=(cnt[p]||0)+1;});
+  $('#ph').innerHTML=D.phases.map(p=>{const on=!!(lens&&lens.type==='phase'&&lens.id===p);return`<button class="pp${cnt[p]?' on':''}${on?' lens':''}" data-p="${esc(p)}" aria-pressed="${on}">${esc(p)}${cnt[p]?`<b>${cnt[p]}</b>`:''}</button>`;}).join('<span class="ar" aria-hidden="true">→</span>');
+  const ch=D.CH[T],nr=new Set(evs.map(e=>e.u)).size;
+  $('#card').innerHTML=`<div class="cy">${esc(fy(T))}</div>${ch?`<h3>${esc(ch.t)}</h3><p>${esc(ch.c)}</p>`:''}<p class="mut">${evs.length} rule event${evs.length===1?'':'s'} under ${nr} rule${nr===1?'':'s'}. Select a rule to light all its events up to this year.</p>`;
+  const grp={};evs.forEach(e=>{(grp[e.u]=grp[e.u]||[]).push(e);});
+  $('#list').innerHTML=D.ruleOrder.filter(u=>grp[u]).map(u=>{const r=D.R[u],on=!!(lens&&lens.type==='rule'&&lens.id===u);
+    return`<div class="grp"><button class="chip" data-u="${esc(u)}" aria-pressed="${on}"><b>${esc(u)}</b>${esc(r.name)}<span class="ph">${esc(r.ph)}</span></button><ul>${grp[u].map(e=>`<li class="ev" tabindex="0" data-el="${esc(e.el)}">${esc(e.txt)}${e.g===false?'<em class="gf">guard not met</em>':''}</li>`).join('')}</ul></div>`;}).join('');
+  lensbar(T);detail(T);
+}
+function lensbar(T){
+  const b=$('#lensbar');if(!lens){b.hidden=true;b.innerHTML='';return;}
+  const n=D.events.filter(e=>e.y<=T&&lensMatch(e)).length;
+  const name=lens.type==='rule'?`${lens.id} ${D.R[lens.id].name}`:`the ${lens.id} phase`;
+  b.hidden=false;b.innerHTML=`<span>Lit: ${esc(name)}, ${n} event${n===1?'':'s'} up to ${esc(fy(T))}</span><button type="button" id="lx">Clear</button>`;
+  $('#lx').onclick=()=>setLens(null);
+}
+function detail(T){
+  const box=$('#det');
+  if(!sel){box.innerHTML='<p class="mut">Select a node, an edge, a tag or an event to see its record.</p>';return;}
+  const kind=sel[0],id=sel.slice(2);
+  if(kind==='n'){
+    const n=D.N[id];if(!n){box.innerHTML='';return;}
+    const st=nStat(n,T),r=D.R[n.u];
+    const es=(D.nE[n.id]||[]).slice().sort((a,b)=>a.y-b.y);
+    box.innerHTML=`<h3>${esc(n.f)}</h3><dl><dt>Layer</dt><dd>${esc(LAYER[n.L])}${n.t>0?' (tier '+n.t+' cluster)':''}</dd><dt>Branch</dt><dd>${esc(D.br[n.b]||n.b)}</dd><dt>Year</dt><dd>${esc(fy(n.y))}${n.a?' (approximate)':''}</dd><dt>In ${esc(fy(T))}</dt><dd>${esc(ST[st]||st)}</dd><dt>Entered by</dt><dd>${r?esc(n.u+' '+r.name):'—'}${n.g===false?'<em class="gf">guard not met</em>':''}${n.d?' · '+esc(n.d):''}</dd>${n.r?`<dt>Sources</dt><dd>${esc(n.r)}</dd>`:''}</dl><p class="mut">${es.length} edge${es.length===1?'':'s'}, by year; select one to go there.</p><ol>${es.map(e=>`<li data-el="e:${e.i}" data-y="${e.y}">${esc(fy(e.y))} · ${esc(e.u)} · ${esc(edgeText(e))}</li>`).join('')}</ol>`;
+  } else {
+    const e=D.edges[+id];if(!e){box.innerHTML='';return;}
+    const r=D.R[e.u],obs=e.p&&D.N[e.t]?(e.o!=null?e.o:D.N[e.t].y):null;
+    box.innerHTML=`<h3>${esc(edgeText(e))}</h3><dl><dt>Year</dt><dd>${esc(fy(e.y))}</dd><dt>Rule</dt><dd>${esc(e.u+' '+(r?r.name:''))}${e.g===false?'<em class="gf">guard not met</em>':''}</dd>${r?`<dt>Trigger</dt><dd>${esc(r.trig)}</dd><dt>Guard</dt><dd>${esc(r.guard)}</dd><dt>Source</dt><dd>${esc(r.src)}</dd>`:''}${e.x?`<dt>${e.k==='def'?'Operation':'Status'}</dt><dd>${esc(e.x)}</dd>`:''}${obs!=null?`<dt>Prediction</dt><dd>made ${esc(fy(e.y))}, observed ${esc(fy(obs))}</dd>`:''}${e.n?`<dt>Note</dt><dd>${esc(named(e.n))}</dd>`:''}<dt>Record line</dt><dd>${esc(e.w)}</dd></dl>`;
+  }
+}
+
+function select(el,scroll){
+  sel=el;render(false);if(scroll)goEl(el);
+  const rl=$('.rail');
+  if(el&&rl.scrollHeight>rl.clientHeight+4&&getComputedStyle(rl).overflowY!=='visible')rl.scrollTo({top:Math.max(0,$('#det').offsetTop-8),behavior:RM.matches?'auto':'smooth'});
+}
+function hover(el,on){
+  if(!el)return;const kind=el[0],id=el.slice(2);
+  if(kind==='n'){const n=D.N[id];if(n&&n._g)n._g.classList.toggle('hov',on);}
+  else{const e=D.edges[+id];if(e&&e._p)e._p.classList.toggle('hov',on);}
+}
+function nodeTip(n){const T=D.steps[step];return`<b>${esc(n.s)}</b><br>${esc(LAYER[n.L])} · ${esc(fy(n.y))}<br>${esc(ST[nStat(n,T)]||'')}`;}
+function edgeTip(e){const r=D.R[e.u];return`${esc(edgeText(e))}<br>${esc(fy(e.y))} · ${esc(e.u)} ${esc(r?r.name:'')}`;}
+function showTip(ev,h){tip.innerHTML=h;tip.style.opacity=1;moveTip(ev);}
+function moveTip(ev){const x=Math.min(ev.clientX+14,innerWidth-tip.offsetWidth-8),y=Math.min(ev.clientY+14,innerHeight-tip.offsetHeight-8);tip.style.left=Math.max(4,x)+'px';tip.style.top=Math.max(4,y)+'px';}
+function hideTip(){tip.style.opacity=0;}
+
+function applyFit(){
+  if(!G)return;
+  $('.stage').classList.toggle('fit',fit);
+  if(fit){svg.setAttribute('preserveAspectRatio','none');svg.style.width=view.clientWidth+'px';svg.style.height=view.clientHeight+'px';view.scrollTo({top:0,left:0});}
+  else{svg.setAttribute('preserveAspectRatio','xMinYMin meet');svg.style.width=G.W+'px';svg.style.height=G.H+'px';}
+}
+function goBand(i){
+  if(fit||!G)return;
+  const c=G.bandY[i]+G.bandH[i]/2+42,o={top:Math.max(0,c-view.clientHeight*.42),behavior:RM.matches?'auto':'smooth'};
+  if(G.W>view.clientWidth+20){
+    const xs=[];(D.evY[D.steps[i]]||[]).forEach(e=>{const id=e.el.slice(2);if(e.el[0]==='n'){const n=D.N[id];if(n)xs.push(n.x+n.w/2);}else{const d=D.edges[+id];if(d&&d._mid)xs.push(d._mid[0]);}});
+    if(xs.length)o.left=Math.max(0,xs.reduce((a,b)=>a+b,0)/xs.length-view.clientWidth/2);
+  }
+  view.scrollTo(o);
+}
+function goEl(el){
+  if(fit||!G||!el)return;let x,y;
+  if(el[0]==='n'){const n=D.N[el.slice(2)];if(!n)return;x=n.x;y=n.yy+n.h/2;}
+  else{const e=D.edges[+el.slice(2)];if(!e||!e._mid)return;[x,y]=e._mid;}
+  view.scrollTo({top:Math.max(0,y+42-view.clientHeight*.42),left:Math.max(0,x-view.clientWidth*.3),behavior:RM.matches?'auto':'smooth'});
+}
+
+function raster(){
+  const host=$('#rs'),S=D.steps.length,LW=340,CW=12,RH=22,TOP=40;
+  const rows=D.ruleOrder,W=LW+S*CW+12,H=TOP+rows.length*RH+8;
+  const s=mk('svg',{viewBox:`0 0 ${W} ${H}`,width:W,height:H,class:'rs',role:'img','aria-label':'Rule events by rule and year'});
+  host.innerHTML='';host.appendChild(s);
+  G2={s,LW,CW,rows};
+  G2.cur=mk('rect',{x:LW,y:TOP-6,width:CW,height:H-TOP+6,class:'cur'},s);
+  let lastX=-99;
+  D.chapters.forEach(c=>{const i=D.si[c.y];if(i==null)return;const x=LW+i*CW+CW/2;if(x-lastX<42)return;lastX=x;
+    const t=mk('text',{x,y:TOP-16,class:'tk','text-anchor':'middle'},s);t.textContent=fy(c.y);mk('line',{x1:x,x2:x,y1:TOP-11,y2:TOP-6,class:'sep'},s);});
+  const cnt={};D.events.forEach(e=>{const k=e.u+'|'+e.y;const c=cnt[k]||(cnt[k]={n:0,gf:0});c.n++;if(e.g===false)c.gf++;});
+  const used=new Set(D.events.map(e=>e.u));
+  let prev=null;
+  rows.forEach((u,r)=>{
+    const y=TOP+r*RH,R=D.R[u];
+    const g=mk('g',{class:'row'},s);
+    mk('rect',{x:0,y,width:W,height:RH,class:'bgr'},g);
+    if(R.ph!==prev){if(prev!==null)mk('line',{x1:0,x2:W,y1:y,y2:y,class:'sep'},s);const t=mk('text',{x:4,y:y+15,class:'pl'},g);t.textContent=R.ph;prev=R.ph;}
+    const lb=mk('text',{x:100,y:y+15,class:'lab'},g);lb.textContent=`${u} ${R.name}`;
+    lb.addEventListener('click',()=>setLens({type:'rule',id:u}));
+    if(!used.has(u)){const t=mk('text',{x:LW+6,y:y+15,class:'pl'},g);t.textContent='not used in this story';return;}
+    D.steps.forEach((yy,i)=>{const c=cnt[u+'|'+yy];if(!c)return;
+      const d=mk('circle',{cx:LW+i*CW+CW/2,cy:y+RH/2,r:Math.min(6,2.2+1.3*Math.sqrt(c.n)).toFixed(2),class:'dot'+(c.gf?' gf':'')},g);
+      const tt=mk('title',null,d);tt.textContent=`${u} ${R.name}, ${fy(yy)}: ${c.n} event${c.n===1?'':'s'}${c.gf?`, ${c.gf} with guard not met`:''}`;
+      d.addEventListener('click',()=>{stop();lens={type:'rule',id:u};renderRasterLens();setStep(i,true);});
+    });
+  });
+  renderRasterLens();
+}
+function rasterCursor(){if(G2)G2.cur.setAttribute('x',G2.LW+step*G2.CW);}
+function renderRasterLens(){if(!G2)return;G2.s.querySelectorAll('.row').forEach((g,r)=>{const u=G2.rows[r];g.classList.toggle('on',!!lens&&(lens.type==='rule'?lens.id===u:D.R[u].ph===lens.id));});}
+
+function table(){
+  const cnt={};D.events.forEach(e=>{cnt[e.u]=(cnt[e.u]||0)+1;});
+  const rows=Object.keys(D.R).sort((a,b)=>D.rn(a)-D.rn(b));
+  $('#rt').innerHTML=`<thead><tr><th>Rule</th><th>Name</th><th>Phase</th><th>Trigger</th><th>Guard</th><th>Source</th><th>Here</th><th>All of physics</th></tr></thead><tbody>${rows.map(u=>{const r=D.R[u];return`<tr class="${cnt[u]?'':'zero'}"><td data-l="Rule"><b>${esc(u)}</b></td><td data-l="Name">${esc(r.name)}</td><td data-l="Phase">${esc(r.ph)}</td><td data-l="Trigger">${esc(r.trig)}</td><td data-l="Guard">${esc(r.guard)}</td><td data-l="Source">${esc(r.src)}</td><td data-l="Here" class="n">${cnt[u]||0}</td><td data-l="All of physics" class="n">${esc(r.all)}</td></tr>`;}).join('')}</tbody>`;
+}
+}
+</script>
+</body>
+</html>
